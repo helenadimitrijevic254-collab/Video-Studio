@@ -129,7 +129,7 @@ Regeln:
 - Eine Zeile = ein Satz oder Satzteil, höchstens 14 Wörter.
 - Mindestens ein Zettel/Schild/Handy-Nachricht mit kurzem Blocktext (max. 4 Wörter, GROSS) als Feld "schild".
 - 5 bis 8 Bilder. Jedes Bild wird von mehreren Zeilen hintereinander benutzt. Erstes Bild beim ersten Satz.
-- Bildbeschreibungen auf Englisch, nur die Szene (Ort, Licht, wer zu sehen ist, Gesichtsausdruck), keine Schrift im Bild,
+- Bildbeschreibungen auf Englisch, eine einfache klare Szene (Ort, wer zu sehen ist, Gesichtsausdruck, Blickrichtung), keine Schrift im Bild,
   keine Hände in Nahaufnahme. Die Ich-Erzählerin sieht immer gleich aus (beschreibe sie in "hauptfigur_aussehen").
 - Wichtige Schlüsselwörter (1 bis 3 im ganzen Text) mit *Sternchen* markieren, z. B. *niemand*.
 - effekt nur aus: {", ".join(EFFEKTE)} (oder leer). Sparsam, höchstens 4.
@@ -207,16 +207,19 @@ def pruefe_skript(s: dict) -> None:
 # ---------------------------------------------------------------- 2. Bilder
 
 BILD_STIL = (
-    "Flat 2D vector illustration for a vertical 9:16 storytime video. Muted night-blue palette, "
-    "warm yellow lamp or window light, soft shadows, faces half in shadow, simple shapes, no outlines, "
-    "eerie but not gory. No text, no letters, no logos, no watermark. Characters keep their arms crossed "
-    "or hands out of frame. "
+    "Single full-frame scene, one image only, no comic panels, no split screen. "
+    "2D cartoon animation still in the style of German horror storytime cartoons: thick dark outlines, "
+    "flat colors with simple soft shading, simple geometric characters with big round white eyes and small black pupils, "
+    "expressive worried or scared faces, simple rooms with clear furniture. Night scene, muted dusty blue and purple palette, "
+    "one warm yellow lamp or window light. Eerie, not gory. No text, no letters, no watermark. "
 )
 
 
-def bild_zuschneiden(roh: bytes, ziel: pathlib.Path) -> None:
+def bild_zuschneiden(roh: bytes, ziel: pathlib.Path, ersatz: bool = False) -> None:
     from PIL import Image
     bild = Image.open(io.BytesIO(roh)).convert("RGB")
+    if ersatz:  # Wasserzeichen unten rechts abschneiden
+        bild = bild.crop((0, 0, bild.size[0], int(bild.size[1] * 0.93)))
     b, h = bild.size
     soll = 1080 / 1920
     if b / h > soll:
@@ -242,7 +245,7 @@ def bild_gemini(prompt: str) -> bytes:
 
 def bild_pollinations(prompt: str, nummer: int) -> bytes:
     url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt[:900])
-           + f"?width=1080&height=1920&nologo=true&seed={nummer + 7}")
+           + f"?width=1080&height=1920&nologo=true&model=flux&seed={nummer + 7}")
     _, daten = http(url, kopf={"User-Agent": "video-studio"}, zeit=240, versuche=5)
     if not isinstance(daten, bytes) or len(daten) < 5000:
         raise RuntimeError("Pollinations hat kein Bild geliefert")
@@ -257,7 +260,7 @@ def bilder_machen(skript: dict) -> dict[str, str]:
     pfade = {}
     quelle_gemini = True
     for i, b in enumerate(skript["bilder"]):
-        prompt = f"{BILD_STIL}Main character (if shown): {skript['hauptfigur_aussehen']}. Scene: {b['szene']}"
+        prompt = f"{BILD_STIL}Scene: {b['szene']}. Main character (if shown): {skript['hauptfigur_aussehen']}"
         datei = ziel / f"{i + 1:02d}.jpg"
         roh = None
         if quelle_gemini:
@@ -271,7 +274,7 @@ def bilder_machen(skript: dict) -> dict[str, str]:
                 abbruch("Keine Bilder möglich.")
             roh = bild_pollinations(prompt, i)
             time.sleep(48)  # Gratis-Grenze: 1 Bild alle 45 Sekunden
-        bild_zuschneiden(roh, datei)
+        bild_zuschneiden(roh, datei, ersatz=not quelle_gemini)
         pfade[b["id"]] = f"bilder/{datei.name}"
     log(f"{len(pfade)} Bilder erstellt ({'Gemini' if quelle_gemini else 'Ersatz: Pollinations'}).")
     return pfade

@@ -86,7 +86,7 @@ export const story: Story = {
   musikLautstaerke: 0.4,
   atmo: "",
   atmoLautstaerke: 0.5,
-  untertitelStil: "erzaehlung",
+  untertitelStil: "vorbild",
 };
 
 /** Sekunden Klopfen vor einer Zeile mit klopfen: true */
