@@ -1,0 +1,139 @@
+{
+ "titel": "Anruf von mir selbst",
+ "hauptfigur_aussehen": "A 22-year-old woman with long dark brown hair in a ponytail, wearing a grey hoodie, pale skin, scared light brown eyes.",
+ "beschreibung": "Eine Sprachnachricht von der eigenen Nummer um 3 Uhr nachts? Was würdest du tun? #grusel #storytime #thriller #creepy #horror",
+ "bilder": [
+  {
+   "id": "img1",
+   "szene": "A 22-year-old woman with long dark brown hair in a ponytail sitting in bed at night in a dark bedroom, staring nervously at a glowing smartphone on her nightstand."
+  },
+  {
+   "id": "img2",
+   "szene": "A 22-year-old woman with long dark brown hair in a ponytail holding a smartphone near her ear in a dark bedroom, terrified expression, looking sideways."
+  },
+  {
+   "id": "img3",
+   "szene": "A 22-year-old woman with long dark brown hair in a ponytail talking to a male phone technician inside a bright mobile service store, technician looking confused."
+  },
+  {
+   "id": "img4",
+   "szene": "A 22-year-old woman with long dark brown hair in a ponytail standing in a dimly lit bedroom at night, staring at a smartphone screen held in front of her."
+  },
+  {
+   "id": "img5",
+   "szene": "A 22-year-old woman with long dark brown hair in a ponytail sitting in bed at night, holding a phone close to her face, wide scared eyes in the darkness."
+  },
+  {
+   "id": "img6",
+   "szene": "A dark cozy bedroom at night, a 22-year-old woman with dark hair in a ponytail sitting on the edge of the bed looking down towards the wooden floor in absolute horror."
+  }
+ ],
+ "zeilen": [
+  {
+   "rolle": "erzaehlerin",
+   "text": "Jede Nacht punkt 3 Uhr vibriert mein Handy auf dem Nachttisch.",
+   "bild": "img1",
+   "effekt": "vibration",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Es ist jedes Mal eine Sprachnachricht von meiner eigenen Handynummer.",
+   "bild": "img1",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Aber ich habe mich *niemals* selbst angerufen.",
+   "bild": "img1",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "In den ersten Nächten hörte man nur leises Rauschen.",
+   "bild": "img2",
+   "effekt": "rauschen",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Doch gestern Nacht hörte man deutlich mein eigenes Atmen.",
+   "bild": "img2",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Und ein langsames Schritte-Geräusch direkt neben mir.",
+   "bild": "img2",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Am nächsten Morgen lief ich sofort zum Handyladen um die Ecke.",
+   "bild": "img3",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "„Kann jemand meine eigene Nummer geklont haben?“",
+   "bild": "img3",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "mann",
+   "text": "„Nein, diese Nachricht wurde direkt von diesem Handy gesendet.“",
+   "bild": "img3",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Mir lief es eiskalt den Rücken herunter.",
+   "bild": "img4",
+   "kamera": "raus"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Ich schaltete das Handy aus und legte es weit weg.",
+   "bild": "img4",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Punkt 3 Uhr leuchtete das Display im Dunkeln trotzdem auf.",
+   "bild": "img4",
+   "kamera": "rein",
+   "schild": "NEUE NACHRICHT"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Ich nahm das Smartphone und drückte zitternd auf Wiedergabe.",
+   "bild": "img5",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Meine eigene Stimme flüsterte aus dem Lautsprecher:",
+   "bild": "img5",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "„Schau bitte nicht unter das Bett.“",
+   "bild": "img5",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Genau da hörte ich das Knarzen unter meinen Dielen.",
+   "bild": "img6",
+   "effekt": "knarzen",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Würdest du nach unten sehen?",
+   "bild": "img6",
+   "kamera": "ruhig"
+  }
+ ]
+}
