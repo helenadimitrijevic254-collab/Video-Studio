@@ -36,7 +36,7 @@ jobs:
         env:
           EINGABE: ${{ inputs.projekte }}
         run: |
-          pip install --quiet numpy pillow
+          pip install --quiet numpy pillow edge-tts
           command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           LISTE="$EINGABE"
           [ -z "$LISTE" ] && LISTE="$(cat auftraege/stimme.txt)"

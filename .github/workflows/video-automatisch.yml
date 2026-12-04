@@ -1,9 +1,9 @@
 name: Video automatisch (Skript, Bilder, Stimme, Video, Buffer)
 
 on:
-  schedule:
-    # täglich 08:00 Uhr Berlin (07:00 UTC im Winter). Gepostet wird zur Zeit in config.json.
-    - cron: "0 7 * * *"
+  # Täglicher Start (08:00 Berlin) ist aus, bis die Gratis-Cartoon-Bilder fertig sind:
+  # schedule:
+  #   - cron: "0 7 * * *"
   workflow_dispatch:
     inputs:
       idee:

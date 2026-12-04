@@ -26,6 +26,7 @@ import wave
 from zoneinfo import ZoneInfo
 
 ORDNER = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 STUDIO = ORDNER / "studio"
 CONFIG = json.loads((ORDNER / "config.json").read_text(encoding="utf-8"))
 LAUF = os.environ.get("LAUF_ID") or dt.datetime.now(ZoneInfo("Europe/Berlin")).strftime("%Y-%m-%d-%H%M")
@@ -129,8 +130,11 @@ Regeln:
 - Eine Zeile = ein Satz oder Satzteil, höchstens 14 Wörter.
 - Mindestens ein Zettel/Schild/Handy-Nachricht mit kurzem Blocktext (max. 4 Wörter, GROSS) als Feld "schild".
 - 5 bis 8 Bilder. Jedes Bild wird von mehreren Zeilen hintereinander benutzt. Erstes Bild beim ersten Satz.
-- Bildbeschreibungen auf Englisch, eine einfache klare Szene (Ort, wer zu sehen ist, Gesichtsausdruck, Blickrichtung), keine Schrift im Bild,
-  keine Hände in Nahaufnahme. Die Ich-Erzählerin sieht immer gleich aus (beschreibe sie in "hauptfigur_aussehen").
+- Bilder werden aus einem Cartoon-Baukasten gezeichnet. Wähle je Bild: ort, licht, requisit und höchstens 2 figuren.
+  Die Ich-Erzählerin ist immer typ "frau" (ausdruck meist "angst", bei ruhigen Momenten "neutral"; handy=true wenn sie telefoniert).
+  Unheimliche Wesen: "gestalt" (Schatten mit leuchtenden Augen) oder geist=true. requisit "handy_anruf" (Anrufbildschirm, text = Name des
+  Anrufers), "zettel"/"brief" (Nahaufnahme, der Text kommt dann als Schild), "tuer_spalt", "augen_im_dunkeln", "leiter". Abwechslung zwischen Nah und Weit.
+  "hauptfigur_aussehen" darf leer sein.
 - Wichtige Schlüsselwörter (1 bis 3 im ganzen Text) mit *Sternchen* markieren, z. B. *niemand*.
 - effekt nur aus: {", ".join(EFFEKTE)} (oder leer). Sparsam, höchstens 4.
 - Keine echten Personen, Marken, Kanäle, keine bekannten Geschichten nachmachen. Nichts Blutiges.
@@ -144,7 +148,19 @@ SKRIPT_SCHEMA = {
         "hauptfigur_aussehen": {"type": "STRING"},
         "beschreibung": {"type": "STRING"},
         "bilder": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
-            "id": {"type": "STRING"}, "szene": {"type": "STRING"}}, "required": ["id", "szene"]}},
+            "id": {"type": "STRING"},
+            "ort": {"type": "STRING", "enum": ["zimmer", "schlafzimmer", "flur", "kueche", "treppenhaus", "dachboden", "haus_nacht", "strasse_nacht"]},
+            "licht": {"type": "STRING", "enum": ["lampe", "mond", "handy", "dunkel"]},
+            "requisit": {"type": "STRING", "enum": ["keins", "handy_anruf", "zettel", "brief", "tuer_spalt", "augen_im_dunkeln", "leiter"]},
+            "text": {"type": "STRING"},
+            "figuren": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
+                "typ": {"type": "STRING", "enum": ["frau", "maedchen", "oma", "mann", "gestalt"]},
+                "ausdruck": {"type": "STRING", "enum": ["angst", "neutral", "grinsen"]},
+                "handy": {"type": "BOOLEAN"},
+                "position": {"type": "STRING", "enum": ["links", "mitte", "rechts"]},
+                "nah": {"type": "BOOLEAN"},
+                "geist": {"type": "BOOLEAN"}}, "required": ["typ", "ausdruck"]}},
+        }, "required": ["id", "ort", "licht", "requisit", "figuren"]}},
         "zeilen": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
             "rolle": {"type": "STRING"},
             "text": {"type": "STRING"},
@@ -264,33 +280,18 @@ def bild_pollinations(prompt: str, nummer: int) -> bytes:
 
 
 def bilder_machen(skript: dict) -> dict[str, str]:
+    """Kostenlose Cartoon-Bilder aus dem Baukasten (werkzeuge/szenen.py) im Dachboden-Stil."""
+    import szenen
     ziel = STUDIO / "public" / "bilder"
     ziel.mkdir(parents=True, exist_ok=True)
     for alt in ziel.glob("*"):
         alt.unlink()
     pfade = {}
-    quelle_gemini = True
-    erstes = None
     for i, b in enumerate(skript["bilder"]):
-        prompt = f"{BILD_STIL}Scene: {b['szene']}. Main character (if shown): {skript['hauptfigur_aussehen']}"
-        datei = ziel / f"{i + 1:02d}.jpg"
-        roh = None
-        if quelle_gemini:
-            try:
-                roh = bild_gemini(prompt, [erstes] if erstes else None)
-            except RuntimeError as fehler:
-                log(f"Gemini-Bilder gehen nicht ({str(fehler)[:200]}).")
-                quelle_gemini = False
-        if roh is None:
-            if not CONFIG.get("bilder_ersatz_pollinations"):
-                abbruch("Keine Bilder möglich.")
-            roh = bild_pollinations(prompt, i)
-            time.sleep(48)  # Gratis-Grenze: 1 Bild alle 45 Sekunden
-        bild_zuschneiden(roh, datei, ersatz=not quelle_gemini)
-        if quelle_gemini and erstes is None:
-            erstes = datei.read_bytes()
+        datei = ziel / f"{i + 1:02d}.svg"
+        datei.write_text(szenen.zeichne(b), encoding="utf-8")
         pfade[b["id"]] = f"bilder/{datei.name}"
-    log(f"{len(pfade)} Bilder erstellt ({'Gemini' if quelle_gemini else 'Ersatz: Pollinations'}).")
+    log(f"{len(pfade)} Cartoon-Bilder gezeichnet (Baukasten, kostenlos).")
     return pfade
 
 
