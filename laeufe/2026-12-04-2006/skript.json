@@ -1,0 +1,169 @@
+{
+ "titel": "Die Sprachnachricht um 3 Uhr",
+ "hauptfigur_aussehen": "Young German woman in her mid-20s with long dark hair, brown eyes, pale skin, wearing a blue oversized sweater.",
+ "beschreibung": "Diese Frau bekommt jede Nacht Sprachnachrichten von ihrer eigenen Telefonnummer. Doch was auf der letzten Aufnahme zu hören ist, raubt ihr den Atem... #grusel #storytime #thriller #spuk #mystery",
+ "bilder": [
+  {
+   "id": "img1",
+   "szene": "Dark bedroom at night, a young woman with long dark hair in a blue sweater sits in bed, staring nervously at her glowing smartphone screen."
+  },
+  {
+   "id": "img2",
+   "szene": "Close medium shot of the woman in her dark bedroom, her illuminated face showing growing fear while looking down at her mobile phone."
+  },
+  {
+   "id": "img3",
+   "szene": "Brightly lit police station office, a male police officer in uniform holding a smartphone, looking puzzled at the young dark-haired woman."
+  },
+  {
+   "id": "img4",
+   "szene": "Dim apartment hallway near the front door, the young woman standing near the entrance, looking terrified at her smartphone screen."
+  },
+  {
+   "id": "img5",
+   "szene": "Dimly lit bedroom in twilight, woman sitting on the edge of her bed, looking frightened back over her shoulder into the darkness."
+  },
+  {
+   "id": "img6",
+   "szene": "Dark bedroom room with shadowy background, woman holding glowing phone near her face, eyes wide open in extreme panic."
+  }
+ ],
+ "zeilen": [
+  {
+   "rolle": "erzaehlerin",
+   "text": "Jede Nacht um Punkt 3:00 Uhr vibriert mein Handy.",
+   "bild": "img1",
+   "effekt": "vibration",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Es ist eine Sprachnachricht von meiner eigenen Nummer.",
+   "bild": "img1",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "In den ersten drei Nächten hörte man nur leises Atmen.",
+   "bild": "img1",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Aber gestern Nacht veränderte sich die Sprachnachricht.",
+   "bild": "img2",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Meine eigene Stimme flüsterte mir etwas zu.",
+   "bild": "img2",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "„Schau jetzt bloß nicht unter dein Bett.“",
+   "bild": "img2",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Ich zitterte am ganzen Körper vor Angst.",
+   "bild": "img2",
+   "kamera": "raus"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Am nächsten Morgen ging ich sofort zur Polizei.",
+   "bild": "img3",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Der Polizist sah sich mein Handy ganz genau an.",
+   "bild": "img3",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "mann",
+   "text": "„Das muss ein technischer Fehler sein.“",
+   "bild": "img3",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "mann",
+   "text": "„Von dieser Nummer wurden heute Nacht keine Daten gesendet.“",
+   "bild": "img3",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Er meinte, ich sei völlig *allein* in der Leitung gewesen.",
+   "bild": "img3",
+   "kamera": "raus"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Völlig verstört lief ich wieder nach Hause.",
+   "bild": "img4",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Doch auf meinem Handy leuchtete eine neue Benachrichtigung.",
+   "bild": "img4",
+   "kamera": "rein",
+   "schild": "ICH BIN SCHON HIER"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Es war noch eine Sprachnachricht von mir.",
+   "bild": "img4",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Ich drückte zögernd auf Abspielen.",
+   "bild": "img5",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Aus dem Lautsprecher erklang ein leises Knarzen.",
+   "bild": "img5",
+   "effekt": "knarzen",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Genauso wie die Holzdielen direkt hinter mir.",
+   "bild": "img5",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Plötzlich vibrierte mein Smartphone erneut.",
+   "bild": "img6",
+   "effekt": "vibration",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Ein eingehender Anruf auf dem Display.",
+   "bild": "img6",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Wieder von meiner eigenen Nummer.",
+   "bild": "img6",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Würdest du an meiner Stelle jetzt *abheben*?",
+   "bild": "img6",
+   "kamera": "raus"
+  }
+ ]
+}
