@@ -76,8 +76,8 @@ def http(url: str, daten=None, kopf=None, methode=None, roh: bytes | None = None
             kein_kontingent = fehler.code == 429 and ("limit: 0" in text or "PerDay" in text or "per day" in text.lower())
             if kein_kontingent:
                 raise RuntimeError(f"HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {text[:400]}") from None
-            if fehler.code in (429, 500, 502, 503, 504) and versuch < versuche - 1:
-                m = re.search(r'"retryDelay":\s*"(\d+)', text)
+            if fehler.code in (402, 429, 500, 502, 503, 504) and versuch < versuche - 1:
+                m = re.search(r'"retryDelay":\s*"(\d+)', text) or re.search(r"[Rr]etry after (\d+)s", text)
                 pause = int(m.group(1)) + 2 if m else warte
                 print(f"  {fehler.code}, warte {pause}s …", flush=True)
                 time.sleep(min(pause, 65))
@@ -243,7 +243,7 @@ def bild_gemini(prompt: str) -> bytes:
 def bild_pollinations(prompt: str, nummer: int) -> bytes:
     url = ("https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt[:900])
            + f"?width=1080&height=1920&nologo=true&seed={nummer + 7}")
-    _, daten = http(url, kopf={"User-Agent": "video-studio"}, zeit=240, versuche=4)
+    _, daten = http(url, kopf={"User-Agent": "video-studio"}, zeit=240, versuche=5)
     if not isinstance(daten, bytes) or len(daten) < 5000:
         raise RuntimeError("Pollinations hat kein Bild geliefert")
     return daten
@@ -270,7 +270,7 @@ def bilder_machen(skript: dict) -> dict[str, str]:
             if not CONFIG.get("bilder_ersatz_pollinations"):
                 abbruch("Keine Bilder möglich.")
             roh = bild_pollinations(prompt, i)
-            time.sleep(3)
+            time.sleep(48)  # Gratis-Grenze: 1 Bild alle 45 Sekunden
         bild_zuschneiden(roh, datei)
         pfade[b["id"]] = f"bilder/{datei.name}"
     log(f"{len(pfade)} Bilder erstellt ({'Gemini' if quelle_gemini else 'Ersatz: Pollinations'}).")
