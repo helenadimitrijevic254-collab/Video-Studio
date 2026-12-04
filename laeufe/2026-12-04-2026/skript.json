@@ -1,0 +1,167 @@
+{
+ "titel": "Die Sprachnachricht um 3 Uhr",
+ "hauptfigur_aussehen": "A 25-year-old woman with dark shoulder-length hair, dark eyes, wearing a simple grey sweater.",
+ "beschreibung": "Was würdest du tun, wenn deine eigene Nummer dir nachts Nachrichten schickt? 😱 #grusel #storytime #creepy #thriller #mystery",
+ "bilder": [
+  {
+   "id": "b1",
+   "szene": "Dark bedroom at night, a woman sitting up in bed looking startled at a glowing smartphone screen, dim ambient light."
+  },
+  {
+   "id": "b2",
+   "szene": "Dark bedroom, close portrait of the woman holding the phone to her ear with a tense, worried face."
+  },
+  {
+   "id": "b3",
+   "szene": "Dimly lit kitchen in the morning, the woman sitting at a table with a coffee cup, looking exhausted and pale."
+  },
+  {
+   "id": "b4",
+   "szene": "Bright office space, a male customer service agent wearing a headset, looking confused at a laptop screen."
+  },
+  {
+   "id": "b5",
+   "szene": "Bedroom in complete darkness, the woman tucked under the blanket, wide terrified eyes visible in the dim light."
+  },
+  {
+   "id": "b6",
+   "szene": "Dark bedroom, a smartphone lying on the nightstand glowing intense blue, illuminating the woman's shocked face."
+  },
+  {
+   "id": "b7",
+   "szene": "Dark bedroom scene, the bedroom door is slowly opening into a dark hallway, shadowy silhouette visible, woman frozen in fear."
+  }
+ ],
+ "zeilen": [
+  {
+   "rolle": "erzaehlerin",
+   "text": "Jede Nacht um genau drei Uhr vibriert mein Handy.",
+   "bild": "b1",
+   "effekt": "vibration",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Es ist eine Sprachnachricht von meiner eigenen Nummer.",
+   "bild": "b1",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Das *erste* Mal hielt ich es für einen Systemfehler.",
+   "bild": "b1",
+   "kamera": "raus"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Ich drückte auf Play.",
+   "bild": "b2",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Aus dem Lautsprecher kam nur leises Atmen.",
+   "bild": "b2",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Und ein gleichmäßiges Ticken im Hintergrund.",
+   "bild": "b2",
+   "effekt": "ticken",
+   "kamera": "raus"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "In der zweiten Nacht flüsterte die Stimme etwas.",
+   "bild": "b3",
+   "kamera": "links"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Sie nannte meine genaue Adresse.",
+   "bild": "b3",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Am nächsten Morgen rief ich meinen Anbieter an.",
+   "bild": "b3",
+   "kamera": "rechts"
+  },
+  {
+   "rolle": "mann",
+   "text": "„Von Ihrer Nummer gab es nachts keine Aktivität.“",
+   "bild": "b4",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "„Aber ich habe die Nachrichten doch gehört!“",
+   "bild": "b4",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "mann",
+   "text": "„Technisch ist das absolut unmöglich.“",
+   "bild": "b4",
+   "kamera": "raus"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "In der dritten Nacht wartete ich zitternd im Bett.",
+   "bild": "b5",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Punkt drei Uhr blieb mein Handy *still*.",
+   "bild": "b5",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Ich atmete erleichtert auf.",
+   "bild": "b5",
+   "kamera": "raus"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Doch plötzlich leuchtete das Display hell auf.",
+   "bild": "b6",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Auf dem Schirm stand eine kurze Nachricht.",
+   "bild": "b6",
+   "kamera": "ruhig",
+   "schild": "ICH BIN SCHON HIER"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Dann startete die Sprachnachricht ganz von alleine.",
+   "bild": "b6",
+   "kamera": "raus"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Aus dem Lautsprecher ertönte ein langes Knarzen.",
+   "bild": "b7",
+   "effekt": "knarzen",
+   "kamera": "rein"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Genau im selben Moment ging meine Schlafzimmertür auf.",
+   "bild": "b7",
+   "kamera": "ruhig"
+  },
+  {
+   "rolle": "erzaehlerin",
+   "text": "Würdest du das Licht anmachen?",
+   "bild": "b7",
+   "kamera": "raus"
+  }
+ ]
+}
