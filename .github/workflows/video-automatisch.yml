@@ -61,6 +61,7 @@ jobs:
           IDEE: ${{ steps.lauf.outputs.idee }}
         run: |
           pip install --quiet numpy pillow
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           python werkzeuge/pipeline.py vorbereiten "$IDEE"
 
       - uses: actions/setup-node@v4
