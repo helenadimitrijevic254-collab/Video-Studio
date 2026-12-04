@@ -2,10 +2,13 @@
   "buffer": {
     "organisation_id": "6b12f5b20099d66d9271cd4b",
     "kanal_id": "6b12f6308541f09ecb4664df",
-    "postzeiten": ["18:00"],
+    "postzeiten": [
+      "18:00"
+    ],
     "zeitzone": "Europe/Berlin",
-    "als_entwurf": true,
-    "ki_kennzeichnung": true
+    "als_entwurf": false,
+    "ki_kennzeichnung": true,
+    "automatisch_hochladen": false
   },
   "stimmen": {
     "erzaehlerin": "Sulafat",
@@ -16,9 +19,19 @@
     "junge": "Puck"
   },
   "modelle": {
-    "text": ["gemini-3.6-flash", "gemini-2.5-flash"],
-    "bild": ["gemini-2.5-flash-image", "gemini-3.1-flash-image"],
-    "stimme": ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]
+    "text": [
+      "gemini-3.6-flash",
+      "gemini-2.5-flash"
+    ],
+    "bild": [
+      "gemini-2.5-flash-image",
+      "gemini-3.1-flash-image"
+    ],
+    "stimme": [
+      "gemini-3.8-flash-tts",
+      "gemini-3.1-flash-tts-preview",
+      "gemini-2.5-flash-preview-tts"
+    ]
   },
   "bilder_ersatz_pollinations": true
 }

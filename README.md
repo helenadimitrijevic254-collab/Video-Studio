@@ -18,6 +18,7 @@ Protokoll und Skript jedes Laufs: `laeufe/<datum>/`.
 ## Einstellungen (`config.json`)
 
 - `buffer.postzeiten` – Uhrzeiten zum Posten, z. B. `["18:00"]`
+- `buffer.automatisch_hochladen` – `false` = Video wartet auf Helenas Freigabe im Chat, Claude plant es danach in Buffer ein
 - `buffer.als_entwurf` – `true` = Video landet als Entwurf in Buffer, `false` = wird automatisch gepostet
 - `stimmen` – Gemini-Stimme je Rolle
 

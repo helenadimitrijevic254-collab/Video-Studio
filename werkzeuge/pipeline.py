@@ -550,6 +550,9 @@ def gql_text(t: str) -> str:
 
 def posten(video_pfad: str) -> None:
     video = pathlib.Path(video_pfad)
+    if not CONFIG["buffer"].get("automatisch_hochladen", False):
+        log("Video liegt im Lager und wartet auf Helenas Freigabe im Chat. Noch nicht bei Buffer.")
+        return
     skript = json.loads((LAUF_ORDNER / "skript.json").read_text(encoding="utf-8"))
     try:
         asset = buffer_hochladen(video)
