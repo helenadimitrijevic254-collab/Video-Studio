@@ -231,9 +231,20 @@ def bild_zuschneiden(roh: bytes, ziel: pathlib.Path, ersatz: bool = False) -> No
     bild.resize((1080, 1920), Image.LANCZOS).save(ziel, "JPEG", quality=90)
 
 
-def bild_gemini(prompt: str) -> bytes:
+def bild_gemini(prompt: str, extra: list[bytes] | None = None) -> bytes:
+    """Bild im Stil der Vorlagen aus stil/ (Helenas freigegebene Cartoon-Bilder)."""
+    teile_ein = []
+    for datei in sorted((ORDNER / "stil").glob("*.jpg"))[:3]:
+        teile_ein.append({"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(datei.read_bytes()).decode()}})
+    for roh in extra or []:
+        teile_ein.append({"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(roh).decode()}})
+    text = ("Draw a NEW image in exactly the same cartoon style as the reference images "
+            "(same line thickness, flat colors, big round eyes, dark purple-blue night palette). "
+            "Do not copy their scenes or characters unless asked. "
+            + ("The last reference shows the main character: keep her look identical. " if extra else "")
+            + prompt)
     _, antwort = gemini(CONFIG["modelle"]["bild"], {
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "contents": [{"role": "user", "parts": teile_ein + [{"text": text}]}],
         "generationConfig": {"responseModalities": ["IMAGE"], "imageConfig": {"aspectRatio": "9:16"}},
     })
     for t in teile(antwort):
@@ -259,13 +270,14 @@ def bilder_machen(skript: dict) -> dict[str, str]:
         alt.unlink()
     pfade = {}
     quelle_gemini = True
+    erstes = None
     for i, b in enumerate(skript["bilder"]):
         prompt = f"{BILD_STIL}Scene: {b['szene']}. Main character (if shown): {skript['hauptfigur_aussehen']}"
         datei = ziel / f"{i + 1:02d}.jpg"
         roh = None
         if quelle_gemini:
             try:
-                roh = bild_gemini(prompt)
+                roh = bild_gemini(prompt, [erstes] if erstes else None)
             except RuntimeError as fehler:
                 log(f"Gemini-Bilder gehen nicht ({str(fehler)[:200]}).")
                 quelle_gemini = False
@@ -275,6 +287,8 @@ def bilder_machen(skript: dict) -> dict[str, str]:
             roh = bild_pollinations(prompt, i)
             time.sleep(48)  # Gratis-Grenze: 1 Bild alle 45 Sekunden
         bild_zuschneiden(roh, datei, ersatz=not quelle_gemini)
+        if quelle_gemini and erstes is None:
+            erstes = datei.read_bytes()
         pfade[b["id"]] = f"bilder/{datei.name}"
     log(f"{len(pfade)} Bilder erstellt ({'Gemini' if quelle_gemini else 'Ersatz: Pollinations'}).")
     return pfade
@@ -286,7 +300,7 @@ def ohne_sterne(t: str) -> str:
     return t.replace("*", "")
 
 
-def tts(texte: list[str], stimme: str, rolle: str, art: str | None = None) -> tuple[bytes, int]:
+def tts(texte: list[str], stimme: str, rolle: str, art: str | None = None, nur_text: bool = False) -> tuple[bytes, int]:
     """Spricht mehrere Zeilen in EINER Anfrage (spart das Tageslimit). Gibt PCM-Daten (16 bit mono) und Rate."""
     art = art or {
         "erzaehlerin": "ruhig, flüssig, etwas geheimnisvoll, normales Erzähltempo",
@@ -297,8 +311,13 @@ def tts(texte: list[str], stimme: str, rolle: str, art: str | None = None) -> tu
         "frau": "Frau, besorgt, langsam",
     }.get(rolle, "ruhig, normales Tempo")
     absaetze = "\n\n".join(ohne_sterne(t) for t in texte)
-    prompt = (f"Lies den folgenden deutschen Text vor ({art}). Mach nach jedem Absatz eine deutliche Pause "
-              f"von etwa einer Sekunde. Lies nur den Text, sonst nichts.\n\n{absaetze}")
+    if nur_text:
+        prompt = absaetze
+    elif len(texte) == 1:
+        prompt = f"Sprich {art}: {absaetze}"
+    else:
+        prompt = (f"Lies den folgenden deutschen Text vor ({art}). Mach nach jedem Absatz eine deutliche Pause "
+                  f"von etwa einer Sekunde. Lies nur den Text, sonst nichts.\n\n{absaetze}")
     _, antwort = gemini(CONFIG["modelle"]["stimme"], {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
@@ -331,6 +350,9 @@ def aufteilen(pcm: bytes, rate: int, texte: list[str]) -> list[tuple[int, int]]:
         raise RuntimeError("Aufnahme ist stumm")
     anfang, ende = laut[0], laut[-1] + 1
     if len(texte) == 1:
+        sek = (ende - anfang) * 0.02
+        if sek > len(ohne_sterne(texte[0])) * 0.11 + 2.0:
+            raise RuntimeError(f"Aufnahme zu lang ({sek:.1f}s für {len(texte[0])} Zeichen), vermutlich Anweisung mitgelesen")
         return [(anfang * fenster, ende * fenster)]
     # Pausen (Folgen stiller Fenster) innerhalb der Sprache
     pausen = []
@@ -391,6 +413,20 @@ def aufteilen(pcm: bytes, rate: int, texte: list[str]) -> list[tuple[int, int]]:
     return stuecke
 
 
+def einzeln(text: str, stimme: str, rolle: str, art: str | None = None):
+    """Eine Zeile sprechen; bei zu langer Aufnahme erneut, zuletzt ohne Stil-Anweisung."""
+    letzter = None
+    for versuch in range(3):
+        pcm, rate = tts([text], stimme, rolle, art, nur_text=versuch == 2)
+        try:
+            (a, e), = aufteilen(pcm, rate, [text])
+            return pcm, rate, (a, e)
+        except RuntimeError as fehler:
+            letzter = fehler
+            print(f"  Zeile neu ({fehler})", flush=True)
+    raise RuntimeError(str(letzter))
+
+
 def wav_schreiben(datei: pathlib.Path, pcm: bytes, rate: int) -> float:
     rand = b"\x00\x00" * int(rate * 0.06)
     with wave.open(str(datei), "wb") as w:
@@ -428,8 +464,7 @@ def stimmen_machen(skript: dict) -> list[str]:
                     wav_schreiben(ziel / dateien[i], pcm[a * 2:e * 2], rate)
             else:
                 for i, t in zip(block, btexte):
-                    pcm1, rate1 = tts([t], stimme, rolle)
-                    (a, e), = aufteilen(pcm1, rate1, [t])
+                    pcm1, rate1, (a, e) = einzeln(t, stimme, rolle)
                     wav_schreiben(ziel / dateien[i], pcm1[a * 2:e * 2], rate1)
                     time.sleep(4)
         log(f"Stimme „{stimme}“ für {rolle}: {len(nummern)} Zeilen.")

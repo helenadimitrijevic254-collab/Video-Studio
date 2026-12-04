@@ -51,8 +51,7 @@ for rolle, nummern in rollen.items():
             print(f"{rolle}: Sammelaufnahme klappte nicht ({str(fehler)[:150]}), einzeln …", flush=True)
             stuecke = []
             for t in btexte:
-                pcm1, rate1 = p.tts([t], s["stimme"], rolle, s.get("art"))
-                (a, e), = p.aufteilen(pcm1, rate1, [t])
+                pcm1, rate1, (a, e) = p.einzeln(t, s["stimme"], rolle, s.get("art"))
                 stuecke.append((pcm1[a * 2:e * 2], rate1))
         for i, (stueck, rate) in zip(block, stuecke):
             p.wav_schreiben(ziel / zeilen[i]["datei"], stueck, rate)
