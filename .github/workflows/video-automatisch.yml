@@ -1,0 +1,103 @@
+name: Video automatisch (Skript, Bilder, Stimme, Video, Buffer)
+
+on:
+  schedule:
+    # täglich 08:00 Uhr Berlin (07:00 UTC im Winter). Gepostet wird zur Zeit in config.json.
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+    inputs:
+      idee:
+        description: "Idee (leer = Gemini denkt sich etwas aus)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths: ["auftraege/start.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: video-automatisch
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Lauf vorbereiten
+        id: lauf
+        env:
+          IDEE_EINGABE: ${{ inputs.idee }}
+        run: |
+          echo "id=$(TZ=Europe/Berlin date +%Y-%m-%d-%H%M)" >> "$GITHUB_OUTPUT"
+          IDEE="$IDEE_EINGABE"
+          if [ -z "$IDEE" ] && [ -f auftraege/start.txt ]; then IDEE="$(head -c 600 auftraege/start.txt)"; fi
+          { echo "idee<<IDEE_ENDE"; echo "$IDEE"; echo "IDEE_ENDE"; } >> "$GITHUB_OUTPUT"
+          if [ -z "$GEMINI_API_KEY" ] || [ -z "$BUFFER_API_KEY" ]; then
+            echo "Es fehlen noch Schlüssel (GEMINI_API_KEY und/oder BUFFER_API_KEY). Kein Video heute." >> "$GITHUB_STEP_SUMMARY"
+            echo "bereit=nein" >> "$GITHUB_OUTPUT"
+          else
+            echo "bereit=ja" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.lauf.outputs.bereit == 'ja'
+        with:
+          python-version: "3.12"
+
+      - name: Skript, Bilder und Stimme
+        if: steps.lauf.outputs.bereit == 'ja'
+        env:
+          LAUF_ID: ${{ steps.lauf.outputs.id }}
+          IDEE: ${{ steps.lauf.outputs.idee }}
+        run: |
+          pip install --quiet numpy pillow
+          python werkzeuge/pipeline.py vorbereiten "$IDEE"
+
+      - uses: actions/setup-node@v4
+        if: steps.lauf.outputs.bereit == 'ja'
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: studio/package-lock.json
+
+      - name: Video rendern
+        if: steps.lauf.outputs.bereit == 'ja'
+        working-directory: studio
+        run: |
+          npm ci --no-audit --no-fund
+          npx remotion render Reel out/reel.mp4
+          cp out/reel.mp4 "../${{ steps.lauf.outputs.id }}.mp4"
+
+      - name: Im GitHub-Lager ablegen (Release)
+        if: steps.lauf.outputs.bereit == 'ja'
+        env:
+          LAUF_ID: ${{ steps.lauf.outputs.id }}
+        run: |
+          TITEL=$(python -c "import json;print(json.load(open('laeufe/$LAUF_ID/skript.json'))['titel'])")
+          gh release create "video-$LAUF_ID" "$LAUF_ID.mp4" --title "$TITEL" --notes-file "laeufe/$LAUF_ID/protokoll.md"
+          echo "- Video: https://github.com/${{ github.repository }}/releases/tag/video-$LAUF_ID" >> "laeufe/$LAUF_ID/protokoll.md"
+
+      - name: Bei Buffer einplanen
+        if: steps.lauf.outputs.bereit == 'ja'
+        env:
+          LAUF_ID: ${{ steps.lauf.outputs.id }}
+        run: python werkzeuge/pipeline.py posten "$LAUF_ID.mp4"
+
+      - name: Protokoll speichern
+        if: always() && steps.lauf.outputs.bereit == 'ja'
+        run: |
+          if [ "${{ job.status }}" != "success" ]; then mkdir -p "laeufe/${{ steps.lauf.outputs.id }}"; echo "- FEHLER: Lauf abgebrochen (Status ${{ job.status }}), Details im Actions-Log." >> "laeufe/${{ steps.lauf.outputs.id }}/protokoll.md"; fi
+          git config user.name "video-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add laeufe
+          git commit -m "Lauf ${{ steps.lauf.outputs.id }}" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

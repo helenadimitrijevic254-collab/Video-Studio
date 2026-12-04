@@ -2,24 +2,27 @@
 
 Helenas Storytime-Reels: Skripte, Automatisierung und fertige Videos.
 
-## So läuft ein neues Video
+## So läuft es automatisch
 
-1. **Skript:** Unter „Actions“ → „Skript schreiben (Gemini)“ → „Run workflow“ eine Idee eintippen.
-   Der Entwurf landet nach etwa einer Minute in `skripte/entwuerfe/`.
-2. **Freigabe:** Erst wenn Helena Geschichte, Bilder und Stimmen okay findet, wird das Video gebaut.
-   Freigegebene Skripte kommen nach `skripte/freigegeben/`.
-3. **Video ablegen:** Fertige, freigegebene Videos kommen als „Release“ ins Lager (nicht in den normalen Ordner,
-   weil MP4-Dateien zu groß sind). So haben sie einen öffentlichen Link, den Buffer abholen kann.
-4. **Posten:** Buffer postet das Video zur festen Zeit auf TikTok.
+Jeden Tag um 08:00 Uhr (Berlin) startet „Video automatisch“:
 
-## Ordner
+1. **Skript:** Gemini schreibt eine neue Grusel-Story (Stil wie `skripte/beispiele/`).
+2. **Bilder:** Gemini zeichnet 5 bis 8 Bilder im flachen Nacht-Stil (Ersatz: Pollinations).
+3. **Stimme:** Gemini spricht jede Figur mit eigener Stimme (kostenlos, keine ElevenLabs-Kosten).
+4. **Video:** Remotion baut das Hochformat-Video mit Untertiteln (`studio/`).
+5. **Lager:** Das Video wird als Release hier abgelegt.
+6. **Buffer:** Das Video wird hochgeladen und zur Zeit aus `config.json` auf TikTok geplant.
 
-- `skripte/beispiele/` – Geschichten, die gut ankamen (Stil-Vorbild für Gemini)
-- `skripte/entwuerfe/` – neue Entwürfe von Gemini, noch nicht freigegeben
-- `skripte/freigegeben/` – von Helena freigegebene Skripte
-- `werkzeuge/` – kleine Programme für den Ablauf
+Protokoll und Skript jedes Laufs: `laeufe/<datum>/`.
+
+## Einstellungen (`config.json`)
+
+- `buffer.postzeiten` – Uhrzeiten zum Posten, z. B. `["18:00"]`
+- `buffer.als_entwurf` – `true` = Video landet als Entwurf in Buffer, `false` = wird automatisch gepostet
+- `stimmen` – Gemini-Stimme je Rolle
 
 ## Schlüssel
 
-Schlüssel stehen nie in Dateien, nur unter Settings → Secrets → Actions:
+Nur unter Settings → Secrets → Actions, nie in Dateien:
 - `GEMINI_API_KEY` – Google AI Studio
+- `BUFFER_API_KEY` – Buffer → Settings → API

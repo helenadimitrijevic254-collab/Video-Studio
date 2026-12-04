@@ -1,0 +1,40 @@
+[
+ {
+  "datei": "01.wav",
+  "text": "Jede Nacht um zwei klingelt es an meiner Tür.",
+  "bild": "bilder/01.jpg",
+  "kamera": "rein",
+  "schild": {
+   "text": "NICHT ÖFFNEN",
+   "x": 540,
+   "y": 820,
+   "breite": 460,
+   "farbe": "#D7263D"
+  },
+  "effekt": {
+   "datei": "klingel.wav",
+   "lautstaerke": 0.55
+  },
+  "pauseDanach": 0.3
+ },
+ {
+  "datei": "02.wav",
+  "text": "Die Kamera zeigt *niemanden*.",
+  "bild": "bilder/01.jpg",
+  "pauseDanach": 0.6
+ },
+ {
+  "datei": "03.wav",
+  "text": "„Ich weiß, dass du wach bist.“",
+  "bild": "bilder/02.jpg",
+  "kamera": "rechts",
+  "dialog": true,
+  "pauseDanach": 0.45
+ },
+ {
+  "datei": "04.wav",
+  "text": "Ich wohne allein. Seit gestern nicht mehr.",
+  "bild": "bilder/02.jpg",
+  "pauseDanach": 0.3
+ }
+]
