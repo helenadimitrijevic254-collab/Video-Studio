@@ -19,12 +19,12 @@ permissions:
 
 concurrency:
   group: video-automatisch
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 75
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
@@ -55,6 +55,7 @@ jobs:
 
       - name: Skript, Bilder und Stimme
         if: steps.lauf.outputs.bereit == 'ja'
+        timeout-minutes: 30
         env:
           LAUF_ID: ${{ steps.lauf.outputs.id }}
           IDEE: ${{ steps.lauf.outputs.idee }}
@@ -71,6 +72,7 @@ jobs:
 
       - name: Video rendern
         if: steps.lauf.outputs.bereit == 'ja'
+        timeout-minutes: 25
         working-directory: studio
         run: |
           npm ci --no-audit --no-fund

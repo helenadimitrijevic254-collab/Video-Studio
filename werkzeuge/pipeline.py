@@ -54,7 +54,7 @@ def abbruch(text: str) -> None:
 
 # ---------------------------------------------------------------- HTTP
 
-def http(url: str, daten=None, kopf=None, methode=None, roh: bytes | None = None, versuche: int = 6, zeit: int = 300):
+def http(url: str, daten=None, kopf=None, methode=None, roh: bytes | None = None, versuche: int = 4, zeit: int = 180):
     """JSON-Anfrage mit Wiederholung bei 429/5xx. Gibt (status, json|bytes) zurück."""
     kopf = dict(kopf or {})
     koerper = roh
@@ -73,11 +73,14 @@ def http(url: str, daten=None, kopf=None, methode=None, roh: bytes | None = None
                     return antwort.status, inhalt
         except urllib.error.HTTPError as fehler:
             text = fehler.read().decode(errors="replace")
+            kein_kontingent = fehler.code == 429 and ("limit: 0" in text or "PerDay" in text or "per day" in text.lower())
+            if kein_kontingent:
+                raise RuntimeError(f"HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {text[:400]}") from None
             if fehler.code in (429, 500, 502, 503, 504) and versuch < versuche - 1:
                 m = re.search(r'"retryDelay":\s*"(\d+)', text)
                 pause = int(m.group(1)) + 2 if m else warte
                 print(f"  {fehler.code}, warte {pause}s …", flush=True)
-                time.sleep(min(pause, 120))
+                time.sleep(min(pause, 65))
                 warte = min(warte * 2, 120)
                 continue
             raise RuntimeError(f"HTTP {fehler.code}: {text[:600]}") from None
