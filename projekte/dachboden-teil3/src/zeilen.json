@@ -1,0 +1,155 @@
+[
+ {
+  "datei": "01.wav",
+  "text": "Teil 3. Das Ende.",
+  "bild": "bilder/13_leiter_unten.jpg"
+ },
+ {
+  "datei": "02.wav",
+  "text": "Oma flüstert ins Telefon:",
+  "bild": "bilder/02_handy_oma.jpg",
+  "leise": true
+ },
+ {
+  "datei": "03.wav",
+  "text": "„Nimm den *Schlüssel* aus dem Brief.",
+  "bild": "bilder/04_geister_oma.jpg",
+  "mundBild": "bilder/04_geister_oma_offen.jpg",
+  "sprecher": "oma",
+  "telefon": true,
+  "tempo": 1.6
+ },
+ {
+  "datei": "04.wav",
+  "text": "Mach die Klappe zu und schließ *ab*.",
+  "bild": "bilder/04_geister_oma.jpg",
+  "mundBild": "bilder/04_geister_oma_offen.jpg",
+  "sprecher": "oma",
+  "telefon": true,
+  "tempo": 1.6
+ },
+ {
+  "datei": "05.wav",
+  "text": "Egal, was du *hörst*.“",
+  "bild": "bilder/04_geister_oma.jpg",
+  "mundBild": "bilder/04_geister_oma_offen.jpg",
+  "sprecher": "oma",
+  "telefon": true,
+  "pauseDanach": 0.6,
+  "tempo": 1.6
+ },
+ {
+  "datei": "06.wav",
+  "text": "Ich steige die Leiter hoch.",
+  "bild": "bilder/14_leiter_hoch.jpg",
+  "gefuehl": "angst",
+  "effekt": {
+   "datei": "knarzen.wav",
+   "lautstaerke": 0.5
+  },
+  "tempo": 1.1
+ },
+ {
+  "datei": "07.wav",
+  "text": "Im Dunkeln leuchten zwei *Augen*.",
+  "bild": "bilder/15_augen_dunkel.jpg",
+  "gefuehl": "angst",
+  "leise": true,
+  "tempo": 1.1
+ },
+ {
+  "datei": "08.wav",
+  "text": "„Schatz, mach doch *auf*.“",
+  "bild": "bilder/15_augen_dunkel.jpg",
+  "sprecher": "oma",
+  "pauseDanach": 0.5,
+  "tempo": 1.6
+ },
+ {
+  "datei": "09.wav",
+  "text": "Ich *knalle* die Klappe zu.",
+  "bild": "bilder/09_decke_knarrt.jpg",
+  "gefuehl": "angst",
+  "effekt": {
+   "datei": "schlag.wav",
+   "lautstaerke": 0.9
+  },
+  "tempo": 1.1
+ },
+ {
+  "datei": "10.wav",
+  "text": "Schloss dran. Schlüssel *rum*.",
+  "bild": "bilder/09_decke_knarrt.jpg",
+  "gefuehl": "angst",
+  "tempo": 1.1
+ },
+ {
+  "datei": "11.wav",
+  "text": "Dann ist es *still*.",
+  "bild": "bilder/09_decke_knarrt.jpg",
+  "leise": true,
+  "pauseDanach": 0.8
+ },
+ {
+  "datei": "12.wav",
+  "text": "Oma sagt leise:",
+  "bild": "bilder/02_handy_oma.jpg",
+  "leise": true
+ },
+ {
+  "datei": "13.wav",
+  "text": "„Jetzt passt *du* auf ihn auf. So wie ich.“",
+  "bild": "bilder/04_geister_oma.jpg",
+  "mundBild": "bilder/04_geister_oma_offen.jpg",
+  "sprecher": "oma",
+  "telefon": true,
+  "pauseDanach": 0.6,
+  "tempo": 1.6
+ },
+ {
+  "datei": "14.wav",
+  "text": "Dann ist der Anruf *weg*.",
+  "bild": "bilder/16_anruf_beendet.jpg"
+ },
+ {
+  "datei": "15.wav",
+  "text": "Anrufdauer: null Sekunden.",
+  "bild": "bilder/16_anruf_beendet.jpg",
+  "gefuehl": "angst",
+  "effekt": {
+   "datei": "schlag.wav",
+   "lautstaerke": 0.5
+  },
+  "tempo": 1.1
+ },
+ {
+  "datei": "16.wav",
+  "text": "Am nächsten Morgen hänge ich einen Zettel an die Klappe:",
+  "bild": "bilder/17_zettel_klappe.jpg"
+ },
+ {
+  "datei": "17.wav",
+  "text": "*Geh nie auf den Dachboden.*",
+  "bild": "bilder/17_zettel_klappe.jpg",
+  "farbe": "#FFD23A",
+  "pauseDanach": 0.6
+ },
+ {
+  "datei": "18.wav",
+  "text": "Oma ruft seitdem jeden Sonntag an.",
+  "bild": "bilder/18_morgen_haus.jpg"
+ },
+ {
+  "datei": "19.wav",
+  "text": "Nur um zu fragen, ob die Klappe noch *zu* ist.",
+  "bild": "bilder/18_morgen_haus.jpg",
+  "pauseDanach": 0.8
+ },
+ {
+  "datei": "20.wav",
+  "text": "Hättest du sie zugemacht?",
+  "bild": "bilder/18_morgen_haus.jpg",
+  "umfrage": true,
+  "pauseDanach": 3.5
+ }
+]

@@ -1,0 +1,63 @@
+name: Stimme einsetzen (fertige Teile)
+
+on:
+  workflow_dispatch:
+    inputs:
+      projekte:
+        description: "Ordner unter projekte/, mit Leerzeichen getrennt"
+        required: true
+  push:
+    branches: [main]
+    paths: ["auftraege/stimme.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stimme-einsetzen
+  cancel-in-progress: true
+
+jobs:
+  stimme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Teile vertonen und rendern
+        env:
+          EINGABE: ${{ inputs.projekte }}
+        run: |
+          pip install --quiet numpy pillow
+          LISTE="$EINGABE"
+          [ -z "$LISTE" ] && LISTE="$(cat auftraege/stimme.txt)"
+          STAND=$(TZ=Europe/Berlin date +%Y-%m-%d-%H%M)
+          mkdir -p laeufe/stimme-$STAND
+          PROTO="laeufe/stimme-$STAND/protokoll.md"
+          for P in $LISTE; do
+            echo "== $P"
+            if ! LAUF_ID="stimme-$STAND" python werkzeuge/stimme_einsetzen.py "projekte/$P" >> "$PROTO" 2>&1; then
+              echo "- FEHLER bei $P (Stimme)" >> "$PROTO"; tail -5 "$PROTO"; continue
+            fi
+            ( cd "projekte/$P" && npm ci --no-audit --no-fund --silent && npx remotion render Reel out/reel.mp4 ) || { echo "- FEHLER bei $P (Rendern)" >> "$PROTO"; continue; }
+            cp "projekte/$P/out/reel.mp4" "$P-stimme.mp4"
+            gh release create "$P-stimme-$STAND" "$P-stimme.mp4" --title "$P mit Stimme" --notes "Nur Stimme eingesetzt, sonst unverändert." \
+              && echo "- OK $P: https://github.com/${{ github.repository }}/releases/download/$P-stimme-$STAND/$P-stimme.mp4" >> "$PROTO"
+          done
+          cat "$PROTO"
+      - name: Protokoll speichern
+        if: always()
+        run: |
+          git config user.name "video-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add laeufe
+          git commit -m "Stimme eingesetzt" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

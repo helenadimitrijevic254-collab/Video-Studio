@@ -286,9 +286,9 @@ def ohne_sterne(t: str) -> str:
     return t.replace("*", "")
 
 
-def tts(texte: list[str], stimme: str, rolle: str) -> tuple[bytes, int]:
+def tts(texte: list[str], stimme: str, rolle: str, art: str | None = None) -> tuple[bytes, int]:
     """Spricht mehrere Zeilen in EINER Anfrage (spart das Tageslimit). Gibt PCM-Daten (16 bit mono) und Rate."""
-    art = {
+    art = art or {
         "erzaehlerin": "ruhig, flüssig, etwas geheimnisvoll, normales Erzähltempo",
         "erzaehler": "ruhig, tief, geheimnisvoll, normales Erzähltempo",
         "maedchen": "junges Mädchen, leise, etwas unheimlich, langsam",

@@ -1,0 +1,143 @@
+[
+ {
+  "datei": "01.wav",
+  "text": "Teil 2. Ich bin nicht hochgegangen.",
+  "bild": "bilder/09_decke_knarrt.jpg",
+  "gefuehl": "angst",
+  "tempo": 1.1
+ },
+ {
+  "datei": "02.wav",
+  "text": "Ich habe die ganze Nacht das Licht angelassen.",
+  "bild": "bilder/03_sie_geht_ran.jpg",
+  "mundBild": "bilder/03_sie_geht_ran_offen.jpg"
+ },
+ {
+  "datei": "03.wav",
+  "text": "Um *drei Uhr drei* klingelt mein Handy wieder.",
+  "bild": "bilder/02_handy_oma.jpg",
+  "gefuehl": "angst",
+  "effekt": {
+   "datei": "vibration.wav",
+   "lautstaerke": 0.5
+  },
+  "tempo": 1.1
+ },
+ {
+  "datei": "04.wav",
+  "text": "„Er wird *ungeduldig*.“",
+  "bild": "bilder/04_geister_oma.jpg",
+  "mundBild": "bilder/04_geister_oma_offen.jpg",
+  "sprecher": "oma",
+  "telefon": true,
+  "pauseDanach": 0.7,
+  "effekt": {
+   "datei": "rauschen.wav",
+   "lautstaerke": 0.15
+  },
+  "tempo": 1.6
+ },
+ {
+  "datei": "05.wav",
+  "text": "Über mir laufen *Schritte*.",
+  "bild": "bilder/10_frau_angst.jpg",
+  "mundBild": "bilder/10_frau_angst_offen.jpg",
+  "gefuehl": "angst",
+  "effekt": {
+   "datei": "knarzen.wav",
+   "lautstaerke": 0.5
+  },
+  "tempo": 1.1
+ },
+ {
+  "datei": "06.wav",
+  "text": "Ich renne in Omas Küche.",
+  "bild": "bilder/11_kueche.jpg",
+  "gefuehl": "angst",
+  "tempo": 1.1
+ },
+ {
+  "datei": "07.wav",
+  "text": "In ihrer Schublade liegt ein *Brief*. Für mich.",
+  "bild": "bilder/12_brief.jpg"
+ },
+ {
+  "datei": "08.wav",
+  "text": "„Der Dachboden ist nicht abgeschlossen, damit nichts *reinkommt*.",
+  "bild": "bilder/12_brief.jpg",
+  "sprecher": "oma",
+  "farbe": "#FFD23A",
+  "tempo": 1.6
+ },
+ {
+  "datei": "09.wav",
+  "text": "Sondern damit er nicht *rauskommt*.“",
+  "bild": "bilder/12_brief.jpg",
+  "sprecher": "oma",
+  "pauseDanach": 0.7,
+  "effekt": {
+   "datei": "schlag.wav",
+   "lautstaerke": 0.4
+  },
+  "tempo": 1.6
+ },
+ {
+  "datei": "10.wav",
+  "text": "Dann höre ich, wie oben die *Leiter* runterfährt.",
+  "bild": "bilder/13_leiter_unten.jpg",
+  "gefuehl": "angst",
+  "effekt": {
+   "datei": "knarzen.wav",
+   "lautstaerke": 0.6
+  },
+  "tempo": 1.1
+ },
+ {
+  "datei": "11.wav",
+  "text": "Und von oben ruft Omas Stimme:",
+  "bild": "bilder/13_leiter_unten.jpg",
+  "leise": true
+ },
+ {
+  "datei": "12.wav",
+  "text": "„Komm *hoch*, Schatz.“",
+  "bild": "bilder/13_leiter_unten.jpg",
+  "sprecher": "oma",
+  "pauseDanach": 0.7,
+  "tempo": 1.6
+ },
+ {
+  "datei": "13.wav",
+  "text": "Aber Oma ist noch am *Telefon*.",
+  "bild": "bilder/02_handy_oma.jpg",
+  "gefuehl": "angst",
+  "tempo": 1.1
+ },
+ {
+  "datei": "14.wav",
+  "text": "Und sie flüstert:",
+  "bild": "bilder/04_geister_oma.jpg",
+  "leise": true
+ },
+ {
+  "datei": "15.wav",
+  "text": "„Das bin *nicht* ich.“",
+  "bild": "bilder/04_geister_oma.jpg",
+  "mundBild": "bilder/04_geister_oma_offen.jpg",
+  "sprecher": "oma",
+  "telefon": true,
+  "pauseDanach": 0.6,
+  "effekt": {
+   "datei": "schlag.wav",
+   "lautstaerke": 0.5
+  },
+  "tempo": 1.6
+ },
+ {
+  "datei": "16.wav",
+  "text": "Würdest du hochgehen?",
+  "bild": "bilder/13_leiter_unten.jpg",
+  "umfrage": true,
+  "pauseDanach": 3.5
+ }
+]

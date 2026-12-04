@@ -1,0 +1,162 @@
+[
+ {
+  "datei": "01.wav",
+  "stimme": "erzaehlerin",
+  "text": "Ich habe mich *nicht* umgedreht.",
+  "bild": "bilder/17_frau_gestalt_eg.jpg",
+  "kamera": "rein"
+ },
+ {
+  "datei": "02.wav",
+  "stimme": "erzaehlerin",
+  "text": "Ich bin raus auf die Straße gelaufen und habe die ganze Nacht bei einer Freundin geschlafen.",
+  "bild": "bilder/t2_haus_nacht.jpg",
+  "kamera": "raus",
+  "pauseDanach": 0.8,
+  "effekt": {
+   "datei": "wind.wav",
+   "lautstaerke": 0.3
+  }
+ },
+ {
+  "datei": "03.wav",
+  "stimme": "erzaehlerin",
+  "text": "Am Morgen ging ich wieder runter zum Hausmeister.",
+  "bild": "bilder/10_kellerflur.jpg",
+  "kamera": "links",
+  "pauseDanach": 0.6,
+  "effekt": {
+   "datei": "schritte.wav",
+   "lautstaerke": 0.35
+  }
+ },
+ {
+  "datei": "04.wav",
+  "stimme": "erzaehlerin",
+  "text": "Er wartete schon auf mich.",
+  "bild": "bilder/03_hausmeister.jpg",
+  "kamera": "rein"
+ },
+ {
+  "datei": "05.wav",
+  "stimme": "hausmeister",
+  "text": "„Du hast ihn gesehen, oder?“",
+  "bild": "bilder/03_hausmeister.jpg",
+  "dialog": true
+ },
+ {
+  "datei": "06.wav",
+  "stimme": "erzaehlerin",
+  "text": "„Wen?“",
+  "bild": "bilder/13_erzaehlt.jpg",
+  "kamera": "ruhig",
+  "dialog": true
+ },
+ {
+  "datei": "07.wav",
+  "stimme": "hausmeister",
+  "text": "„Den Mann aus dem Aufzug. Herr Albers. Er hat hier gewohnt. Vierter Stock.“",
+  "bild": "bilder/t2_zeitung.jpg",
+  "kamera": "rein",
+  "dialog": true
+ },
+ {
+  "datei": "08.wav",
+  "stimme": "hausmeister",
+  "text": "„In *deiner* Wohnung.“",
+  "bild": "bilder/t2_zeitung.jpg",
+  "dialog": true,
+  "pauseDanach": 0.8,
+  "effekt": {
+   "datei": "schlag.wav",
+   "lautstaerke": 0.35
+  }
+ },
+ {
+  "datei": "09.wav",
+  "stimme": "erzaehlerin",
+  "text": "Mir wurde *eiskalt.*",
+  "bild": "bilder/14_gaensehaut.jpg",
+  "kamera": "rein",
+  "pauseDanach": 0.6
+ },
+ {
+  "datei": "10.wav",
+  "stimme": "hausmeister",
+  "text": "„Vor zehn Jahren ist er im Aufzug stecken geblieben. Um 23:11. Niemand hat ihn gehört.“",
+  "bild": "bilder/t2_hausmeister_dunkel.jpg",
+  "sprechtext": "Vor zehn Jahren ist er im Aufzug stecken geblieben. Um dreiundzwanzig Uhr elf. Niemand hat ihn gehört.",
+  "kamera": "rein",
+  "dialog": true
+ },
+ {
+  "datei": "11.wav",
+  "stimme": "erzaehlerin",
+  "text": "„Und was will er von mir?“",
+  "bild": "bilder/13_erzaehlt.jpg",
+  "dialog": true
+ },
+ {
+  "datei": "12.wav",
+  "stimme": "hausmeister",
+  "text": "„Er will *nach Hause.* Und da wohnst jetzt du.“",
+  "bild": "bilder/t2_hausmeister_dunkel.jpg",
+  "dialog": true,
+  "pauseDanach": 0.9
+ },
+ {
+  "datei": "13.wav",
+  "stimme": "erzaehlerin",
+  "text": "Am Abend ging ich nach oben. Ich musste ja irgendwann nach Hause.",
+  "bild": "bilder/t2_tuer_vierter.jpg",
+  "kamera": "rein",
+  "pauseDanach": 0.5
+ },
+ {
+  "datei": "14.wav",
+  "stimme": "erzaehlerin",
+  "text": "An meiner Tür klebte ein neuer Zettel.",
+  "bild": "bilder/t2_tuer_vierter.jpg",
+  "schild": {
+   "text": "DU BIST IN\n*MEINER WOHNUNG.*",
+   "x": 540,
+   "y": 820,
+   "breite": 520,
+   "drehung": -2
+  },
+  "effekt": {
+   "datei": "papier.wav",
+   "lautstaerke": 0.5
+  },
+  "pauseDanach": 0.6
+ },
+ {
+  "datei": "15.wav",
+  "stimme": "erzaehlerin",
+  "text": "Und dann hörte ich *Schritte.* Drinnen. In meiner Wohnung.",
+  "bild": "bilder/t2_tuer_spalt.jpg",
+  "kamera": "rein",
+  "effekt": {
+   "datei": "knarzen.wav",
+   "lautstaerke": 0.4
+  }
+ },
+ {
+  "datei": "16.wav",
+  "stimme": "erzaehlerin",
+  "text": "Die Tür ging einen Spalt auf.",
+  "bild": "bilder/t2_tuer_spalt.jpg",
+  "pauseDanach": 1.0,
+  "effekt": {
+   "datei": "aufzugtuer.wav",
+   "lautstaerke": 0.3
+  }
+ },
+ {
+  "datei": "17.wav",
+  "stimme": "erzaehlerin",
+  "text": "Teil 3 folgt.",
+  "bild": "bilder/t2_tuer_spalt.jpg",
+  "pauseDanach": 1.5
+ }
+]

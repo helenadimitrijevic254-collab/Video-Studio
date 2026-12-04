@@ -2,3 +2,5 @@
 studio/public/bilder/
 studio/public/audio/zeilen/
 __pycache__/
+projekte/*/node_modules/
+projekte/*/out/

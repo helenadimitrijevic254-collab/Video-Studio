@@ -1,0 +1,161 @@
+[
+ {
+  "datei": "01.wav",
+  "stimme": "erzaehlerin",
+  "text": "Ich bin *nicht* reingegangen.",
+  "bild": "bilder/t2_tuer_spalt.jpg",
+  "kamera": "raus"
+ },
+ {
+  "datei": "02.wav",
+  "stimme": "erzaehlerin",
+  "text": "Ich habe bei Lotte geklopft. Sie machte sofort auf, als hätte sie gewartet.",
+  "bild": "bilder/05_lotte_nah.jpg",
+  "kamera": "rein",
+  "effekt": {
+   "datei": "klopf.wav",
+   "lautstaerke": 0.6
+  },
+  "pauseDanach": 0.6
+ },
+ {
+  "datei": "03.wav",
+  "stimme": "lotte",
+  "text": "„Du darfst nicht weglaufen. Er mag das nicht.“",
+  "bild": "bilder/05_lotte_nah.jpg",
+  "dialog": true
+ },
+ {
+  "datei": "04.wav",
+  "stimme": "erzaehlerin",
+  "text": "„Was soll ich denn machen?“",
+  "bild": "bilder/15_angst_flur.jpg",
+  "kamera": "ruhig",
+  "dialog": true
+ },
+ {
+  "datei": "05.wav",
+  "stimme": "lotte",
+  "text": "„Bring ihn *nach Hause.* Fahr mit ihm. Um 23:11.“",
+  "bild": "bilder/05_lotte_nah.jpg",
+  "sprechtext": "Bring ihn nach Hause. Fahr mit ihm. Um dreiundzwanzig Uhr elf.",
+  "kamera": "rein",
+  "dialog": true,
+  "pauseDanach": 0.9
+ },
+ {
+  "datei": "06.wav",
+  "stimme": "erzaehlerin",
+  "text": "Um 23:10 stand ich unten im Erdgeschoss vor dem Aufzug.",
+  "bild": "bilder/t3_aufzug_2310.jpg",
+  "sprechtext": "Um dreiundzwanzig Uhr zehn stand ich unten im Erdgeschoss vor dem Aufzug.",
+  "kamera": "rein",
+  "effekt": {
+   "datei": "ticken.wav",
+   "lautstaerke": 0.3
+  }
+ },
+ {
+  "datei": "07.wav",
+  "stimme": "erzaehlerin",
+  "text": "*Ding.* Die Tür ging auf. Ich stieg ein.",
+  "bild": "bilder/t3_aufzug_2310.jpg",
+  "effekt": {
+   "datei": "ding.wav",
+   "lautstaerke": 0.55
+  },
+  "pauseDanach": 0.7
+ },
+ {
+  "datei": "08.wav",
+  "stimme": "erzaehlerin",
+  "text": "Ich spürte ihn hinter mir. Ganz nah. *Kalt.*",
+  "bild": "bilder/t3_in_kabine.jpg",
+  "kamera": "rein",
+  "pauseDanach": 0.6
+ },
+ {
+  "datei": "09.wav",
+  "stimme": "erzaehlerin",
+  "text": "Ich drückte die Vier.",
+  "bild": "bilder/t3_knopf.jpg",
+  "kamera": "rein",
+  "pauseDanach": 0.4
+ },
+ {
+  "datei": "10.wav",
+  "stimme": "erzaehlerin",
+  "text": "Und dann sagte ich ganz leise:",
+  "bild": "bilder/t3_in_kabine.jpg",
+  "kamera": "ruhig"
+ },
+ {
+  "datei": "11.wav",
+  "stimme": "erzaehlerin",
+  "text": "„Sie sind zu Hause, Herr Albers.“",
+  "bild": "bilder/t3_in_kabine.jpg",
+  "dialog": true,
+  "pauseDanach": 1.0
+ },
+ {
+  "datei": "12.wav",
+  "stimme": "erzaehlerin",
+  "text": "Die Tür ging auf. Und hinter mir wurde es plötzlich *warm.*",
+  "bild": "bilder/t3_kabine_warm.jpg",
+  "kamera": "rein",
+  "effekt": {
+   "datei": "ding.wav",
+   "lautstaerke": 0.4
+  },
+  "pauseDanach": 0.6
+ },
+ {
+  "datei": "13.wav",
+  "stimme": "erzaehlerin",
+  "text": "Ich drehte mich um.",
+  "bild": "bilder/t3_kabine_warm.jpg",
+  "pauseDanach": 0.6
+ },
+ {
+  "datei": "14.wav",
+  "stimme": "erzaehlerin",
+  "text": "Der Aufzug war leer. Diesmal *wirklich.*",
+  "bild": "bilder/t3_aufzug_leer_warm.jpg",
+  "kamera": "raus",
+  "pauseDanach": 0.9
+ },
+ {
+  "datei": "15.wav",
+  "stimme": "erzaehlerin",
+  "text": "Seitdem hält der Aufzug nie mehr um 23:11.",
+  "bild": "bilder/t3_aufzug_leer_warm.jpg",
+  "sprechtext": "Seitdem hält der Aufzug nie mehr um dreiundzwanzig Uhr elf."
+ },
+ {
+  "datei": "16.wav",
+  "stimme": "erzaehlerin",
+  "text": "Nur einmal klebte noch ein Zettel an meiner Tür.",
+  "bild": "bilder/t2_tuer_vierter.jpg",
+  "kamera": "rein",
+  "schild": {
+   "text": "*DANKE.*",
+   "x": 540,
+   "y": 820,
+   "breite": 420,
+   "drehung": 3
+  },
+  "effekt": {
+   "datei": "papier.wav",
+   "lautstaerke": 0.5
+  },
+  "pauseDanach": 1.2
+ },
+ {
+  "datei": "17.wav",
+  "stimme": "erzaehlerin",
+  "text": "Ende.",
+  "bild": "bilder/t3_ende.jpg",
+  "kamera": "ruhig",
+  "pauseDanach": 1.8
+ }
+]

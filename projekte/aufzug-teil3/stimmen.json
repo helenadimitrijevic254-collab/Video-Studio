@@ -1,0 +1,13 @@
+{
+ "erzaehlerin": {
+  "stimme": "Sulafat"
+ },
+ "hausmeister": {
+  "stimme": "Algenib",
+  "art": "älterer Hausmeister, tiefe Männerstimme, ernst, langsam"
+ },
+ "lotte": {
+  "stimme": "Leda",
+  "art": "junges Mädchen, leise, etwas unheimlich, langsam"
+ }
+}
