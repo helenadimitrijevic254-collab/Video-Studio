@@ -7,6 +7,8 @@ import pipeline as p
 
 STIMME = {
     "erz": ("Sulafat", "eine junge Frau erzählt eine Gruselgeschichte, warm, natürlich und flüssig wie ein Mensch, normales Tempo, leise Spannung, kleine Pausen zwischen den Sätzen"),
+    "erz_angst": ("Sulafat", "eine junge Frau erzählt mit hörbarer Angst in der Stimme, leise, etwas zitternd und atemlos, aber flüssig und natürlich, normales Tempo"),
+    "alt_ernst": ("Gacrux", "eine alte Frau erzählt ernst, leise und geheimnisvoll, mit langsamen, warnenden Worten"),
     "maed": ("Leda", "ein Teenager-Mädchen erzählt leise und ängstlich, natürlich und flüssig, normales Tempo"),
     "kind": ("Leda", "ein kleines Kind flüstert langsam und unheimlich, ganz leise"),
     "alt": ("Gacrux", "eine alte Frau, langsam, ruhig und geheimnisvoll"),

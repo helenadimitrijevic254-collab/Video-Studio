@@ -1,1 +1,82 @@
-[{"datei": "babyphone-fix/09", "rolle": "erz", "text": "Ich habe die Batterien rausgenommen."}]
+[
+ {
+  "datei": "babyphone-t2/01",
+  "rolle": "erz_angst",
+  "text": "Ich habe das Licht angemacht. Niemand war da."
+ },
+ {
+  "datei": "babyphone-t2/02",
+  "rolle": "erz_angst",
+  "text": "Aber das Babyphone hat sofort geflüstert:"
+ },
+ {
+  "datei": "babyphone-t2/03",
+  "rolle": "kind",
+  "text": "Warum machst du das Licht an? Ich habe Angst im Hellen."
+ },
+ {
+  "datei": "babyphone-t2/04",
+  "rolle": "erz_angst",
+  "text": "Am Morgen bin ich zurück zum Flohmarkt gegangen."
+ },
+ {
+  "datei": "babyphone-t2/05",
+  "rolle": "erz_angst",
+  "text": "Die alte Verkäuferin war wieder da."
+ },
+ {
+  "datei": "babyphone-t2/06",
+  "rolle": "erz_angst",
+  "text": "Entschuldigung. Wem hat dieses Babyphone früher gehört?"
+ },
+ {
+  "datei": "babyphone-t2/07",
+  "rolle": "alt_ernst",
+  "text": "Das Babyphone? Das gehörte Familie Weber."
+ },
+ {
+  "datei": "babyphone-t2/08",
+  "rolle": "alt_ernst",
+  "text": "Ihr kleiner Sohn Jonas ist vor zwanzig Jahren nachts verschwunden."
+ },
+ {
+  "datei": "babyphone-t2/09",
+  "rolle": "alt_ernst",
+  "text": "Die Eltern haben ihn danach noch wochenlang im Babyphone gehört."
+ },
+ {
+  "datei": "babyphone-t2/10",
+  "rolle": "erz_angst",
+  "text": "Mir lief es eiskalt den Rücken runter."
+ },
+ {
+  "datei": "babyphone-t2/11",
+  "rolle": "alt_ernst",
+  "text": "Hast du den Sender auch mitgenommen?"
+ },
+ {
+  "datei": "babyphone-t2/12",
+  "rolle": "erz_angst",
+  "text": "Welchen Sender?"
+ },
+ {
+  "datei": "babyphone-t2/13",
+  "rolle": "alt_ernst",
+  "text": "Ein Babyphone hat zwei Teile. Du hast nur den Empfänger gekauft. Der Sender war nie dabei."
+ },
+ {
+  "datei": "babyphone-t2/14",
+  "rolle": "erz_angst",
+  "text": "Also … wo ist der Sender?"
+ },
+ {
+  "datei": "babyphone-t2/15",
+  "rolle": "erz_angst",
+  "text": "In der Nacht kam die Antwort."
+ },
+ {
+  "datei": "babyphone-t2/16",
+  "rolle": "kind",
+  "text": "Such mich. Ich bin ganz nah."
+ }
+]
