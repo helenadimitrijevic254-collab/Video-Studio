@@ -1,6 +1,12 @@
+ok babyphone-t2/erz_angst: 9 Zeilen
   gemini-3.8-flash-tts: HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y
-ok babyphone-fix/erz: 1 Zeilen
+ok babyphone-t2/kind: 2 Zeilen
+  gemini-3.8-flash-tts: HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y
+ok babyphone-t2/alt_ernst: 5 Zeilen
 fehler: 0
