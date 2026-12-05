@@ -1,57 +1,82 @@
 [
  {
-  "datei": "mama-t2/01",
-  "rolle": "maed",
-  "text": "Ich bin ins Bad gerannt und habe die Tür abgeschlossen."
+  "datei": "wk1-t1/01",
+  "rolle": "doku",
+  "text": "Sarajevo, am 28. Juni 1914."
  },
  {
-  "datei": "mama-t2/02",
-  "rolle": "maed",
-  "text": "Mit zitternden Händen habe ich Mama angerufen."
+  "datei": "wk1-t1/02",
+  "rolle": "doku",
+  "text": "Franz Ferdinand ist der Thronfolger von Österreich-Ungarn."
  },
  {
-  "datei": "mama-t2/03",
-  "rolle": "mama",
-  "text": "Schatz, ich bin gleich da. Bleib, wo du bist, und mach niemandem auf."
+  "datei": "wk1-t1/03",
+  "rolle": "doku",
+  "text": "Mit seiner Frau Sophie fährt er im offenen Auto durch die Stadt."
  },
  {
-  "datei": "mama-t2/04",
-  "rolle": "maed",
-  "text": "Mama, unten ist jemand. Die Stimme klingt genau wie du."
+  "datei": "wk1-t1/04",
+  "rolle": "doku",
+  "text": "Am Straßenrand winken die Menschen. Doch in der Menge warten junge Männer mit einem Plan."
  },
  {
-  "datei": "mama-t2/05",
-  "rolle": "maed",
-  "text": "Dann hat es an der Badezimmertür geklopft."
+  "datei": "wk1-t1/05",
+  "rolle": "doku",
+  "text": "Sie wollen, dass Bosnien nicht mehr zu Österreich-Ungarn gehört."
  },
  {
-  "datei": "mama-t2/06",
-  "rolle": "fmama",
-  "text": "Schatz, ich bin's. Mach auf. Ich bin schon zu Hause."
+  "datei": "wk1-t1/06",
+  "rolle": "doku",
+  "text": "Plötzlich fliegt eine Bombe auf das Auto."
  },
  {
-  "datei": "mama-t2/07",
-  "rolle": "maed",
-  "text": "Am Telefon hat Mama ganz leise geflüstert:"
+  "datei": "wk1-t1/07",
+  "rolle": "doku",
+  "text": "Sie prallt ab und explodiert unter dem nächsten Wagen. Mehrere Menschen werden verletzt."
  },
  {
-  "datei": "mama-t2/08",
-  "rolle": "mama",
-  "text": "Hör mir zu. Das an der Tür bin nicht ich."
+  "datei": "wk1-t1/08",
+  "rolle": "doku",
+  "text": "Franz Ferdinand und Sophie bleiben unverletzt. Er geht zum Bürgermeister ins Rathaus."
  },
  {
-  "datei": "mama-t2/09",
-  "rolle": "maed",
-  "text": "Draußen ist ein Auto in die Einfahrt gefahren. Mamas Auto."
+  "datei": "wk1-t1/09",
+  "rolle": "ff",
+  "text": "Herr Bürgermeister, ich komme zu Besuch und werde mit Bomben beworfen!"
  },
  {
-  "datei": "mama-t2/10",
-  "rolle": "maed",
-  "text": "Und hinter der Tür hat die Stimme gelacht."
+  "datei": "wk1-t1/10",
+  "rolle": "doku",
+  "text": "Danach will er die Verletzten im Krankenhaus besuchen."
  },
  {
-  "datei": "mama-t2/11",
-  "rolle": "fmama",
-  "text": "Jetzt sind wir zwei."
+  "datei": "wk1-t1/11",
+  "rolle": "sophie",
+  "text": "Ich lasse dich nicht allein. Ich fahre mit dir."
+ },
+ {
+  "datei": "wk1-t1/12",
+  "rolle": "doku",
+  "text": "Doch der Fahrer biegt falsch ab und muss anhalten."
+ },
+ {
+  "datei": "wk1-t1/13",
+  "rolle": "doku",
+  "text": "Genau an dieser Ecke steht Gavrilo Princip. Er ist erst 19 Jahre alt."
+ },
+ {
+  "datei": "wk1-t1/14",
+  "rolle": "doku",
+  "text": "Er tritt ans Auto und schießt zweimal."
+ },
+ {
+  "datei": "wk1-t1/15",
+  "rolle": "doku",
+  "text": "Franz Ferdinand und Sophie sterben kurz darauf."
+ },
+ {
+  "datei": "wk1-t1/16",
+  "rolle": "doku",
+  "text": "Diese Schüsse werden zum Auslöser für den Ersten Weltkrieg. Wie es dazu kam, siehst du in Teil 2."
  }
 ]

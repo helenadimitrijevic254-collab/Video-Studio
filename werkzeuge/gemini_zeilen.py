@@ -6,6 +6,9 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 import pipeline as p
 
 STIMME = {
+    "doku": ("Sulafat", "eine junge Frau erklärt Geschichte für ein kurzes Video, warm, klar und spannend, natürlich und flüssig wie ein Mensch, normales Tempo, kleine Pausen zwischen den Sätzen"),
+    "ff": ("Orus", "ein Mann mit tiefer Stimme, empört und wütend, laut und aufgebracht, aber deutlich"),
+    "sophie": ("Kore", "eine Frau, liebevoll, ruhig und entschlossen, sanft"),
     "erz": ("Sulafat", "eine junge Frau erzählt eine Gruselgeschichte, warm, natürlich und flüssig wie ein Mensch, normales Tempo, leise Spannung, kleine Pausen zwischen den Sätzen"),
     "erz_angst": ("Sulafat", "eine junge Frau erzählt mit hörbarer Angst in der Stimme, leise, etwas zitternd und atemlos, aber flüssig und natürlich, normales Tempo"),
     "alt_ernst": ("Gacrux", "eine alte Frau erzählt ernst, leise und geheimnisvoll, mit langsamen, warnenden Worten"),
