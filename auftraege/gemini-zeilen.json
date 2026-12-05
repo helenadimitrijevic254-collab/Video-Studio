@@ -1,82 +1,57 @@
 [
  {
-  "datei": "babyphone-t2/01",
-  "rolle": "erz_angst",
-  "text": "Ich habe das Licht angemacht. Niemand war da."
+  "datei": "mama-t2/01",
+  "rolle": "maed",
+  "text": "Ich bin ins Bad gerannt und habe die Tür abgeschlossen."
  },
  {
-  "datei": "babyphone-t2/02",
-  "rolle": "erz_angst",
-  "text": "Aber das Babyphone hat sofort geflüstert:"
+  "datei": "mama-t2/02",
+  "rolle": "maed",
+  "text": "Mit zitternden Händen habe ich Mama angerufen."
  },
  {
-  "datei": "babyphone-t2/03",
-  "rolle": "kind",
-  "text": "Warum machst du das Licht an? Ich habe Angst im Hellen."
+  "datei": "mama-t2/03",
+  "rolle": "mama",
+  "text": "Schatz, ich bin gleich da. Bleib, wo du bist, und mach niemandem auf."
  },
  {
-  "datei": "babyphone-t2/04",
-  "rolle": "erz_angst",
-  "text": "Am Morgen bin ich zurück zum Flohmarkt gegangen."
+  "datei": "mama-t2/04",
+  "rolle": "maed",
+  "text": "Mama, unten ist jemand. Die Stimme klingt genau wie du."
  },
  {
-  "datei": "babyphone-t2/05",
-  "rolle": "erz_angst",
-  "text": "Die alte Verkäuferin war wieder da."
+  "datei": "mama-t2/05",
+  "rolle": "maed",
+  "text": "Dann hat es an der Badezimmertür geklopft."
  },
  {
-  "datei": "babyphone-t2/06",
-  "rolle": "erz_angst",
-  "text": "Entschuldigung. Wem hat dieses Babyphone früher gehört?"
+  "datei": "mama-t2/06",
+  "rolle": "fmama",
+  "text": "Schatz, ich bin's. Mach auf. Ich bin schon zu Hause."
  },
  {
-  "datei": "babyphone-t2/07",
-  "rolle": "alt_ernst",
-  "text": "Das Babyphone? Das gehörte Familie Weber."
+  "datei": "mama-t2/07",
+  "rolle": "maed",
+  "text": "Am Telefon hat Mama ganz leise geflüstert:"
  },
  {
-  "datei": "babyphone-t2/08",
-  "rolle": "alt_ernst",
-  "text": "Ihr kleiner Sohn Jonas ist vor zwanzig Jahren nachts verschwunden."
+  "datei": "mama-t2/08",
+  "rolle": "mama",
+  "text": "Hör mir zu. Das an der Tür bin nicht ich."
  },
  {
-  "datei": "babyphone-t2/09",
-  "rolle": "alt_ernst",
-  "text": "Die Eltern haben ihn danach noch wochenlang im Babyphone gehört."
+  "datei": "mama-t2/09",
+  "rolle": "maed",
+  "text": "Draußen ist ein Auto in die Einfahrt gefahren. Mamas Auto."
  },
  {
-  "datei": "babyphone-t2/10",
-  "rolle": "erz_angst",
-  "text": "Mir lief es eiskalt den Rücken runter."
+  "datei": "mama-t2/10",
+  "rolle": "maed",
+  "text": "Und hinter der Tür hat die Stimme gelacht."
  },
  {
-  "datei": "babyphone-t2/11",
-  "rolle": "alt_ernst",
-  "text": "Hast du den Sender auch mitgenommen?"
- },
- {
-  "datei": "babyphone-t2/12",
-  "rolle": "erz_angst",
-  "text": "Welchen Sender?"
- },
- {
-  "datei": "babyphone-t2/13",
-  "rolle": "alt_ernst",
-  "text": "Ein Babyphone hat zwei Teile. Du hast nur den Empfänger gekauft. Der Sender war nie dabei."
- },
- {
-  "datei": "babyphone-t2/14",
-  "rolle": "erz_angst",
-  "text": "Also … wo ist der Sender?"
- },
- {
-  "datei": "babyphone-t2/15",
-  "rolle": "erz_angst",
-  "text": "In der Nacht kam die Antwort."
- },
- {
-  "datei": "babyphone-t2/16",
-  "rolle": "kind",
-  "text": "Such mich. Ich bin ganz nah."
+  "datei": "mama-t2/11",
+  "rolle": "fmama",
+  "text": "Jetzt sind wir zwei."
  }
 ]
