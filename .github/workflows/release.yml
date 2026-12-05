@@ -18,4 +18,4 @@ jobs:
       - name: Release anlegen
         run: |
           TAG=$(sed -n 1p auftraege/release.txt); ORDNER=$(sed -n 2p auftraege/release.txt)
-          gh release create "$TAG" "$ORDNER"/*.mp4 --target "$GITHUB_SHA" --title "$TAG" --notes "Freigegebene Videos"
+          gh release create "$TAG" $(ls "$ORDNER"/*.mp4 "$ORDNER"/*.jpg 2>/dev/null) --target "$GITHUB_SHA" --title "$TAG" --notes "Freigegebene Videos"
