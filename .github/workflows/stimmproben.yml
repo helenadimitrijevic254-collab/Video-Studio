@@ -20,7 +20,8 @@ jobs:
           python-version: "3.12"
       - name: Sätze sprechen
         run: |
-          pip install --quiet edge-tts
+          pip install --quiet edge-tts && mkdir -p proben
+          edge-tts --list-voices | grep -E "^Name: de-" > proben/stimmen-liste.txt || true
           python werkzeuge/stimmproben.py auftraege/stimmproben.json proben
       - name: Speichern
         run: |
