@@ -1,0 +1,21 @@
+name: Videos als Release veröffentlichen (für Buffer)
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["auftraege/release.txt"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release anlegen
+        run: |
+          TAG=$(sed -n 1p auftraege/release.txt); ORDNER=$(sed -n 2p auftraege/release.txt)
+          gh release create "$TAG" "$ORDNER"/*.mp4 --target "$GITHUB_SHA" --title "$TAG" --notes "Freigegebene Videos"
