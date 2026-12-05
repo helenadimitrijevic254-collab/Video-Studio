@@ -1,6 +1,94 @@
 [
  {
-  "datei": "s1_02",
+  "datei": "babyphone/01",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Ich habe kein Baby."
+ },
+ {
+  "datei": "babyphone/02",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Trotzdem flüstert seit drei Nächten jemand aus meinem Babyphone."
+ },
+ {
+  "datei": "babyphone/03",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Ich habe es auf dem Flohmarkt gekauft. Für zwei Euro. Nur als Deko."
+ },
+ {
+  "datei": "babyphone/04",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "In der ersten Nacht hat es geknistert. Dann kam eine Stimme."
+ },
+ {
+  "datei": "babyphone/05",
+  "rolle": "kind",
+  "stimme": "de-DE-AmalaNeural",
+  "tempo": "-18%",
+  "hoehe": "+28Hz",
+  "text": "Ich bin im Keller."
+ },
+ {
+  "datei": "babyphone/06",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Ich dachte, es fängt ein fremdes Signal auf."
+ },
+ {
+  "datei": "babyphone/07",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "In der zweiten Nacht:"
+ },
+ {
+  "datei": "babyphone/08",
+  "rolle": "kind",
+  "stimme": "de-DE-AmalaNeural",
+  "tempo": "-18%",
+  "hoehe": "+28Hz",
+  "text": "Ich bin auf der Treppe."
+ },
+ {
+  "datei": "babyphone/09",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Ich habe die Batterien rausgenommen."
+ },
+ {
+  "datei": "babyphone/10",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Es hat trotzdem weitergeflüstert."
+ },
+ {
+  "datei": "babyphone/11",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Heute Nacht hat das Licht rot geblinkt."
+ },
+ {
+  "datei": "babyphone/12",
   "rolle": "kind",
   "stimme": "de-DE-AmalaNeural",
   "tempo": "-18%",
@@ -8,27 +96,403 @@
   "text": "Ich bin jetzt in deinem Zimmer."
  },
  {
-  "datei": "s2_04",
+  "datei": "babyphone/13",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Ich liege ganz still unter der Decke."
+ },
+ {
+  "datei": "babyphone/14",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Und neben meinem Bett … atmet etwas."
+ },
+ {
+  "datei": "klassenfoto/01",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Auf unserem Klassenfoto von 2015 steht ein Junge, den keiner von uns kennt."
+ },
+ {
+  "datei": "klassenfoto/02",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Ganz hinten. Graue Jacke. Er lächelt nicht."
+ },
+ {
+  "datei": "klassenfoto/03",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Beim Klassentreffen haben wir ein neues Foto gemacht."
+ },
+ {
+  "datei": "klassenfoto/04",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Er war wieder drauf. Genau gleich alt. Dieselbe Jacke."
+ },
+ {
+  "datei": "klassenfoto/05",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Aber diesmal stand er in der zweiten Reihe."
+ },
+ {
+  "datei": "klassenfoto/06",
+  "rolle": "lena",
+  "stimme": "de-DE-AmalaNeural",
+  "tempo": "-10%",
+  "hoehe": "+0Hz",
+  "text": "Das ist bestimmt ein Fehler von der Kamera."
+ },
+ {
+  "datei": "klassenfoto/07",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Wir haben noch eins gemacht. Und noch eins."
+ },
+ {
+  "datei": "klassenfoto/08",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Auf jedem Foto kam er ein Stück näher. Immer näher … an mich."
+ },
+ {
+  "datei": "klassenfoto/09",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Auf dem letzten Foto steht er direkt hinter mir."
+ },
+ {
+  "datei": "klassenfoto/10",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Heute Morgen hat mein Handy ein Foto gemacht. Von selbst."
+ },
+ {
+  "datei": "klassenfoto/11",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Darauf bin nur ich. Schlafend."
+ },
+ {
+  "datei": "klassenfoto/12",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Und darunter steht:"
+ },
+ {
+  "datei": "klassenfoto/13",
   "rolle": "felix",
   "stimme": "de-DE-AmalaNeural",
   "tempo": "-15%",
   "hoehe": "-12Hz",
-  "text": "Danke."
+  "text": "Jetzt sind wir zusammen auf einem Foto."
  },
  {
-  "datei": "s3_01",
+  "datei": "zweite-mama/01",
   "rolle": "maed",
   "stimme": "de-DE-AmalaNeural",
   "tempo": "-5%",
   "hoehe": "+12Hz",
-  "text": "Ich war allein zu Hause. Dachte ich. Dann hat Mama aus der Küche gerufen."
+  "text": "Ich war allein zu Hause. Dachte ich."
  },
  {
-  "datei": "s3_03",
+  "datei": "zweite-mama/02",
+  "rolle": "maed",
+  "stimme": "de-DE-AmalaNeural",
+  "tempo": "-5%",
+  "hoehe": "+12Hz",
+  "text": "Dann hat Mama aus der Küche gerufen."
+ },
+ {
+  "datei": "zweite-mama/03",
+  "rolle": "fmama",
+  "stimme": "de-DE-KatjaNeural",
+  "tempo": "-18%",
+  "hoehe": "-8Hz",
+  "text": "Schatz, komm mal runter. Ich habe dir was mitgebracht."
+ },
+ {
+  "datei": "zweite-mama/04",
+  "rolle": "maed",
+  "stimme": "de-DE-AmalaNeural",
+  "tempo": "-5%",
+  "hoehe": "+12Hz",
+  "text": "Ich war schon fast an der Treppe."
+ },
+ {
+  "datei": "zweite-mama/05",
   "rolle": "maed",
   "stimme": "de-DE-AmalaNeural",
   "tempo": "-5%",
   "hoehe": "+12Hz",
   "text": "Da hat mein Handy vibriert. Eine Nachricht von Mama."
+ },
+ {
+  "datei": "zweite-mama/06",
+  "rolle": "maed",
+  "stimme": "de-DE-AmalaNeural",
+  "tempo": "-5%",
+  "hoehe": "+12Hz",
+  "text": "Ich bin noch im Auto. Stau. Bin in 30 Minuten da."
+ },
+ {
+  "datei": "zweite-mama/07",
+  "rolle": "maed",
+  "stimme": "de-DE-AmalaNeural",
+  "tempo": "-5%",
+  "hoehe": "+12Hz",
+  "text": "Ich habe zurückgeschrieben: Wer ist dann in der Küche?"
+ },
+ {
+  "datei": "zweite-mama/08",
+  "rolle": "maed",
+  "stimme": "de-DE-AmalaNeural",
+  "tempo": "-5%",
+  "hoehe": "+12Hz",
+  "text": "Unten hat die Stimme wieder gerufen."
+ },
+ {
+  "datei": "zweite-mama/09",
+  "rolle": "fmama",
+  "stimme": "de-DE-KatjaNeural",
+  "tempo": "-18%",
+  "hoehe": "-8Hz",
+  "text": "Warum kommst du nicht? Ich sehe doch, dass du auf der Treppe stehst."
+ },
+ {
+  "datei": "zweite-mama/10",
+  "rolle": "maed",
+  "stimme": "de-DE-AmalaNeural",
+  "tempo": "-5%",
+  "hoehe": "+12Hz",
+  "text": "Ich habe mich nicht bewegt."
+ },
+ {
+  "datei": "zweite-mama/11",
+  "rolle": "maed",
+  "stimme": "de-DE-AmalaNeural",
+  "tempo": "-5%",
+  "hoehe": "+12Hz",
+  "text": "Dann kam noch eine Nachricht."
+ },
+ {
+  "datei": "zweite-mama/12",
+  "rolle": "maed",
+  "stimme": "de-DE-AmalaNeural",
+  "tempo": "-5%",
+  "hoehe": "+12Hz",
+  "text": "Geh nicht runter. Schließ dich ein."
+ },
+ {
+  "datei": "lieferdienst/01",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Um drei Uhr nachts hat es an meiner Tür geklingelt."
+ },
+ {
+  "datei": "lieferdienst/02",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Durch den Spion: ein Lieferfahrer. Mit einer Pizza."
+ },
+ {
+  "datei": "lieferdienst/03",
+  "rolle": "fahrer",
+  "stimme": "de-DE-ConradNeural",
+  "tempo": "-14%",
+  "hoehe": "-12Hz",
+  "text": "Eine große Pizza für Sie. Ist schon bezahlt."
+ },
+ {
+  "datei": "lieferdienst/04",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Ich habe nichts bestellt."
+ },
+ {
+  "datei": "lieferdienst/05",
+  "rolle": "fahrer",
+  "stimme": "de-DE-ConradNeural",
+  "tempo": "-14%",
+  "hoehe": "-12Hz",
+  "text": "Doch. Auf Ihren Namen. Vor zehn Minuten. Aus dieser Wohnung."
+ },
+ {
+  "datei": "lieferdienst/06",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Er hat den Karton hingelegt und ist gegangen. Ganz langsam."
+ },
+ {
+  "datei": "lieferdienst/07",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Auf dem Deckel stand mit schwarzem Stift:"
+ },
+ {
+  "datei": "lieferdienst/08",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Für dich und die Person in deinem Schrank."
+ },
+ {
+  "datei": "lieferdienst/09",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Ich wohne allein."
+ },
+ {
+  "datei": "lieferdienst/10",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Die Schranktür stand einen Spalt offen."
+ },
+ {
+  "datei": "lieferdienst/11",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Und von innen hat jemand leise gesagt:"
+ },
+ {
+  "datei": "lieferdienst/12",
+  "rolle": "schrank",
+  "stimme": "de-DE-ConradNeural",
+  "tempo": "-22%",
+  "hoehe": "-18Hz",
+  "text": "Ich mag Salami."
+ },
+ {
+  "datei": "sprachnachricht/01",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Gestern Abend habe ich eine Sprachnachricht bekommen."
+ },
+ {
+  "datei": "sprachnachricht/02",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Von meiner eigenen Nummer."
+ },
+ {
+  "datei": "sprachnachricht/03",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Gesendet: morgen, 23 Uhr 48."
+ },
+ {
+  "datei": "sprachnachricht/04",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Es war meine Stimme. Aber ich habe geschrien."
+ },
+ {
+  "datei": "sprachnachricht/05",
+  "rolle": "zukunft",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "+12%",
+  "hoehe": "+6Hz",
+  "text": "Mach die Tür nicht auf! Egal, was du hörst! Mach die Tür nicht auf!"
+ },
+ {
+  "datei": "sprachnachricht/06",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Ich dachte, das ist ein Witz."
+ },
+ {
+  "datei": "sprachnachricht/07",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Heute ist morgen."
+ },
+ {
+  "datei": "sprachnachricht/08",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Es ist 23 Uhr 46."
+ },
+ {
+  "datei": "sprachnachricht/09",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Und gerade hat es an meiner Tür geklopft."
+ },
+ {
+  "datei": "sprachnachricht/10",
+  "rolle": "tuer",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-18%",
+  "hoehe": "-10Hz",
+  "text": "Mach auf. Ich bin's. Ich muss dir was erklären."
+ },
+ {
+  "datei": "sprachnachricht/11",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Es ist meine Stimme."
  }
 ]

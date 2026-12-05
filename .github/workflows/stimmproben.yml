@@ -21,7 +21,7 @@ jobs:
       - name: Sätze sprechen
         run: |
           pip install --quiet edge-tts && mkdir -p proben
-          edge-tts --list-voices | grep -E "^Name: de-" > proben/stimmen-liste.txt || true
+          edge-tts --list-voices | grep -E "de-(DE|AT|CH)" > proben/stimmen-liste.txt || true
           python werkzeuge/stimmproben.py auftraege/stimmproben.json proben
       - name: Speichern
         run: |
