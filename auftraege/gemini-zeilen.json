@@ -1,82 +1,72 @@
 [
  {
-  "datei": "wk1-t1/01",
+  "datei": "wk1-t2/01",
   "rolle": "doku",
-  "text": "Sarajevo, am 28. Juni 1914."
+  "text": "Nach den Schüssen von Sarajevo ist ganz Europa geschockt."
  },
  {
-  "datei": "wk1-t1/02",
+  "datei": "wk1-t2/02",
   "rolle": "doku",
-  "text": "Franz Ferdinand ist der Thronfolger von Österreich-Ungarn."
+  "text": "Österreich-Ungarn gibt Serbien die Schuld. Denn die Täter hatten Hilfe aus Serbien bekommen."
  },
  {
-  "datei": "wk1-t1/03",
+  "datei": "wk1-t2/03",
   "rolle": "doku",
-  "text": "Mit seiner Frau Sophie fährt er im offenen Auto durch die Stadt."
+  "text": "Kaiser Franz Joseph bittet seinen wichtigsten Partner um Hilfe: das Deutsche Reich."
  },
  {
-  "datei": "wk1-t1/04",
+  "datei": "wk1-t2/04",
   "rolle": "doku",
-  "text": "Am Straßenrand winken die Menschen. Doch in der Menge warten junge Männer mit einem Plan."
+  "text": "Der deutsche Kaiser Wilhelm der Zweite verspricht volle Unterstützung."
  },
  {
-  "datei": "wk1-t1/05",
+  "datei": "wk1-t2/05",
+  "rolle": "wilhelm",
+  "text": "Österreich kann sich auf Deutschland verlassen!"
+ },
+ {
+  "datei": "wk1-t2/06",
   "rolle": "doku",
-  "text": "Sie wollen, dass Bosnien nicht mehr zu Österreich-Ungarn gehört."
+  "text": "Am 23. Juli schickt Österreich-Ungarn ein Ultimatum nach Serbien. Serbien hat nur 48 Stunden Zeit."
  },
  {
-  "datei": "wk1-t1/06",
+  "datei": "wk1-t2/07",
+  "rolle": "serbien",
+  "text": "Wir erfüllen fast alle Forderungen. Aber nicht alle."
+ },
+ {
+  "datei": "wk1-t2/08",
   "rolle": "doku",
-  "text": "Plötzlich fliegt eine Bombe auf das Auto."
+  "text": "Das reicht Österreich-Ungarn nicht. Am 28. Juli 1914 erklärt es Serbien den Krieg."
  },
  {
-  "datei": "wk1-t1/07",
+  "datei": "wk1-t2/09",
   "rolle": "doku",
-  "text": "Sie prallt ab und explodiert unter dem nächsten Wagen. Mehrere Menschen werden verletzt."
+  "text": "Und jetzt fallen die Bündnisse wie Dominosteine."
  },
  {
-  "datei": "wk1-t1/08",
+  "datei": "wk1-t2/10",
   "rolle": "doku",
-  "text": "Franz Ferdinand und Sophie bleiben unverletzt. Er geht zum Bürgermeister ins Rathaus."
+  "text": "Russland hält zu Serbien. Deutschland erklärt Russland und Frankreich den Krieg."
  },
  {
-  "datei": "wk1-t1/09",
-  "rolle": "ff",
-  "text": "Herr Bürgermeister, ich komme zu Besuch und werde mit Bomben beworfen!"
- },
- {
-  "datei": "wk1-t1/10",
+  "datei": "wk1-t2/11",
   "rolle": "doku",
-  "text": "Danach will er die Verletzten im Krankenhaus besuchen."
+  "text": "Deutsche Soldaten marschieren durch das neutrale Belgien. Darum tritt auch Großbritannien in den Krieg ein."
  },
  {
-  "datei": "wk1-t1/11",
-  "rolle": "sophie",
-  "text": "Ich lasse dich nicht allein. Ich fahre mit dir."
- },
- {
-  "datei": "wk1-t1/12",
+  "datei": "wk1-t2/12",
   "rolle": "doku",
-  "text": "Doch der Fahrer biegt falsch ab und muss anhalten."
+  "text": "In nur einer Woche sind die großen Mächte Europas im Krieg. Es ist der Erste Weltkrieg."
  },
  {
-  "datei": "wk1-t1/13",
+  "datei": "wk1-t2/13",
   "rolle": "doku",
-  "text": "Genau an dieser Ecke steht Gavrilo Princip. Er ist erst 19 Jahre alt."
+  "text": "Er dauert über vier Jahre, bis 1918. Millionen Menschen verlieren ihr Leben."
  },
  {
-  "datei": "wk1-t1/14",
+  "datei": "wk1-t2/14",
   "rolle": "doku",
-  "text": "Er tritt ans Auto und schießt zweimal."
- },
- {
-  "datei": "wk1-t1/15",
-  "rolle": "doku",
-  "text": "Franz Ferdinand und Sophie sterben kurz darauf."
- },
- {
-  "datei": "wk1-t1/16",
-  "rolle": "doku",
-  "text": "Diese Schüsse werden zum Auslöser für den Ersten Weltkrieg. Wie es dazu kam, siehst du in Teil 2."
+  "text": "Darum erinnern wir uns bis heute: Frieden ist nicht selbstverständlich."
  }
 ]
