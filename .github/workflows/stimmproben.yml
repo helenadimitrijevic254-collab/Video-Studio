@@ -1,0 +1,31 @@
+name: Stimmproben (Edge, kostenlos)
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["auftraege/stimmproben.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  proben:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sätze sprechen
+        run: |
+          pip install --quiet edge-tts
+          python werkzeuge/stimmproben.py auftraege/stimmproben.json proben
+      - name: Speichern
+        run: |
+          git config user.name "video-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add proben
+          git commit -m "Stimmproben erzeugt" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

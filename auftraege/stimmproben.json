@@ -1,0 +1,162 @@
+[
+ {
+  "datei": "s1_01",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Ich habe kein Baby. Trotzdem flüstert seit drei Nächten jemand aus meinem Babyphone."
+ },
+ {
+  "datei": "s1_02",
+  "rolle": "kind",
+  "stimme": "de-DE-GiselaNeural",
+  "tempo": "-18%",
+  "hoehe": "+0Hz",
+  "text": "Ich bin jetzt in deinem Zimmer."
+ },
+ {
+  "datei": "s1_03",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Ich liege ganz still unter der Decke. Und neben meinem Bett … atmet etwas."
+ },
+ {
+  "datei": "s1_04",
+  "rolle": "alt",
+  "stimme": "de-DE-KatjaNeural",
+  "tempo": "-20%",
+  "hoehe": "-14Hz",
+  "text": "Das Babyphone? Das gehörte Familie Weber. Hast du den Sender auch mitgenommen?"
+ },
+ {
+  "datei": "s2_01",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Auf unserem Klassenfoto von 2015 steht ein Junge, den keiner von uns kennt."
+ },
+ {
+  "datei": "s2_02",
+  "rolle": "lena",
+  "stimme": "de-DE-AmalaNeural",
+  "tempo": "-10%",
+  "hoehe": "+0Hz",
+  "text": "Das ist bestimmt ein Fehler von der Kamera."
+ },
+ {
+  "datei": "s2_03",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Auf jedem Foto kam er ein Stück näher. Immer näher … an mich."
+ },
+ {
+  "datei": "s2_04",
+  "rolle": "felix",
+  "stimme": "de-DE-GiselaNeural",
+  "tempo": "-15%",
+  "hoehe": "-22Hz",
+  "text": "Danke."
+ },
+ {
+  "datei": "s3_01",
+  "rolle": "maed",
+  "stimme": "de-DE-GiselaNeural",
+  "tempo": "-8%",
+  "hoehe": "+0Hz",
+  "text": "Ich war allein zu Hause. Dachte ich. Dann hat Mama aus der Küche gerufen."
+ },
+ {
+  "datei": "s3_02",
+  "rolle": "fmama",
+  "stimme": "de-DE-KatjaNeural",
+  "tempo": "-18%",
+  "hoehe": "-8Hz",
+  "text": "Schatz, komm mal runter. Ich habe dir was mitgebracht."
+ },
+ {
+  "datei": "s3_03",
+  "rolle": "maed",
+  "stimme": "de-DE-GiselaNeural",
+  "tempo": "-8%",
+  "hoehe": "+0Hz",
+  "text": "Da hat mein Handy vibriert. Eine Nachricht von Mama."
+ },
+ {
+  "datei": "s3_04",
+  "rolle": "mama",
+  "stimme": "de-DE-KatjaNeural",
+  "tempo": "-8%",
+  "hoehe": "+0Hz",
+  "text": "Ich bin gleich da. Bleib, wo du bist. Mach niemandem auf."
+ },
+ {
+  "datei": "s4_01",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Um drei Uhr nachts hat es an meiner Tür geklingelt."
+ },
+ {
+  "datei": "s4_02",
+  "rolle": "fahrer",
+  "stimme": "de-DE-ConradNeural",
+  "tempo": "-14%",
+  "hoehe": "-12Hz",
+  "text": "Eine große Pizza für Sie. Ist schon bezahlt."
+ },
+ {
+  "datei": "s4_03",
+  "rolle": "polizei",
+  "stimme": "de-DE-KillianNeural",
+  "tempo": "-10%",
+  "hoehe": "-6Hz",
+  "text": "Hier ist niemand. Aber schauen Sie mal."
+ },
+ {
+  "datei": "s4_04",
+  "rolle": "schrank",
+  "stimme": "de-DE-ConradNeural",
+  "tempo": "-22%",
+  "hoehe": "-18Hz",
+  "text": "Ich mag Salami."
+ },
+ {
+  "datei": "s5_01",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Gestern Abend habe ich eine Sprachnachricht bekommen. Von meiner eigenen Nummer."
+ },
+ {
+  "datei": "s5_02",
+  "rolle": "zukunft",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "+12%",
+  "hoehe": "+6Hz",
+  "text": "Mach die Tür nicht auf! Egal, was du hörst! Mach die Tür nicht auf!"
+ },
+ {
+  "datei": "s5_03",
+  "rolle": "erz",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-3%",
+  "hoehe": "+0Hz",
+  "text": "Heute ist morgen. Es ist dreiundzwanzig Uhr sechsundvierzig."
+ },
+ {
+  "datei": "s5_04",
+  "rolle": "tuer",
+  "stimme": "de-DE-SeraphinaMultilingualNeural",
+  "tempo": "-18%",
+  "hoehe": "-10Hz",
+  "text": "Mach auf. Ich bin's. Ich muss dir was erklären."
+ }
+]
