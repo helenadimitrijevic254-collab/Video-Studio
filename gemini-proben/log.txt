@@ -1,15 +1,6 @@
-ok babyphone/erz: 11 Zeilen
-SCHNITT babyphone/kind: Schnitt unplausibel (6.6s für 18 Zeichen) (Block gespeichert)
-ok klassenfoto/erz: 11 Zeilen
-SCHNITT klassenfoto/lena: Aufnahme zu lang (7.0s für 43 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT klassenfoto/felix: Aufnahme zu lang (6.9s für 39 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-  429, warte 58s …
-ok zweite-mama/maed: 10 Zeilen
-SCHNITT zweite-mama/fmama: Schnitt unplausibel (13.6s für 54 Zeichen) (Block gespeichert)
-SCHNITT lieferdienst/erz: Schnitt unplausibel (14.6s für 51 Zeichen) (Block gespeichert)
-SCHNITT lieferdienst/fahrer: Schnitt unplausibel (15.1s für 44 Zeichen) (Block gespeichert)
-SCHNITT lieferdienst/schrank: Aufnahme zu lang (8.8s für 15 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-ok sprachnachricht/erz: 9 Zeilen
-ok sprachnachricht/zukunft: 1 Zeilen
-SCHNITT sprachnachricht/tuer: Aufnahme zu lang (10.7s für 47 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+  gemini-3.8-flash-tts: HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y
+ok babyphone-fix/erz: 1 Zeilen
 fehler: 0
