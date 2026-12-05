@@ -138,7 +138,8 @@ Regeln:
 - Wichtige Schlüsselwörter (1 bis 3 im ganzen Text) mit *Sternchen* markieren, z. B. *niemand*.
 - effekt nur aus: {", ".join(EFFEKTE)} (oder leer). Sparsam, höchstens 4.
 - Keine echten Personen, Marken, Kanäle, keine bekannten Geschichten nachmachen. Nichts Blutiges.
-- beschreibung: TikTok-Text, 1 bis 2 Sätze mit Neugier-Haken, dann 5 passende Hashtags.
+- beschreibung: TikTok-Text, 1 Satz mit Neugier-Haken (OHNE Titel, ohne Teil-Nummer, ohne Hashtags).
+- hashtags: genau 5 passende Hashtags zur Geschichte (z. B. Ort/Figur + #gruselgeschichte #horrorstory), mit #.
 """
 
 SKRIPT_SCHEMA = {
@@ -147,6 +148,7 @@ SKRIPT_SCHEMA = {
         "titel": {"type": "STRING"},
         "hauptfigur_aussehen": {"type": "STRING"},
         "beschreibung": {"type": "STRING"},
+        "hashtags": {"type": "ARRAY", "items": {"type": "STRING"}},
         "bilder": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
             "id": {"type": "STRING"},
             "ort": {"type": "STRING", "enum": ["zimmer", "schlafzimmer", "flur", "kueche", "treppenhaus", "dachboden", "haus_nacht", "strasse_nacht"]},
@@ -172,6 +174,18 @@ SKRIPT_SCHEMA = {
     },
     "required": ["titel", "hauptfigur_aussehen", "beschreibung", "bilder", "zeilen"],
 }
+
+
+def beschreibung_bauen(skript: dict) -> str:
+    """Helenas Regel: Name der Geschichte + Teil X + Satz + genau 5 passende Hashtags."""
+    teil = skript.get("teil", 1)
+    satz = re.sub(r"#\S+", "", skript.get("beschreibung", "")).strip()
+    tags = []
+    for t in skript.get("hashtags", []) + ["#gruselgeschichte", "#horrorstory", "#storytime", "#gänsehaut", "#creepy"]:
+        t = "#" + t.strip().lstrip("#").replace(" ", "")
+        if len(t) > 1 and t.lower() not in [x.lower() for x in tags]:
+            tags.append(t)
+    return f"{skript['titel']} – Teil {teil}\n{satz}\n{' '.join(tags[:5])}"
 
 
 def fruehere_titel() -> list[str]:
@@ -603,7 +617,7 @@ def posten(video_pfad: str) -> None:
     log("Video zu Buffer hochgeladen.")
     zeit = naechste_postzeit()
     entwurf = CONFIG["buffer"].get("als_entwurf", False)
-    text = skript["beschreibung"]
+    text = beschreibung_bauen(skript)
     tiktok = f'metadata: {{ tiktok: {{ title: {gql_text(skript["titel"][:90])}, isAiGenerated: true }} }}' \
         if CONFIG["buffer"].get("ki_kennzeichnung", True) else ""
 
