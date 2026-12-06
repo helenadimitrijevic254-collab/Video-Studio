@@ -1,8 +1,5 @@
-ok mama-t2/maed: 7 Zeilen
-ok mama-t2/mama: 2 Zeilen
-  gemini-3.8-flash-tts: HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y
-ok mama-t2/fmama: 2 Zeilen
+ok klassenfoto-t2/erz: 4 Zeilen
+SCHNITT klassenfoto-t2/hausm: Aufnahme zu lang (12.7s für 58 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok klassenfoto-t2/erz_angst: 5 Zeilen
+ok klassenfoto-t2/lena: 2 Zeilen
 fehler: 0
