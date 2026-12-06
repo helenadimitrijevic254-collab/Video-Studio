@@ -17,6 +17,7 @@ STIMME = {
     "fmama": ("Achernar", "eine Mutter, zu süß und zu ruhig, unheimlich freundlich, langsam"),
     "mama": ("Kore", "eine Mutter am Telefon, besorgt und eindringlich, leise"),
     "fahrer": ("Algenib", "ein Mann mit tiefer, rauer Stimme, ruhig, langsam und unheimlich"),
+    "hausm": ("Orus", "ein älterer Hausmeister mit tiefer, ruhiger Männerstimme, freundlich aber leise warnend, langsam"),
     "polizei": ("Orus", "ein Polizist, tiefe ruhige Männerstimme, sachlich"),
     "schrank": ("Algenib", "ein Mann flüstert tief, langsam und unheimlich"),
     "zukunft": ("Sulafat", "dieselbe junge Frau schreit panisch und atemlos, voller Angst"),

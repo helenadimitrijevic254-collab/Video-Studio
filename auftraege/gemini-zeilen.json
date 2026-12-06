@@ -1,57 +1,62 @@
 [
  {
-  "datei": "mama-t2/01",
-  "rolle": "maed",
-  "text": "Ich bin ins Bad gerannt und habe die Tür abgeschlossen."
+  "datei": "klassenfoto-t2/01",
+  "rolle": "erz",
+  "text": "Am nächsten Tag bin ich mit Lena zu unserer alten Schule gefahren."
  },
  {
-  "datei": "mama-t2/02",
-  "rolle": "maed",
-  "text": "Mit zitternden Händen habe ich Mama angerufen."
+  "datei": "klassenfoto-t2/02",
+  "rolle": "erz",
+  "text": "Entschuldigung. Dürfen wir ins Archiv? Wir suchen alte Klassenfotos."
  },
  {
-  "datei": "mama-t2/03",
-  "rolle": "mama",
-  "text": "Schatz, ich bin gleich da. Bleib, wo du bist, und mach niemandem auf."
+  "datei": "klassenfoto-t2/03",
+  "rolle": "hausm",
+  "text": "Das Archiv ist im Keller. Aber macht das Licht wieder aus."
  },
  {
-  "datei": "mama-t2/04",
-  "rolle": "maed",
-  "text": "Mama, unten ist jemand. Die Stimme klingt genau wie du."
+  "datei": "klassenfoto-t2/04",
+  "rolle": "erz",
+  "text": "Wir haben jedes Klassenfoto durchgeschaut. Bis zum Jahr 2005."
  },
  {
-  "datei": "mama-t2/05",
-  "rolle": "maed",
-  "text": "Dann hat es an der Badezimmertür geklopft."
+  "datei": "klassenfoto-t2/05",
+  "rolle": "erz_angst",
+  "text": "Auf allen Fotos stand er. Immer ganz hinten. Immer gleich alt."
  },
  {
-  "datei": "mama-t2/06",
-  "rolle": "fmama",
-  "text": "Schatz, ich bin's. Mach auf. Ich bin schon zu Hause."
+  "datei": "klassenfoto-t2/06",
+  "rolle": "lena",
+  "text": "Schau mal! Hier ist ein alter Zeitungsartikel."
  },
  {
-  "datei": "mama-t2/07",
-  "rolle": "maed",
-  "text": "Am Telefon hat Mama ganz leise geflüstert:"
+  "datei": "klassenfoto-t2/07",
+  "rolle": "erz",
+  "text": "Schüler Felix R. verschwindet am Tag des Klassenfotos."
  },
  {
-  "datei": "mama-t2/08",
-  "rolle": "mama",
-  "text": "Hör mir zu. Das an der Tür bin nicht ich."
+  "datei": "klassenfoto-t2/08",
+  "rolle": "lena",
+  "text": "Ich erinnere mich an ihn. Er war an dem Tag krank. Er war nie auf einem Klassenfoto."
  },
  {
-  "datei": "mama-t2/09",
-  "rolle": "maed",
-  "text": "Draußen ist ein Auto in die Einfahrt gefahren. Mamas Auto."
+  "datei": "klassenfoto-t2/09",
+  "rolle": "erz_angst",
+  "text": "Er war nie auf einem Foto. Also stellt er sich jetzt auf alle."
  },
  {
-  "datei": "mama-t2/10",
-  "rolle": "maed",
-  "text": "Und hinter der Tür hat die Stimme gelacht."
+  "datei": "klassenfoto-t2/10",
+  "rolle": "erz_angst",
+  "text": "In der Nacht hat mein Handy wieder ein Foto gemacht."
  },
  {
-  "datei": "mama-t2/11",
-  "rolle": "fmama",
-  "text": "Jetzt sind wir zwei."
+  "datei": "klassenfoto-t2/11",
+  "rolle": "erz_angst",
+  "text": "Darauf stehe ich in unserer alten Schule. Im Dunkeln. Aber da war ich nie."
+ },
+ {
+  "datei": "klassenfoto-t2/12",
+  "rolle": "erz_angst",
+  "text": "Und neben mir steht Felix. Diesmal lächelt er."
  }
 ]
