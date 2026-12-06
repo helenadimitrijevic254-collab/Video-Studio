@@ -1,62 +1,67 @@
 [
  {
-  "datei": "klassenfoto-t2/01",
-  "rolle": "erz",
-  "text": "Am nächsten Tag bin ich mit Lena zu unserer alten Schule gefahren."
+  "datei": "babyphone-t3/01",
+  "rolle": "erz_angst",
+  "text": "Ich habe das Babyphone genommen und bin der Stimme gefolgt."
  },
  {
-  "datei": "klassenfoto-t2/02",
-  "rolle": "erz",
-  "text": "Entschuldigung. Dürfen wir ins Archiv? Wir suchen alte Klassenfotos."
+  "datei": "babyphone-t3/02",
+  "rolle": "kind",
+  "text": "Kalt … wärmer … ganz warm."
  },
  {
-  "datei": "klassenfoto-t2/03",
+  "datei": "babyphone-t3/03",
+  "rolle": "erz_angst",
+  "text": "Die Stimme hat mich zu meiner eigenen Schlafzimmerwand geführt."
+ },
+ {
+  "datei": "babyphone-t3/04",
+  "rolle": "erz_angst",
+  "text": "Hinter der Tapete war ein Loch. Darin lag der Sender. Und daneben ein kleiner Teddy."
+ },
+ {
+  "datei": "babyphone-t3/05",
+  "rolle": "erz",
+  "text": "Am nächsten Morgen habe ich bei meinem Vermieter geklingelt."
+ },
+ {
+  "datei": "babyphone-t3/06",
+  "rolle": "erz",
+  "text": "Entschuldigung. Wer hat vor mir in meiner Wohnung gewohnt?"
+ },
+ {
+  "datei": "babyphone-t3/07",
   "rolle": "hausm",
-  "text": "Das Archiv ist im Keller. Aber macht das Licht wieder aus."
+  "text": "Eine Familie Weber. Nach dem Unglück mit ihrem kleinen Sohn sind sie weggezogen."
  },
  {
-  "datei": "klassenfoto-t2/04",
+  "datei": "babyphone-t3/08",
   "rolle": "erz",
-  "text": "Wir haben jedes Klassenfoto durchgeschaut. Bis zum Jahr 2005."
+  "text": "Ich habe den Sender und den Teddy zum Grab von Jonas gebracht."
  },
  {
-  "datei": "klassenfoto-t2/05",
-  "rolle": "erz_angst",
-  "text": "Auf allen Fotos stand er. Immer ganz hinten. Immer gleich alt."
- },
- {
-  "datei": "klassenfoto-t2/06",
-  "rolle": "lena",
-  "text": "Schau mal! Hier ist ein alter Zeitungsartikel."
- },
- {
-  "datei": "klassenfoto-t2/07",
+  "datei": "babyphone-t3/09",
   "rolle": "erz",
-  "text": "Schüler Felix R. verschwindet am Tag des Klassenfotos."
+  "text": "Ich habe den Teddy hingelegt und den Sender ausgeschaltet."
  },
  {
-  "datei": "klassenfoto-t2/08",
-  "rolle": "lena",
-  "text": "Ich erinnere mich an ihn. Er war an dem Tag krank. Er war nie auf einem Klassenfoto."
- },
- {
-  "datei": "klassenfoto-t2/09",
+  "datei": "babyphone-t3/10",
   "rolle": "erz_angst",
-  "text": "Er war nie auf einem Foto. Also stellt er sich jetzt auf alle."
+  "text": "Ein letztes Mal hat es im Babyphone geknistert."
  },
  {
-  "datei": "klassenfoto-t2/10",
-  "rolle": "erz_angst",
-  "text": "In der Nacht hat mein Handy wieder ein Foto gemacht."
+  "datei": "babyphone-t3/11",
+  "rolle": "kind",
+  "text": "Danke. Jetzt kann ich schlafen."
  },
  {
-  "datei": "klassenfoto-t2/11",
-  "rolle": "erz_angst",
-  "text": "Darauf stehe ich in unserer alten Schule. Im Dunkeln. Aber da war ich nie."
+  "datei": "babyphone-t3/12",
+  "rolle": "erz",
+  "text": "Seitdem ist es still."
  },
  {
-  "datei": "klassenfoto-t2/12",
-  "rolle": "erz_angst",
-  "text": "Und neben mir steht Felix. Diesmal lächelt er."
+  "datei": "babyphone-t3/13",
+  "rolle": "erz",
+  "text": "Nur manchmal, um Mitternacht, blinkt das Licht einmal grün."
  }
 ]
