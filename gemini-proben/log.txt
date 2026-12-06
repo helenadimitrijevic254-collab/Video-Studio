@@ -1,3 +1,4 @@
-ok wk2-t1/doku: 10 Zeilen
-SCHNITT wk2-t1/chamberlain: Aufnahme zu lang (9.5s für 43 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok titanic-t1/doku: 10 Zeilen
+SCHNITT titanic-t1/funker: Aufnahme zu lang (7.4s für 35 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT titanic-t1/fleet: Aufnahme zu lang (6.1s für 23 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
