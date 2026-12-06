@@ -1,8 +1,3 @@
-ok maerz8/doku: 9 Zeilen
-SCHNITT maerz8/clara: Aufnahme zu lang (9.8s für 61 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-  gemini-3.8-flash-tts: HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y
-ok maerz8/heldin: 1 Zeilen
+ok wk2-t1/doku: 10 Zeilen
+SCHNITT wk2-t1/chamberlain: Aufnahme zu lang (9.5s für 43 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
