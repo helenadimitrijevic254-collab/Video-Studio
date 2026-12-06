@@ -1,57 +1,62 @@
 [
  {
-  "datei": "wk2-t1/01",
+  "datei": "titanic-t1/01",
   "rolle": "doku",
-  "text": "Ein gefälschter Überfall auf einen Radiosender. Und wenige Stunden später beginnt der schlimmste Krieg der Geschichte."
+  "text": "Sie galt als unsinkbar. Doch nur vier Tage nach dem Start liegt sie auf dem Meeresgrund."
  },
  {
-  "datei": "wk2-t1/02",
+  "datei": "titanic-t1/02",
   "rolle": "doku",
-  "text": "Deutschland, 1933. Adolf Hitler und die Nationalsozialisten kommen an die Macht."
+  "text": "Southampton, 10. April 1912. Die Titanic startet zu ihrer ersten Fahrt nach New York."
  },
  {
-  "datei": "wk2-t1/03",
+  "datei": "titanic-t1/03",
   "rolle": "doku",
-  "text": "Sie verfolgen Juden und alle, die anders denken. Und sie rüsten auf, für einen neuen Krieg."
+  "text": "Sie ist das größte Schiff der Welt. An Bord sind über 2200 Menschen."
  },
  {
-  "datei": "wk2-t1/04",
+  "datei": "titanic-t1/04",
   "rolle": "doku",
-  "text": "1938 marschieren deutsche Truppen in Österreich ein. Kurz danach nimmt Hitler das Sudetenland."
+  "text": "Am 14. April bekommt die Titanic mehrere Warnungen per Funk."
  },
  {
-  "datei": "wk2-t1/05",
-  "rolle": "doku",
-  "text": "Großbritannien und Frankreich geben nach. Sie hoffen, so den Frieden zu retten."
+  "datei": "titanic-t1/05",
+  "rolle": "funker",
+  "text": "Achtung! Eisberge in diesem Gebiet!"
  },
  {
-  "datei": "wk2-t1/06",
-  "rolle": "chamberlain",
-  "text": "Ich glaube, es ist Frieden für unsere Zeit."
+  "datei": "titanic-t1/06",
+  "rolle": "doku",
+  "text": "Doch das Schiff fährt weiter, mit hoher Geschwindigkeit."
  },
  {
-  "datei": "wk2-t1/07",
+  "datei": "titanic-t1/07",
   "rolle": "doku",
-  "text": "Aber Hitler will mehr. Am Abend des 31. August 1939 überfallen SS-Männer den Radiosender Gleiwitz."
+  "text": "23 Uhr 40. Ganz oben im Ausguck sieht Frederick Fleet plötzlich etwas im Dunkeln."
  },
  {
-  "datei": "wk2-t1/08",
-  "rolle": "doku",
-  "text": "Sie sind als Polen verkleidet. Alles ist eine Lüge. Hitler braucht einen Grund für den Krieg."
+  "datei": "titanic-t1/08",
+  "rolle": "fleet",
+  "text": "Eisberg! Direkt voraus!"
  },
  {
-  "datei": "wk2-t1/09",
+  "datei": "titanic-t1/09",
   "rolle": "doku",
-  "text": "Am 1. September 1939, um 4 Uhr 45 morgens, greift Deutschland Polen an."
+  "text": "Das Schiff versucht auszuweichen. Aber es ist zu spät."
  },
  {
-  "datei": "wk2-t1/10",
+  "datei": "titanic-t1/10",
   "rolle": "doku",
-  "text": "Zwei Tage später erklären Großbritannien und Frankreich Deutschland den Krieg."
+  "text": "Der Eisberg reißt den Rumpf auf. Eiskaltes Wasser strömt in das Schiff."
  },
  {
-  "datei": "wk2-t1/11",
+  "datei": "titanic-t1/11",
   "rolle": "doku",
-  "text": "Der Zweite Weltkrieg hat begonnen. Was dann passiert, verändert die ganze Welt. Mehr in Teil 2."
+  "text": "Der Kapitän erfährt: Die Titanic wird sinken. Und es gibt nicht genug Rettungsboote für alle."
+ },
+ {
+  "datei": "titanic-t1/12",
+  "rolle": "doku",
+  "text": "Was dann passiert, siehst du in Teil 2."
  }
 ]
