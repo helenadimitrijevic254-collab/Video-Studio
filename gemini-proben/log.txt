@@ -1,5 +1,5 @@
-ok klassenfoto-t2/erz: 4 Zeilen
-SCHNITT klassenfoto-t2/hausm: Aufnahme zu lang (12.7s für 58 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-ok klassenfoto-t2/erz_angst: 5 Zeilen
-ok klassenfoto-t2/lena: 2 Zeilen
+ok babyphone-t3/erz_angst: 4 Zeilen
+SCHNITT babyphone-t3/kind: Schnitt unplausibel (12.1s für 26 Zeichen) (Block gespeichert)
+ok babyphone-t3/erz: 6 Zeilen
+SCHNITT babyphone-t3/hausm: Aufnahme zu lang (14.4s für 80 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
