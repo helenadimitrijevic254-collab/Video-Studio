@@ -1,2 +1,2 @@
-gemini-proben/lieferdienst-t2
-9
+gemini-proben/mama-t3
+10
