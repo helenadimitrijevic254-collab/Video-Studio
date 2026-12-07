@@ -1,72 +1,77 @@
 [
  {
-  "datei": "lieferdienst-t2/01",
-  "rolle": "erz_angst",
-  "text": "Ich bin aus der Wohnung gerannt, so schnell ich konnte."
+  "datei": "mama-t3/01",
+  "rolle": "maed",
+  "text": "Ich habe eine Frage gestellt, die nur meine echte Mama kennt."
  },
  {
-  "datei": "lieferdienst-t2/02",
-  "rolle": "erz_angst",
-  "text": "Hallo, Polizei? Da ist jemand in meinem Schrank! Bitte kommen Sie schnell!"
+  "datei": "mama-t3/02",
+  "rolle": "maed",
+  "text": "Wenn du Mama bist … wie hieß mein erstes Kuscheltier?"
  },
  {
-  "datei": "lieferdienst-t2/03",
-  "rolle": "erz",
-  "text": "Zehn Minuten später kam ein Polizist die Treppe hoch."
+  "datei": "mama-t3/03",
+  "rolle": "maed",
+  "text": "Hinter der Tür war es still. Lange still."
  },
  {
-  "datei": "lieferdienst-t2/04",
-  "rolle": "polizei",
-  "text": "Bleiben Sie hinter mir. Ich sehe mir das an."
+  "datei": "mama-t3/04",
+  "rolle": "fmama",
+  "text": "Schatz … mach einfach auf."
  },
  {
-  "datei": "lieferdienst-t2/05",
-  "rolle": "erz_angst",
-  "text": "Er hat den Schrank ganz langsam aufgemacht."
+  "datei": "mama-t3/05",
+  "rolle": "maed",
+  "text": "Dann kamen lange graue Finger unter der Tür durch."
  },
  {
-  "datei": "lieferdienst-t2/06",
-  "rolle": "erz",
-  "text": "Leer."
+  "datei": "mama-t3/06",
+  "rolle": "fmama",
+  "text": "Mach. Die. Tür. Auf!"
  },
  {
-  "datei": "lieferdienst-t2/07",
-  "rolle": "polizei",
-  "text": "Hier ist niemand. Aber sehen Sie mal hier hinten."
+  "datei": "mama-t3/07",
+  "rolle": "maed",
+  "text": "Da hat jemand unter dem Badfenster gerufen."
  },
  {
-  "datei": "lieferdienst-t2/08",
-  "rolle": "erz_angst",
-  "text": "Hinten im Schrank war ein Loch in der Wand. Groß genug für einen Menschen."
+  "datei": "mama-t3/08",
+  "rolle": "mama",
+  "text": "Herr Hoppel! Er hieß Herr Hoppel! Spring, Schatz, ich fang dich!"
  },
  {
-  "datei": "lieferdienst-t2/09",
-  "rolle": "erz",
-  "text": "Dahinter lag die Nachbarwohnung. Die steht seit einem Jahr leer."
+  "datei": "mama-t3/09",
+  "rolle": "maed",
+  "text": "Ich bin aufs Fensterbrett geklettert und gesprungen."
  },
  {
-  "datei": "lieferdienst-t2/10",
-  "rolle": "erz_angst",
-  "text": "Dann hat mein Handy gepiept. Die Liefer-App."
+  "datei": "mama-t3/10",
+  "rolle": "maed",
+  "text": "Hinter mir ist die Badezimmertür aufgeflogen."
  },
  {
-  "datei": "lieferdienst-t2/11",
-  "rolle": "erz_angst",
-  "text": "Jede Nacht um drei Uhr eine Bestellung. Seit zwei Wochen. Auf meinen Namen."
+  "datei": "mama-t3/11",
+  "rolle": "maed",
+  "text": "Mama hat mich aufgefangen. Wir sind ins Auto und einfach losgefahren."
  },
  {
-  "datei": "lieferdienst-t2/12",
-  "rolle": "polizei",
-  "text": "Jemand hat die ganze Zeit hier gegessen. Direkt neben Ihrem Bett."
+  "datei": "mama-t3/12",
+  "rolle": "maed",
+  "text": "Ich habe mich noch einmal umgedreht."
  },
  {
-  "datei": "lieferdienst-t2/13",
-  "rolle": "erz_angst",
-  "text": "Plötzlich ging in der Nachbarwohnung das Licht an."
+  "datei": "mama-t3/13",
+  "rolle": "maed",
+  "text": "Im Küchenfenster stand jemand. Sah genauso aus wie Mama. Und hat gewunken."
  },
  {
-  "datei": "lieferdienst-t2/14",
-  "rolle": "schrank",
-  "text": "Die Pizza ist da."
+  "datei": "mama-t3/14",
+  "rolle": "maed",
+  "text": "Wir sind nie wieder in das Haus gegangen."
+ },
+ {
+  "datei": "mama-t3/15",
+  "rolle": "maed",
+  "text": "Es steht bis heute leer. Aber in der Küche brennt immer noch Licht."
  }
 ]
