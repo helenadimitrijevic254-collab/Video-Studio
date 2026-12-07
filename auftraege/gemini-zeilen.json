@@ -1,77 +1,102 @@
 [
  {
-  "datei": "mama-t3/01",
-  "rolle": "maed",
-  "text": "Ich habe eine Frage gestellt, die nur meine echte Mama kennt."
+  "datei": "dachboden-t3/01",
+  "rolle": "erz",
+  "text": "Teil 3. Das Ende."
  },
  {
-  "datei": "mama-t3/02",
-  "rolle": "maed",
-  "text": "Wenn du Mama bist … wie hieß mein erstes Kuscheltier?"
+  "datei": "dachboden-t3/02",
+  "rolle": "erz",
+  "text": "Oma flüstert ins Telefon:"
  },
  {
-  "datei": "mama-t3/03",
-  "rolle": "maed",
-  "text": "Hinter der Tür war es still. Lange still."
+  "datei": "dachboden-t3/03",
+  "rolle": "alt",
+  "text": "Nimm den Schlüssel aus dem Brief."
  },
  {
-  "datei": "mama-t3/04",
-  "rolle": "fmama",
-  "text": "Schatz … mach einfach auf."
+  "datei": "dachboden-t3/04",
+  "rolle": "alt",
+  "text": "Mach die Klappe zu und schließ ab."
  },
  {
-  "datei": "mama-t3/05",
-  "rolle": "maed",
-  "text": "Dann kamen lange graue Finger unter der Tür durch."
+  "datei": "dachboden-t3/05",
+  "rolle": "alt",
+  "text": "Egal, was du hörst."
  },
  {
-  "datei": "mama-t3/06",
-  "rolle": "fmama",
-  "text": "Mach. Die. Tür. Auf!"
+  "datei": "dachboden-t3/06",
+  "rolle": "erz_angst",
+  "text": "Ich steige die Leiter hoch."
  },
  {
-  "datei": "mama-t3/07",
-  "rolle": "maed",
-  "text": "Da hat jemand unter dem Badfenster gerufen."
+  "datei": "dachboden-t3/07",
+  "rolle": "erz_angst",
+  "text": "Im Dunkeln leuchten zwei Augen."
  },
  {
-  "datei": "mama-t3/08",
-  "rolle": "mama",
-  "text": "Herr Hoppel! Er hieß Herr Hoppel! Spring, Schatz, ich fang dich!"
+  "datei": "dachboden-t3/08",
+  "rolle": "alt",
+  "text": "Schatz, mach doch auf."
  },
  {
-  "datei": "mama-t3/09",
-  "rolle": "maed",
-  "text": "Ich bin aufs Fensterbrett geklettert und gesprungen."
+  "datei": "dachboden-t3/09",
+  "rolle": "erz_angst",
+  "text": "Ich knalle die Klappe zu."
  },
  {
-  "datei": "mama-t3/10",
-  "rolle": "maed",
-  "text": "Hinter mir ist die Badezimmertür aufgeflogen."
+  "datei": "dachboden-t3/10",
+  "rolle": "erz_angst",
+  "text": "Schloss dran. Schlüssel rum."
  },
  {
-  "datei": "mama-t3/11",
-  "rolle": "maed",
-  "text": "Mama hat mich aufgefangen. Wir sind ins Auto und einfach losgefahren."
+  "datei": "dachboden-t3/11",
+  "rolle": "erz",
+  "text": "Dann ist es still."
  },
  {
-  "datei": "mama-t3/12",
-  "rolle": "maed",
-  "text": "Ich habe mich noch einmal umgedreht."
+  "datei": "dachboden-t3/12",
+  "rolle": "erz",
+  "text": "Oma sagt leise:"
  },
  {
-  "datei": "mama-t3/13",
-  "rolle": "maed",
-  "text": "Im Küchenfenster stand jemand. Sah genauso aus wie Mama. Und hat gewunken."
+  "datei": "dachboden-t3/13",
+  "rolle": "alt",
+  "text": "Jetzt passt du auf ihn auf. So wie ich."
  },
  {
-  "datei": "mama-t3/14",
-  "rolle": "maed",
-  "text": "Wir sind nie wieder in das Haus gegangen."
+  "datei": "dachboden-t3/14",
+  "rolle": "erz",
+  "text": "Dann ist der Anruf weg."
  },
  {
-  "datei": "mama-t3/15",
-  "rolle": "maed",
-  "text": "Es steht bis heute leer. Aber in der Küche brennt immer noch Licht."
+  "datei": "dachboden-t3/15",
+  "rolle": "erz_angst",
+  "text": "Anrufdauer: null Sekunden."
+ },
+ {
+  "datei": "dachboden-t3/16",
+  "rolle": "erz",
+  "text": "Am nächsten Morgen hänge ich einen Zettel an die Klappe:"
+ },
+ {
+  "datei": "dachboden-t3/17",
+  "rolle": "erz",
+  "text": "Geh nie auf den Dachboden."
+ },
+ {
+  "datei": "dachboden-t3/18",
+  "rolle": "erz",
+  "text": "Oma ruft seitdem jeden Sonntag an."
+ },
+ {
+  "datei": "dachboden-t3/19",
+  "rolle": "erz",
+  "text": "Nur um zu fragen, ob die Klappe noch zu ist."
+ },
+ {
+  "datei": "dachboden-t3/20",
+  "rolle": "erz",
+  "text": "Hättest du sie zugemacht?"
  }
 ]
