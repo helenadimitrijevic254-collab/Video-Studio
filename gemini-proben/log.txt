@@ -1,4 +1,4 @@
-ok mama-t3/maed: 12 Zeilen
-SCHNITT mama-t3/fmama: Schnitt unplausibel (14.5s für 26 Zeichen) (Block gespeichert)
-ok mama-t3/mama: 1 Zeilen
+ok dachboden-t3/erz: 10 Zeilen
+SCHNITT dachboden-t3/alt: Schnitt unplausibel (10.6s für 39 Zeichen) (Block gespeichert)
+SCHNITT dachboden-t3/erz_angst: Schnitt unplausibel (9.1s für 27 Zeichen) (Block gespeichert)
 fehler: 0
