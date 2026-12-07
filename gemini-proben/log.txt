@@ -1,5 +1,4 @@
-ok lieferdienst-t2/erz_angst: 7 Zeilen
-SCHNITT lieferdienst-t2/erz: Schnitt unplausibel (3.8s für 5 Zeichen) (Block gespeichert)
-ok lieferdienst-t2/polizei: 3 Zeilen
-SCHNITT lieferdienst-t2/schrank: Aufnahme zu lang (6.3s für 17 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok mama-t3/maed: 12 Zeilen
+SCHNITT mama-t3/fmama: Schnitt unplausibel (14.5s für 26 Zeichen) (Block gespeichert)
+ok mama-t3/mama: 1 Zeilen
 fehler: 0
