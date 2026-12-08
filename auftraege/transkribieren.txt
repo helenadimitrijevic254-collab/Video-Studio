@@ -1,2 +1,3 @@
-gemini-proben/zimmer-t1
-12
+gemini-proben/bett-t1
+gemini-proben/clown-t1
+13
