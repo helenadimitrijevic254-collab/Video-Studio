@@ -1,2 +1,2 @@
-gemini-proben/dachboden-t3
-11
+gemini-proben/zimmer-t1
+12
