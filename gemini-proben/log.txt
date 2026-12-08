@@ -1,4 +1,8 @@
-ok zimmer-t1/erz: 4 Zeilen
-ok zimmer-t1/erz_angst: 8 Zeilen
-SCHNITT zimmer-t1/tuer: Aufnahme zu lang (8.7s für 38 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok bett-t1/erz: 6 Zeilen
+ok bett-t1/erz_angst: 6 Zeilen
+SCHNITT bett-t1/bett: Aufnahme zu lang (14.1s für 42 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok clown-t1/erz: 4 Zeilen
+ok clown-t1/erz_angst: 6 Zeilen
+  429, warte 54s …
+SCHNITT clown-t1/vater: Schnitt unplausibel (21.8s für 90 Zeichen) (Block gespeichert)
 fehler: 0
