@@ -21,6 +21,8 @@ STIMME = {
     "polizei": ("Orus", "ein Polizist, tiefe ruhige Männerstimme, sachlich"),
     "schrank": ("Algenib", "ein Mann flüstert tief, langsam und unheimlich"),
     "zukunft": ("Sulafat", "dieselbe junge Frau schreit panisch und atemlos, voller Angst"),
+    "bett": ("Enceladus", "eine heisere, atemlose, unmenschliche Stimme flüstert ganz langsam und unheimlich, als läge sie direkt neben dem Ohr"),
+    "vater": ("Orus", "ein Vater am Telefon, tiefe Männerstimme, erst verwirrt, dann sehr ernst, leise und voller Angst, natürlich"),
     "tuer": ("Sulafat", "dieselbe junge Frau, aber unnatürlich ruhig und langsam, leicht unheimlich"),
 }
 
