@@ -1,4 +1,4 @@
-ok dachboden-t3/erz: 10 Zeilen
-SCHNITT dachboden-t3/alt: Schnitt unplausibel (10.6s für 39 Zeichen) (Block gespeichert)
-SCHNITT dachboden-t3/erz_angst: Schnitt unplausibel (9.1s für 27 Zeichen) (Block gespeichert)
+ok zimmer-t1/erz: 4 Zeilen
+ok zimmer-t1/erz_angst: 8 Zeilen
+SCHNITT zimmer-t1/tuer: Aufnahme zu lang (8.7s für 38 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
