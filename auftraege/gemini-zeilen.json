@@ -1,102 +1,67 @@
 [
  {
-  "datei": "dachboden-t3/01",
+  "datei": "zimmer-t1/01",
   "rolle": "erz",
-  "text": "Teil 3. Das Ende."
+  "text": "Was würdest du tun, wenn deine Wohnung plötzlich ein Zimmer mehr hat?"
  },
  {
-  "datei": "dachboden-t3/02",
+  "datei": "zimmer-t1/02",
   "rolle": "erz",
-  "text": "Oma flüstert ins Telefon:"
+  "text": "Ich wohne seit drei Jahren hier. Flur, Küche, Bad, Schlafzimmer. Mehr nicht."
  },
  {
-  "datei": "dachboden-t3/03",
-  "rolle": "alt",
-  "text": "Nimm den Schlüssel aus dem Brief."
- },
- {
-  "datei": "dachboden-t3/04",
-  "rolle": "alt",
-  "text": "Mach die Klappe zu und schließ ab."
- },
- {
-  "datei": "dachboden-t3/05",
-  "rolle": "alt",
-  "text": "Egal, was du hörst."
- },
- {
-  "datei": "dachboden-t3/06",
+  "datei": "zimmer-t1/03",
   "rolle": "erz_angst",
-  "text": "Ich steige die Leiter hoch."
+  "text": "Aber gestern Nacht war da eine Tür. Zwischen Bad und Küche."
  },
  {
-  "datei": "dachboden-t3/07",
+  "datei": "zimmer-t1/04",
   "rolle": "erz_angst",
-  "text": "Im Dunkeln leuchten zwei Augen."
+  "text": "Eine alte Holztür. Und darunter kam warmes Licht durch."
  },
  {
-  "datei": "dachboden-t3/08",
-  "rolle": "alt",
-  "text": "Schatz, mach doch auf."
+  "datei": "zimmer-t1/05",
+  "rolle": "erz",
+  "text": "Ich habe mein Ohr an die Tür gelegt."
  },
  {
-  "datei": "dachboden-t3/09",
+  "datei": "zimmer-t1/06",
   "rolle": "erz_angst",
-  "text": "Ich knalle die Klappe zu."
+  "text": "Drinnen hat jemand gesummt. Das Lied, das meine Mama mir früher vorgesungen hat."
  },
  {
-  "datei": "dachboden-t3/10",
+  "datei": "zimmer-t1/07",
+  "rolle": "erz",
+  "text": "Ich habe die Tür ganz langsam aufgemacht."
+ },
+ {
+  "datei": "zimmer-t1/08",
   "rolle": "erz_angst",
-  "text": "Schloss dran. Schlüssel rum."
+  "text": "Dahinter war mein Schlafzimmer. Mein Bett. Meine Lampe. Meine Fotos."
  },
  {
-  "datei": "dachboden-t3/11",
-  "rolle": "erz",
-  "text": "Dann ist es still."
- },
- {
-  "datei": "dachboden-t3/12",
-  "rolle": "erz",
-  "text": "Oma sagt leise:"
- },
- {
-  "datei": "dachboden-t3/13",
-  "rolle": "alt",
-  "text": "Jetzt passt du auf ihn auf. So wie ich."
- },
- {
-  "datei": "dachboden-t3/14",
-  "rolle": "erz",
-  "text": "Dann ist der Anruf weg."
- },
- {
-  "datei": "dachboden-t3/15",
+  "datei": "zimmer-t1/09",
   "rolle": "erz_angst",
-  "text": "Anrufdauer: null Sekunden."
+  "text": "Und in meinem Bett lag ich."
  },
  {
-  "datei": "dachboden-t3/16",
-  "rolle": "erz",
-  "text": "Am nächsten Morgen hänge ich einen Zettel an die Klappe:"
+  "datei": "zimmer-t1/10",
+  "rolle": "erz_angst",
+  "text": "Sie hat die Augen aufgemacht. Ganz schwarz."
  },
  {
-  "datei": "dachboden-t3/17",
-  "rolle": "erz",
-  "text": "Geh nie auf den Dachboden."
+  "datei": "zimmer-t1/11",
+  "rolle": "tuer",
+  "text": "Du bist zu spät. Ich wohne jetzt hier."
  },
  {
-  "datei": "dachboden-t3/18",
-  "rolle": "erz",
-  "text": "Oma ruft seitdem jeden Sonntag an."
+  "datei": "zimmer-t1/12",
+  "rolle": "erz_angst",
+  "text": "Hinter mir ist die Tür ins Schloss gefallen."
  },
  {
-  "datei": "dachboden-t3/19",
-  "rolle": "erz",
-  "text": "Nur um zu fragen, ob die Klappe noch zu ist."
- },
- {
-  "datei": "dachboden-t3/20",
-  "rolle": "erz",
-  "text": "Hättest du sie zugemacht?"
+  "datei": "zimmer-t1/13",
+  "rolle": "erz_angst",
+  "text": "Und von draußen hat jemand den Schlüssel umgedreht."
  }
 ]
