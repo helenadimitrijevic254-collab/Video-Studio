@@ -1,127 +1,72 @@
 [
  {
-  "datei": "bett-t1/01",
+  "datei": "clown-t2/01",
   "rolle": "erz",
-  "text": "Was, wenn jede Nacht jemand unter deinem Bett liegt und nur darauf wartet, dass du einschläfst?"
+  "text": "Was machst du, wenn hinter dir etwas kichert, das eigentlich nur eine Figur sein sollte?"
  },
  {
-  "datei": "bett-t1/02",
+  "datei": "clown-t2/02",
+  "rolle": "erz_angst",
+  "text": "Ich habe mich nicht umgedreht. Ich bin sofort zu den Kindern gerannt."
+ },
+ {
+  "datei": "clown-t2/03",
+  "rolle": "erz_angst",
+  "text": "Beide saßen hellwach in ihren Betten. Und sie haben gelächelt."
+ },
+ {
+  "datei": "clown-t2/04",
+  "rolle": "kind",
+  "text": "Psst. Der Clown spielt jede Nacht mit uns."
+ },
+ {
+  "datei": "clown-t2/05",
+  "rolle": "erz_angst",
+  "text": "Ich habe ihre Hände genommen und bin mit ihnen die Treppe runtergerannt."
+ },
+ {
+  "datei": "clown-t2/06",
+  "rolle": "erz_angst",
+  "text": "Die Haustür war abgeschlossen. Und der Schlüssel war weg."
+ },
+ {
+  "datei": "clown-t2/07",
+  "rolle": "erz_angst",
+  "text": "Dann ist im ganzen Haus das Licht ausgegangen."
+ },
+ {
+  "datei": "clown-t2/08",
+  "rolle": "erz_angst",
+  "text": "Oben auf der Treppe hat etwas ganz leise gesungen."
+ },
+ {
+  "datei": "clown-t2/09",
+  "rolle": "clown",
+  "text": "Eins, zwei, drei. Wer sich nicht versteckt, ist dabei."
+ },
+ {
+  "datei": "clown-t2/10",
+  "rolle": "erz_angst",
+  "text": "Ich habe das Küchenfenster aufgerissen und die Kinder nach draußen gehoben."
+ },
+ {
+  "datei": "clown-t2/11",
   "rolle": "erz",
-  "text": "Ich wohne allein. Nur ich und mein Hund Bruno."
+  "text": "Kurz danach war die Polizei da. Sie haben das ganze Haus durchsucht."
  },
  {
-  "datei": "bett-t1/03",
-  "rolle": "erz",
-  "text": "Bruno schläft jede Nacht auf dem Teppich neben meinem Bett."
- },
- {
-  "datei": "bett-t1/04",
-  "rolle": "erz",
-  "text": "Wenn ich nachts Angst habe, lasse ich meine Hand runterhängen. Und Bruno leckt sie ab."
- },
- {
-  "datei": "bett-t1/05",
+  "datei": "clown-t2/12",
   "rolle": "erz_angst",
-  "text": "Gestern Nacht hat mich ein Geräusch geweckt. Ein leises Kratzen."
+  "text": "Keine Clownfigur. Nirgendwo."
  },
  {
-  "datei": "bett-t1/06",
-  "rolle": "erz",
-  "text": "Ich habe meine Hand runterhängen lassen. Und gespürt, wie er sie ganz langsam ableckt."
- },
- {
-  "datei": "bett-t1/07",
-  "rolle": "erz",
-  "text": "Da war ich wieder ruhig und bin eingeschlafen."
- },
- {
-  "datei": "bett-t1/08",
+  "datei": "clown-t2/13",
   "rolle": "erz_angst",
-  "text": "Am Morgen stand die Haustür offen. Und Bruno war weg."
+  "text": "Aber als ich nach Hause gehen wollte, hat die Kleine meine Hand festgehalten."
  },
  {
-  "datei": "bett-t1/09",
-  "rolle": "erz_angst",
-  "text": "Mein Nachbar hat gesagt, Bruno hat die ganze Nacht draußen im Garten gebellt."
- },
- {
-  "datei": "bett-t1/10",
-  "rolle": "erz_angst",
-  "text": "Aber meine Hand war noch nass."
- },
- {
-  "datei": "bett-t1/11",
-  "rolle": "erz_angst",
-  "text": "Ich habe mich langsam hingekniet und unter mein Bett geguckt."
- },
- {
-  "datei": "bett-t1/12",
-  "rolle": "bett",
-  "text": "Lass deine Hand ruhig wieder runterhängen."
- },
- {
-  "datei": "bett-t1/13",
-  "rolle": "erz_angst",
-  "text": "Und dann ist etwas unter dem Bett ganz schnell auf mich zugekrochen."
- },
- {
-  "datei": "clown-t1/01",
-  "rolle": "erz",
-  "text": "Was würdest du tun, wenn dich jemand die ganze Nacht anstarrt und du denkst, es ist nur Deko?"
- },
- {
-  "datei": "clown-t1/02",
-  "rolle": "erz",
-  "text": "Ich war Babysitterin bei einer neuen Familie. Großes Haus, zwei kleine Kinder."
- },
- {
-  "datei": "clown-t1/03",
-  "rolle": "erz",
-  "text": "Die Kinder haben schnell geschlafen. Ich saß unten auf dem Sofa."
- },
- {
-  "datei": "clown-t1/04",
-  "rolle": "erz_angst",
-  "text": "Aber oben im Kinderzimmer stand eine große Clownfigur. Fast so groß wie ich."
- },
- {
-  "datei": "clown-t1/05",
-  "rolle": "erz_angst",
-  "text": "Sie hat genau auf die Betten der Kinder geguckt."
- },
- {
-  "datei": "clown-t1/06",
-  "rolle": "erz",
-  "text": "Ich habe den Vater angerufen und gefragt, ob ich die Figur rausstellen darf."
- },
- {
-  "datei": "clown-t1/07",
-  "rolle": "vater",
-  "text": "Welche Clownfigur?"
- },
- {
-  "datei": "clown-t1/08",
-  "rolle": "vater",
-  "text": "Hör mir genau zu. Nimm die Kinder und geh sofort aus dem Haus. Wir haben keine Clownfigur."
- },
- {
-  "datei": "clown-t1/09",
-  "rolle": "erz_angst",
-  "text": "Ich bin ganz langsam die Treppe hochgegangen."
- },
- {
-  "datei": "clown-t1/10",
-  "rolle": "erz_angst",
-  "text": "Die Tür zum Kinderzimmer war offen."
- },
- {
-  "datei": "clown-t1/11",
-  "rolle": "erz_angst",
-  "text": "Die Kinder haben geschlafen. Aber die Ecke war leer."
- },
- {
-  "datei": "clown-t1/12",
-  "rolle": "erz_angst",
-  "text": "Und direkt hinter mir hat jemand ganz leise gekichert."
+  "datei": "clown-t2/14",
+  "rolle": "kind",
+  "text": "Der Clown hat gesagt, er kommt heute mit zu dir."
  }
 ]

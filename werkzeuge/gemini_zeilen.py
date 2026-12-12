@@ -23,6 +23,7 @@ STIMME = {
     "zukunft": ("Sulafat", "dieselbe junge Frau schreit panisch und atemlos, voller Angst"),
     "bett": ("Enceladus", "eine heisere, atemlose, unmenschliche Stimme flüstert ganz langsam und unheimlich, als läge sie direkt neben dem Ohr"),
     "vater": ("Orus", "ein Vater am Telefon, tiefe Männerstimme, erst verwirrt, dann sehr ernst, leise und voller Angst, natürlich"),
+    "clown": ("Algenib", "eine unheimliche Männerstimme singt ganz leise und langsam wie ein Kinderlied, verspielt und bedrohlich"),
     "tuer": ("Sulafat", "dieselbe junge Frau, aber unnatürlich ruhig und langsam, leicht unheimlich"),
 }
 
