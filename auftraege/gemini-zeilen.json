@@ -1,72 +1,57 @@
 [
  {
-  "datei": "clown-t2/01",
+  "datei": "bett-t2/01",
   "rolle": "erz",
-  "text": "Was machst du, wenn hinter dir etwas kichert, das eigentlich nur eine Figur sein sollte?"
+  "text": "Was würdest du tun, wenn das Ding unter deinem Bett dir folgt, egal wo du schläfst?"
  },
  {
-  "datei": "clown-t2/02",
+  "datei": "bett-t2/02",
   "rolle": "erz_angst",
-  "text": "Ich habe mich nicht umgedreht. Ich bin sofort zu den Kindern gerannt."
+  "text": "Ich bin nach hinten gefallen und habe sofort das Licht angemacht."
  },
  {
-  "datei": "clown-t2/03",
+  "datei": "bett-t2/03",
   "rolle": "erz_angst",
-  "text": "Beide saßen hellwach in ihren Betten. Und sie haben gelächelt."
+  "text": "Unter dem Bett war nichts. Nur meine Socken und ein alter Karton."
  },
  {
-  "datei": "clown-t2/04",
-  "rolle": "kind",
-  "text": "Psst. Der Clown spielt jede Nacht mit uns."
- },
- {
-  "datei": "clown-t2/05",
-  "rolle": "erz_angst",
-  "text": "Ich habe ihre Hände genommen und bin mit ihnen die Treppe runtergerannt."
- },
- {
-  "datei": "clown-t2/06",
-  "rolle": "erz_angst",
-  "text": "Die Haustür war abgeschlossen. Und der Schlüssel war weg."
- },
- {
-  "datei": "clown-t2/07",
-  "rolle": "erz_angst",
-  "text": "Dann ist im ganzen Haus das Licht ausgegangen."
- },
- {
-  "datei": "clown-t2/08",
-  "rolle": "erz_angst",
-  "text": "Oben auf der Treppe hat etwas ganz leise gesungen."
- },
- {
-  "datei": "clown-t2/09",
-  "rolle": "clown",
-  "text": "Eins, zwei, drei. Wer sich nicht versteckt, ist dabei."
- },
- {
-  "datei": "clown-t2/10",
-  "rolle": "erz_angst",
-  "text": "Ich habe das Küchenfenster aufgerissen und die Kinder nach draußen gehoben."
- },
- {
-  "datei": "clown-t2/11",
+  "datei": "bett-t2/04",
   "rolle": "erz",
-  "text": "Kurz danach war die Polizei da. Sie haben das ganze Haus durchsucht."
+  "text": "Ich habe Bruno reingeholt. Er hat sofort angefangen zu knurren."
  },
  {
-  "datei": "clown-t2/12",
+  "datei": "bett-t2/05",
   "rolle": "erz_angst",
-  "text": "Keine Clownfigur. Nirgendwo."
+  "text": "Aber nicht unter das Bett. Sondern nach oben."
  },
  {
-  "datei": "clown-t2/13",
+  "datei": "bett-t2/06",
   "rolle": "erz_angst",
-  "text": "Aber als ich nach Hause gehen wollte, hat die Kleine meine Hand festgehalten."
+  "text": "An der Decke waren lange Kratzspuren. Bis rüber zum Kleiderschrank."
  },
  {
-  "datei": "clown-t2/14",
-  "rolle": "kind",
-  "text": "Der Clown hat gesagt, er kommt heute mit zu dir."
+  "datei": "bett-t2/07",
+  "rolle": "erz",
+  "text": "Ich habe die Nacht bei meiner Nachbarin auf dem Sofa geschlafen."
+ },
+ {
+  "datei": "bett-t2/08",
+  "rolle": "erz_angst",
+  "text": "Mitten in der Nacht hat mein Handy vibriert. Eine Nachricht von unbekannt."
+ },
+ {
+  "datei": "bett-t2/09",
+  "rolle": "bett",
+  "text": "Du hast vergessen, deine Hand runterhängen zu lassen."
+ },
+ {
+  "datei": "bett-t2/10",
+  "rolle": "erz_angst",
+  "text": "Ich habe auf meinen Arm geguckt. Meine Hand hing vom Sofa runter."
+ },
+ {
+  "datei": "bett-t2/11",
+  "rolle": "erz_angst",
+  "text": "Und unter dem Sofa hat etwas ganz langsam ausgeatmet."
  }
 ]
