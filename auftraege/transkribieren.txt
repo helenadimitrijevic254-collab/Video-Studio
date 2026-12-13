@@ -1,2 +1,2 @@
-gemini-proben/clown-t2
-15
+gemini-proben/bett-t2
+16
