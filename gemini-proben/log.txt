@@ -1,4 +1,5 @@
-ok bett-t2/erz: 3 Zeilen
-ok bett-t2/erz_angst: 7 Zeilen
-SCHNITT bett-t2/bett: Aufnahme zu lang (13.8s für 53 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok klopf-t1/erz: 3 Zeilen
+ok klopf-t1/erz_angst: 6 Zeilen
+SCHNITT klopf-t1/fremd: Schnitt unplausibel (13.0s für 38 Zeichen) (Block gespeichert)
+SCHNITT klopf-t1/alt: Schnitt unplausibel (15.8s für 54 Zeichen) (Block gespeichert)
 fehler: 0
