@@ -1,57 +1,67 @@
 [
  {
-  "datei": "bett-t2/01",
+  "datei": "klopf-t1/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn das Ding unter deinem Bett dir folgt, egal wo du schläfst?"
+  "text": "Was würdest du tun, wenn jemand an dein Fenster klopft und du wohnst im vierten Stock?"
  },
  {
-  "datei": "bett-t2/02",
-  "rolle": "erz_angst",
-  "text": "Ich bin nach hinten gefallen und habe sofort das Licht angemacht."
- },
- {
-  "datei": "bett-t2/03",
-  "rolle": "erz_angst",
-  "text": "Unter dem Bett war nichts. Nur meine Socken und ein alter Karton."
- },
- {
-  "datei": "bett-t2/04",
+  "datei": "klopf-t1/02",
   "rolle": "erz",
-  "text": "Ich habe Bruno reingeholt. Er hat sofort angefangen zu knurren."
+  "text": "Ich wohne allein in einer kleinen Wohnung, ganz oben unter dem Dach."
  },
  {
-  "datei": "bett-t2/05",
+  "datei": "klopf-t1/03",
   "rolle": "erz_angst",
-  "text": "Aber nicht unter das Bett. Sondern nach oben."
+  "text": "Letzte Nacht hat es an meinem Fenster geklopft. Drei Mal. Ganz langsam."
  },
  {
-  "datei": "bett-t2/06",
-  "rolle": "erz_angst",
-  "text": "An der Decke waren lange Kratzspuren. Bis rüber zum Kleiderschrank."
- },
- {
-  "datei": "bett-t2/07",
+  "datei": "klopf-t1/04",
   "rolle": "erz",
-  "text": "Ich habe die Nacht bei meiner Nachbarin auf dem Sofa geschlafen."
+  "text": "Ich dachte erst, es ist ein Ast. Aber vor meinem Fenster steht kein Baum."
  },
  {
-  "datei": "bett-t2/08",
+  "datei": "klopf-t1/05",
+  "rolle": "fremd",
+  "text": "Bitte lass mich rein. Mir ist so kalt."
+ },
+ {
+  "datei": "klopf-t1/06",
   "rolle": "erz_angst",
-  "text": "Mitten in der Nacht hat mein Handy vibriert. Eine Nachricht von unbekannt."
+  "text": "Ich habe meine Nachbarin von unten angerufen. Frau Berger."
  },
  {
-  "datei": "bett-t2/09",
-  "rolle": "bett",
-  "text": "Du hast vergessen, deine Hand runterhängen zu lassen."
+  "datei": "klopf-t1/07",
+  "rolle": "alt",
+  "text": "Bei mir klopft es auch, Kind. Schon seit einer Stunde."
  },
  {
-  "datei": "bett-t2/10",
+  "datei": "klopf-t1/08",
+  "rolle": "alt",
+  "text": "Und es sagt, es ist du."
+ },
+ {
+  "datei": "klopf-t1/09",
   "rolle": "erz_angst",
-  "text": "Ich habe auf meinen Arm geguckt. Meine Hand hing vom Sofa runter."
+  "text": "Dann hat das Klopfen aufgehört."
  },
  {
-  "datei": "bett-t2/11",
+  "datei": "klopf-t1/10",
   "rolle": "erz_angst",
-  "text": "Und unter dem Sofa hat etwas ganz langsam ausgeatmet."
+  "text": "Ich habe den Vorhang ganz langsam einen Spalt aufgemacht."
+ },
+ {
+  "datei": "klopf-t1/11",
+  "rolle": "erz_angst",
+  "text": "Draußen war niemand. Nur ein Handabdruck auf der Scheibe. Von innen."
+ },
+ {
+  "datei": "klopf-t1/12",
+  "rolle": "erz_angst",
+  "text": "Und direkt hinter mir hat jemand ganz leise geflüstert."
+ },
+ {
+  "datei": "klopf-t1/13",
+  "rolle": "fremd",
+  "text": "Danke, dass du mich reingelassen hast."
  }
 ]
