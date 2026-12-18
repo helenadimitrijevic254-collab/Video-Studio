@@ -1,57 +1,67 @@
 [
  {
-  "datei": "klopf-t2/01",
+  "datei": "bett-t3/01",
   "rolle": "erz",
-  "text": "Was machst du, wenn das Ding, das du reingelassen hast, nicht mehr gehen will?"
+  "text": "Kann man etwas loswerden, das unter jedem Bett auf dich wartet?"
  },
  {
-  "datei": "klopf-t2/02",
+  "datei": "bett-t3/02",
   "rolle": "erz_angst",
-  "text": "Ich habe mich nicht umgedreht. Ich bin aus der Wohnung gerannt und die Treppe runter."
+  "text": "Ich habe die Hand nicht weggezogen. Ich bin ganz still liegen geblieben."
  },
  {
-  "datei": "klopf-t2/03",
+  "datei": "bett-t3/03",
   "rolle": "erz_angst",
-  "text": "Bei Frau Berger im dritten Stock stand die Tür offen."
+  "text": "Dann haben kalte, lange Finger meine Fingerspitzen berührt."
  },
  {
-  "datei": "klopf-t2/04",
+  "datei": "bett-t3/04",
+  "rolle": "bett",
+  "text": "Du hast mich so lange gefüttert. Jede Nacht. Ich gehe nicht mehr weg."
+ },
+ {
+  "datei": "bett-t3/05",
+  "rolle": "erz_angst",
+  "text": "Da habe ich es verstanden. Es war nie Bruno, der meine Hand abgeleckt hat."
+ },
+ {
+  "datei": "bett-t3/06",
   "rolle": "erz",
-  "text": "Sie saß in ihrem Sessel. Ganz ruhig. Mit dem Rücken zu mir."
+  "text": "Am Morgen bin ich mit Bruno zu meiner Oma aufs Land gefahren. Hundert Kilometer weit weg."
  },
  {
-  "datei": "klopf-t2/05",
+  "datei": "bett-t3/07",
+  "rolle": "erz",
+  "text": "Oma hat mir das Gästezimmer gemacht. Mit einem alten, hohen Bett."
+ },
+ {
+  "datei": "bett-t3/08",
+  "rolle": "erz_angst",
+  "text": "Ich habe drunter geguckt. Nur Staub und Omas Hausschuhe. Bruno hat ruhig geschlafen."
+ },
+ {
+  "datei": "bett-t3/09",
+  "rolle": "erz_angst",
+  "text": "Um drei Uhr hat Bruno plötzlich gewinselt. Die Tür ging langsam auf."
+ },
+ {
+  "datei": "bett-t3/10",
   "rolle": "alt",
-  "text": "Komm rein, Kind. Bei mir klopft es jetzt nicht mehr."
+  "text": "Schläfst du schon, Kind? Lass deine Hand ruhig runterhängen."
  },
  {
-  "datei": "klopf-t2/06",
+  "datei": "bett-t3/11",
   "rolle": "erz_angst",
-  "text": "Ich war so erleichtert. Bis ich gesehen habe, dass ihr Fenster offen war."
+  "text": "Ich hatte Oma nie von meiner Hand erzählt. Dann habe ich nach oben geguckt."
  },
  {
-  "datei": "klopf-t2/07",
+  "datei": "bett-t3/12",
   "rolle": "erz_angst",
-  "text": "Auf dem Fensterbrett waren lange, nasse Fingerabdrücke."
+  "text": "Es hing kopfüber an der Decke. Mit seinen Krallen auf Omas Schultern."
  },
  {
-  "datei": "klopf-t2/08",
-  "rolle": "alt",
-  "text": "Sie war zuerst bei mir, weißt du. Ich habe sie hochgeschickt. Zu dir."
- },
- {
-  "datei": "klopf-t2/09",
+  "datei": "bett-t3/13",
   "rolle": "erz_angst",
-  "text": "Dann hat sie mich angeguckt. Ihre Augen waren ganz schwarz."
- },
- {
-  "datei": "klopf-t2/10",
-  "rolle": "alt",
-  "text": "Jetzt sind wir schon zu zweit. Und unten wohnen noch so viele."
- },
- {
-  "datei": "klopf-t2/11",
-  "rolle": "erz_angst",
-  "text": "Und über uns, in meiner Wohnung, hat es wieder geklopft."
+  "text": "Und Oma hat mich mit seinem Mund angelächelt."
  }
 ]
