@@ -1,2 +1,2 @@
-gemini-proben/klopf-t2
-19
+gemini-proben/bett-t3
+20
