@@ -1,67 +1,57 @@
 [
  {
-  "datei": "zimmer-t2/01",
+  "datei": "klopf-t2/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn jemand anderes dein Leben lebt und du bist in einem Zimmer eingesperrt, das es nicht gibt?"
+  "text": "Was machst du, wenn das Ding, das du reingelassen hast, nicht mehr gehen will?"
  },
  {
-  "datei": "zimmer-t2/02",
+  "datei": "klopf-t2/02",
   "rolle": "erz_angst",
-  "text": "Ich habe gegen die Tür gehämmert. Aber draußen war es ganz still."
+  "text": "Ich habe mich nicht umgedreht. Ich bin aus der Wohnung gerannt und die Treppe runter."
  },
  {
-  "datei": "zimmer-t2/03",
+  "datei": "klopf-t2/03",
   "rolle": "erz_angst",
-  "text": "Als ich mich umgedreht habe, war das Bett leer."
+  "text": "Bei Frau Berger im dritten Stock stand die Tür offen."
  },
  {
-  "datei": "zimmer-t2/04",
+  "datei": "klopf-t2/04",
   "rolle": "erz",
-  "text": "Auf dem Kissen lag mein Handy. Mit einer neuen Nachricht. Von mir."
+  "text": "Sie saß in ihrem Sessel. Ganz ruhig. Mit dem Rücken zu mir."
  },
  {
-  "datei": "zimmer-t2/05",
-  "rolle": "tuer",
-  "text": "Mach dir keine Sorgen. Ich gehe ab morgen für dich zur Arbeit."
+  "datei": "klopf-t2/05",
+  "rolle": "alt",
+  "text": "Komm rein, Kind. Bei mir klopft es jetzt nicht mehr."
  },
  {
-  "datei": "zimmer-t2/06",
+  "datei": "klopf-t2/06",
   "rolle": "erz_angst",
-  "text": "Durch das Schlüsselloch habe ich in meinen Flur geguckt."
+  "text": "Ich war so erleichtert. Bis ich gesehen habe, dass ihr Fenster offen war."
  },
  {
-  "datei": "zimmer-t2/07",
+  "datei": "klopf-t2/07",
   "rolle": "erz_angst",
-  "text": "Sie hat meine Jacke angezogen. Meine Schuhe. Und meine Schlüssel genommen."
+  "text": "Auf dem Fensterbrett waren lange, nasse Fingerabdrücke."
  },
  {
-  "datei": "zimmer-t2/08",
+  "datei": "klopf-t2/08",
+  "rolle": "alt",
+  "text": "Sie war zuerst bei mir, weißt du. Ich habe sie hochgeschickt. Zu dir."
+ },
+ {
+  "datei": "klopf-t2/09",
   "rolle": "erz_angst",
-  "text": "Dann hat es an meiner Wohnungstür geklingelt. Es war meine Mama."
+  "text": "Dann hat sie mich angeguckt. Ihre Augen waren ganz schwarz."
  },
  {
-  "datei": "zimmer-t2/09",
-  "rolle": "tuer",
-  "text": "Hallo Mama. Komm rein. Ich hab dich so vermisst."
+  "datei": "klopf-t2/10",
+  "rolle": "alt",
+  "text": "Jetzt sind wir schon zu zweit. Und unten wohnen noch so viele."
  },
  {
-  "datei": "zimmer-t2/10",
+  "datei": "klopf-t2/11",
   "rolle": "erz_angst",
-  "text": "Ich habe geschrien, so laut ich konnte. Und Mama hat sich umgedreht."
- },
- {
-  "datei": "zimmer-t2/11",
-  "rolle": "mama",
-  "text": "Hast du das gehört? Das kam doch aus der Wand."
- },
- {
-  "datei": "zimmer-t2/12",
-  "rolle": "tuer",
-  "text": "Willst du mal sehen, Mama? Da drin wohnt jetzt jemand Neues."
- },
- {
-  "datei": "zimmer-t2/13",
-  "rolle": "erz_angst",
-  "text": "Und dann hat sich der Schlüssel im Schloss ganz langsam umgedreht."
+  "text": "Und über uns, in meiner Wohnung, hat es wieder geklopft."
  }
 ]
