@@ -1,4 +1,5 @@
-SCHNITT klopf-t2/erz: Schnitt unplausibel (18.3s für 78 Zeichen) (Block gespeichert)
-SCHNITT klopf-t2/erz_angst: Schnitt unplausibel (0.2s für 53 Zeichen) (Block gespeichert)
-ok klopf-t2/alt: 3 Zeilen
+ok bett-t3/erz: 3 Zeilen
+SCHNITT bett-t3/erz_angst: Schnitt unplausibel (11.5s für 45 Zeichen) (Block gespeichert)
+SCHNITT bett-t3/bett: Aufnahme zu lang (15.0s für 69 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT bett-t3/alt: Aufnahme zu lang (11.2s für 60 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
