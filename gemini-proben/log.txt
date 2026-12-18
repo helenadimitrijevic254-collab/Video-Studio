@@ -1,5 +1,4 @@
-ok zimmer-t2/erz: 2 Zeilen
-ok zimmer-t2/erz_angst: 7 Zeilen
-ok zimmer-t2/tuer: 3 Zeilen
-SCHNITT zimmer-t2/mama: Aufnahme zu lang (8.2s für 46 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT klopf-t2/erz: Schnitt unplausibel (18.3s für 78 Zeichen) (Block gespeichert)
+SCHNITT klopf-t2/erz_angst: Schnitt unplausibel (0.2s für 53 Zeichen) (Block gespeichert)
+ok klopf-t2/alt: 3 Zeilen
 fehler: 0
