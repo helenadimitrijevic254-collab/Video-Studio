@@ -1,5 +1,4 @@
-SCHNITT zimmer-t3/erz: Schnitt unplausibel (15.9s für 57 Zeichen) (Block gespeichert)
-ok zimmer-t3/erz_angst: 8 Zeilen
-SCHNITT zimmer-t3/mama: Aufnahme zu lang (7.3s für 36 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT zimmer-t3/tuer: Aufnahme zu lang (10.5s für 67 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok klopf-t3/erz: 3 Zeilen
+ok klopf-t3/erz_angst: 8 Zeilen
+SCHNITT klopf-t3/fremd: Aufnahme zu lang (9.7s für 50 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
