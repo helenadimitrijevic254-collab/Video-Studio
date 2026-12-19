@@ -1,67 +1,67 @@
 [
  {
-  "datei": "bett-t3/01",
+  "datei": "clown-t3/01",
   "rolle": "erz",
-  "text": "Kann man etwas loswerden, das unter jedem Bett auf dich wartet?"
+  "text": "Was machst du, wenn das, wovor du wegläufst, schon vor dir zu Hause ist?"
  },
  {
-  "datei": "bett-t3/02",
+  "datei": "clown-t3/02",
   "rolle": "erz_angst",
-  "text": "Ich habe die Hand nicht weggezogen. Ich bin ganz still liegen geblieben."
+  "text": "Ich bin trotzdem nach Hause gefahren und habe überall das Licht angemacht."
  },
  {
-  "datei": "bett-t3/03",
-  "rolle": "erz_angst",
-  "text": "Dann haben kalte, lange Finger meine Fingerspitzen berührt."
- },
- {
-  "datei": "bett-t3/04",
-  "rolle": "bett",
-  "text": "Du hast mich so lange gefüttert. Jede Nacht. Ich gehe nicht mehr weg."
- },
- {
-  "datei": "bett-t3/05",
-  "rolle": "erz_angst",
-  "text": "Da habe ich es verstanden. Es war nie Bruno, der meine Hand abgeleckt hat."
- },
- {
-  "datei": "bett-t3/06",
+  "datei": "clown-t3/03",
   "rolle": "erz",
-  "text": "Am Morgen bin ich mit Bruno zu meiner Oma aufs Land gefahren. Hundert Kilometer weit weg."
+  "text": "Kein Clown. Nichts. Ich habe mich ins Bett gelegt und über mich selbst gelacht."
  },
  {
-  "datei": "bett-t3/07",
-  "rolle": "erz",
-  "text": "Oma hat mir das Gästezimmer gemacht. Mit einem alten, hohen Bett."
- },
- {
-  "datei": "bett-t3/08",
+  "datei": "clown-t3/04",
   "rolle": "erz_angst",
-  "text": "Ich habe drunter geguckt. Nur Staub und Omas Hausschuhe. Bruno hat ruhig geschlafen."
+  "text": "Um drei Uhr hat mein Handy geklingelt. Es war der Vater der Kinder."
  },
  {
-  "datei": "bett-t3/09",
+  "datei": "clown-t3/05",
+  "rolle": "vater",
+  "text": "Die Kleine ist weg. Ihr Bett ist leer. Ist sie bei dir?"
+ },
+ {
+  "datei": "clown-t3/06",
   "rolle": "erz_angst",
-  "text": "Um drei Uhr hat Bruno plötzlich gewinselt. Die Tür ging langsam auf."
+  "text": "Dann habe ich es gehört. Unter meiner Bettdecke hat jemand gekichert."
  },
  {
-  "datei": "bett-t3/10",
-  "rolle": "alt",
-  "text": "Schläfst du schon, Kind? Lass deine Hand ruhig runterhängen."
- },
- {
-  "datei": "bett-t3/11",
+  "datei": "clown-t3/07",
   "rolle": "erz_angst",
-  "text": "Ich hatte Oma nie von meiner Hand erzählt. Dann habe ich nach oben geguckt."
+  "text": "Ich habe die Decke ganz langsam hochgehoben."
  },
  {
-  "datei": "bett-t3/12",
+  "datei": "clown-t3/08",
   "rolle": "erz_angst",
-  "text": "Es hing kopfüber an der Decke. Mit seinen Krallen auf Omas Schultern."
+  "text": "Da lag die Kleine. Mit weißem Gesicht und einem aufgemalten roten Grinsen."
  },
  {
-  "datei": "bett-t3/13",
+  "datei": "clown-t3/09",
+  "rolle": "kind",
+  "text": "Der Clown spielt jetzt nicht mehr mit uns. Er spielt mit dir."
+ },
+ {
+  "datei": "clown-t3/10",
   "rolle": "erz_angst",
-  "text": "Und Oma hat mich mit seinem Mund angelächelt."
+  "text": "Hinter mir hat die Schranktür ganz leise geknarrt."
+ },
+ {
+  "datei": "clown-t3/11",
+  "rolle": "erz_angst",
+  "text": "Und im Spiegel habe ich gesehen, wer direkt hinter mir stand."
+ },
+ {
+  "datei": "clown-t3/12",
+  "rolle": "clown",
+  "text": "Eins, zwei, drei. Jetzt bist du dabei."
+ },
+ {
+  "datei": "clown-t3/13",
+  "rolle": "erz_angst",
+  "text": "Am nächsten Morgen stand im Kinderzimmer eine neue Figur. Mit kastanienbraunen Haaren."
  }
 ]
