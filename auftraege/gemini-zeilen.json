@@ -1,62 +1,62 @@
 [
  {
-  "datei": "zimmer-t3/01",
+  "datei": "klopf-t3/01",
   "rolle": "erz",
-  "text": "Was machst du, wenn deine eigene Mama dich nicht mehr erkennt?"
+  "text": "Wohin rennst du, wenn es in jedem Stockwerk klopft?"
  },
  {
-  "datei": "zimmer-t3/02",
+  "datei": "klopf-t3/02",
   "rolle": "erz_angst",
-  "text": "Die Tür ging auf. Mama stand im Licht. Und neben ihr stand ich."
+  "text": "Frau Berger hat mich nicht festgehalten. Sie hat nur gelächelt."
  },
  {
-  "datei": "zimmer-t3/03",
+  "datei": "klopf-t3/03",
   "rolle": "erz_angst",
-  "text": "Mama, ich bin es! Die da neben dir ist nicht echt!"
+  "text": "Ich bin raus auf die Straße gerannt und habe zu meinem Fenster hochgeguckt."
  },
  {
-  "datei": "zimmer-t3/04",
-  "rolle": "mama",
-  "text": "Kind… was ist denn mit deinen Augen?"
- },
- {
-  "datei": "zimmer-t3/05",
+  "datei": "klopf-t3/04",
   "rolle": "erz_angst",
-  "text": "Ich habe in den Spiegel neben dem Bett geguckt."
+  "text": "In jedem Fenster stand jemand. Lange, dünne Gestalten mit nassen Haaren."
  },
  {
-  "datei": "zimmer-t3/06",
+  "datei": "klopf-t3/05",
   "rolle": "erz_angst",
-  "text": "Meine Haut war grau und rissig. Meine Augen waren komplett schwarz."
+  "text": "Und alle haben gleichzeitig gegen die Scheiben geklopft."
  },
  {
-  "datei": "zimmer-t3/07",
-  "rolle": "tuer",
-  "text": "Das macht das Zimmer, Mama. Wer zu lange drin ist, wird so wie ich."
- },
- {
-  "datei": "zimmer-t3/08",
-  "rolle": "erz_angst",
-  "text": "Mama hat geweint. Und dann hat sie die Tür ganz langsam zugemacht."
- },
- {
-  "datei": "zimmer-t3/09",
-  "rolle": "erz_angst",
-  "text": "Ich habe gehört, wie die beiden zusammen weggegangen sind."
- },
- {
-  "datei": "zimmer-t3/10",
+  "datei": "klopf-t3/06",
   "rolle": "erz",
-  "text": "Seitdem warte ich hier. In dem Zimmer, das es nicht gibt."
+  "text": "Ich habe die Nacht bei meiner Freundin Jana geschlafen. Ganz unten, im Erdgeschoss."
  },
  {
-  "datei": "zimmer-t3/11",
+  "datei": "klopf-t3/07",
   "rolle": "erz_angst",
-  "text": "Und heute Nacht ist in einer anderen Wohnung eine neue Tür aufgetaucht."
+  "text": "Um drei Uhr zwei hat es geklopft. Aber nicht am Fenster. Unter dem Boden."
  },
  {
-  "datei": "zimmer-t3/12",
+  "datei": "klopf-t3/08",
   "rolle": "erz_angst",
-  "text": "Hörst du das? Ich summe schon das Lied deiner Mama."
+  "text": "Jana stand in der Tür. Sie hat ganz ruhig zu mir gesagt:"
+ },
+ {
+  "datei": "klopf-t3/09",
+  "rolle": "fremd",
+  "text": "Mach ruhig auf. Unten ist noch ein Stockwerk frei."
+ },
+ {
+  "datei": "klopf-t3/10",
+  "rolle": "erz_angst",
+  "text": "Ihre Haare waren tropfnass. Und ihre Finger waren viel zu lang."
+ },
+ {
+  "datei": "klopf-t3/11",
+  "rolle": "erz",
+  "text": "Seitdem schlafe ich jede Nacht woanders. Nie zweimal im selben Haus."
+ },
+ {
+  "datei": "klopf-t3/12",
+  "rolle": "erz_angst",
+  "text": "Und wenn es heute Nacht bei dir klopft: Mach bloß nicht auf."
  }
 ]
