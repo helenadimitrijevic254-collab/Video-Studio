@@ -1,5 +1,6 @@
-ok bett-t3/erz: 3 Zeilen
-SCHNITT bett-t3/erz_angst: Schnitt unplausibel (11.5s für 45 Zeichen) (Block gespeichert)
-SCHNITT bett-t3/bett: Aufnahme zu lang (15.0s für 69 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT bett-t3/alt: Aufnahme zu lang (11.2s für 60 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT clown-t3/erz: Schnitt unplausibel (19.2s für 79 Zeichen) (Block gespeichert)
+ok clown-t3/erz_angst: 8 Zeilen
+SCHNITT clown-t3/vater: Aufnahme zu lang (11.9s für 55 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT clown-t3/kind: Aufnahme zu lang (11.3s für 61 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT clown-t3/clown: Aufnahme zu lang (13.7s für 38 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
