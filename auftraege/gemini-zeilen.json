@@ -1,67 +1,62 @@
 [
  {
-  "datei": "clown-t3/01",
+  "datei": "zimmer-t3/01",
   "rolle": "erz",
-  "text": "Was machst du, wenn das, wovor du wegläufst, schon vor dir zu Hause ist?"
+  "text": "Was machst du, wenn deine eigene Mama dich nicht mehr erkennt?"
  },
  {
-  "datei": "clown-t3/02",
+  "datei": "zimmer-t3/02",
   "rolle": "erz_angst",
-  "text": "Ich bin trotzdem nach Hause gefahren und habe überall das Licht angemacht."
+  "text": "Die Tür ging auf. Mama stand im Licht. Und neben ihr stand ich."
  },
  {
-  "datei": "clown-t3/03",
+  "datei": "zimmer-t3/03",
+  "rolle": "erz_angst",
+  "text": "Mama, ich bin es! Die da neben dir ist nicht echt!"
+ },
+ {
+  "datei": "zimmer-t3/04",
+  "rolle": "mama",
+  "text": "Kind… was ist denn mit deinen Augen?"
+ },
+ {
+  "datei": "zimmer-t3/05",
+  "rolle": "erz_angst",
+  "text": "Ich habe in den Spiegel neben dem Bett geguckt."
+ },
+ {
+  "datei": "zimmer-t3/06",
+  "rolle": "erz_angst",
+  "text": "Meine Haut war grau und rissig. Meine Augen waren komplett schwarz."
+ },
+ {
+  "datei": "zimmer-t3/07",
+  "rolle": "tuer",
+  "text": "Das macht das Zimmer, Mama. Wer zu lange drin ist, wird so wie ich."
+ },
+ {
+  "datei": "zimmer-t3/08",
+  "rolle": "erz_angst",
+  "text": "Mama hat geweint. Und dann hat sie die Tür ganz langsam zugemacht."
+ },
+ {
+  "datei": "zimmer-t3/09",
+  "rolle": "erz_angst",
+  "text": "Ich habe gehört, wie die beiden zusammen weggegangen sind."
+ },
+ {
+  "datei": "zimmer-t3/10",
   "rolle": "erz",
-  "text": "Kein Clown. Nichts. Ich habe mich ins Bett gelegt und über mich selbst gelacht."
+  "text": "Seitdem warte ich hier. In dem Zimmer, das es nicht gibt."
  },
  {
-  "datei": "clown-t3/04",
+  "datei": "zimmer-t3/11",
   "rolle": "erz_angst",
-  "text": "Um drei Uhr hat mein Handy geklingelt. Es war der Vater der Kinder."
+  "text": "Und heute Nacht ist in einer anderen Wohnung eine neue Tür aufgetaucht."
  },
  {
-  "datei": "clown-t3/05",
-  "rolle": "vater",
-  "text": "Die Kleine ist weg. Ihr Bett ist leer. Ist sie bei dir?"
- },
- {
-  "datei": "clown-t3/06",
+  "datei": "zimmer-t3/12",
   "rolle": "erz_angst",
-  "text": "Dann habe ich es gehört. Unter meiner Bettdecke hat jemand gekichert."
- },
- {
-  "datei": "clown-t3/07",
-  "rolle": "erz_angst",
-  "text": "Ich habe die Decke ganz langsam hochgehoben."
- },
- {
-  "datei": "clown-t3/08",
-  "rolle": "erz_angst",
-  "text": "Da lag die Kleine. Mit weißem Gesicht und einem aufgemalten roten Grinsen."
- },
- {
-  "datei": "clown-t3/09",
-  "rolle": "kind",
-  "text": "Der Clown spielt jetzt nicht mehr mit uns. Er spielt mit dir."
- },
- {
-  "datei": "clown-t3/10",
-  "rolle": "erz_angst",
-  "text": "Hinter mir hat die Schranktür ganz leise geknarrt."
- },
- {
-  "datei": "clown-t3/11",
-  "rolle": "erz_angst",
-  "text": "Und im Spiegel habe ich gesehen, wer direkt hinter mir stand."
- },
- {
-  "datei": "clown-t3/12",
-  "rolle": "clown",
-  "text": "Eins, zwei, drei. Jetzt bist du dabei."
- },
- {
-  "datei": "clown-t3/13",
-  "rolle": "erz_angst",
-  "text": "Am nächsten Morgen stand im Kinderzimmer eine neue Figur. Mit kastanienbraunen Haaren."
+  "text": "Hörst du das? Ich summe schon das Lied deiner Mama."
  }
 ]
