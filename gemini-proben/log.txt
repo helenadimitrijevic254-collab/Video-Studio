@@ -1,6 +1,5 @@
-SCHNITT clown-t3/erz: Schnitt unplausibel (19.2s für 79 Zeichen) (Block gespeichert)
-ok clown-t3/erz_angst: 8 Zeilen
-SCHNITT clown-t3/vater: Aufnahme zu lang (11.9s für 55 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT clown-t3/kind: Aufnahme zu lang (11.3s für 61 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT clown-t3/clown: Aufnahme zu lang (13.7s für 38 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT zimmer-t3/erz: Schnitt unplausibel (15.9s für 57 Zeichen) (Block gespeichert)
+ok zimmer-t3/erz_angst: 8 Zeilen
+SCHNITT zimmer-t3/mama: Aufnahme zu lang (7.3s für 36 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT zimmer-t3/tuer: Aufnahme zu lang (10.5s für 67 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
