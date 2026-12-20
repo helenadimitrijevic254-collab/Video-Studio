@@ -1,2 +1,2 @@
-gemini-proben/schnee-t1
-24
+gemini-proben/advent-t1
+25
