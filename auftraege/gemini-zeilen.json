@@ -1,62 +1,67 @@
 [
  {
-  "datei": "advent-t1/01",
+  "datei": "schnee2/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn in deinem Adventskalender jeden Tag ein Foto von dir liegt?"
+  "text": "Was würdest du tun, wenn ein Schneemann dich verfolgt und nur du ihn sehen kannst?"
  },
  {
-  "datei": "advent-t1/02",
+  "datei": "schnee2/02",
   "rolle": "erz",
-  "text": "Am ersten Dezember hing ein Adventskalender an meiner Wohnungstür. Ohne Absender."
+  "text": "Nach den zwei Kohlestücken auf meinem Kissen habe ich keine Sekunde mehr geschlafen."
  },
  {
-  "datei": "advent-t1/03",
+  "datei": "schnee2/03",
+  "rolle": "erz_angst",
+  "text": "Am Freitagmorgen bin ich mit der Schaufel raus. Der ganze Schnee musste weg."
+ },
+ {
+  "datei": "schnee2/04",
+  "rolle": "erz_angst",
+  "text": "Hinten am Zaun lag etwas Rotes unter dem Schnee. Ein alter, nasser Schal."
+ },
+ {
+  "datei": "schnee2/05",
+  "rolle": "erz_angst",
+  "text": "Auf dem Schal war ein Name eingestickt. Und es war mein Name."
+ },
+ {
+  "datei": "schnee2/06",
   "rolle": "erz",
-  "text": "Hinter dem ersten Türchen war ein Foto. Ich, beim Einkaufen. Von hinten."
+  "text": "Ich bin sofort zu meinem Nachbarn gelaufen. Er hat lange auf den Schal gestarrt."
  },
  {
-  "datei": "advent-t1/04",
+  "datei": "schnee2/07",
+  "rolle": "vater",
+  "text": "Den hat das Mädchen getragen, das vor dir in deinem Haus gewohnt hat. Sie ist im Winter verschwunden."
+ },
+ {
+  "datei": "schnee2/08",
+  "rolle": "vater",
+  "text": "Gefunden hat man sie nie. Nur einen Schneemann mitten im Garten."
+ },
+ {
+  "datei": "schnee2/09",
   "rolle": "erz_angst",
-  "text": "Am zweiten Tag ich an der Bushaltestelle. Am dritten ich im Treppenhaus."
+  "text": "Als ich zurückkam, stand meine Haustür sperrangelweit offen."
  },
  {
-  "datei": "advent-t1/05",
+  "datei": "schnee2/10",
   "rolle": "erz_angst",
-  "text": "Jeden Tag waren die Fotos ein bisschen näher."
+  "text": "Im Wohnzimmer war es eiskalt. Überall auf dem Boden lag Schnee."
  },
  {
-  "datei": "advent-t1/06",
+  "datei": "schnee2/11",
   "rolle": "erz_angst",
-  "text": "Heute habe ich das zwanzigste Türchen aufgemacht."
+  "text": "Und mitten im Raum stand er. Größer als vorher. Seine Stockarme hatten jetzt Finger."
  },
  {
-  "datei": "advent-t1/07",
+  "datei": "schnee2/12",
   "rolle": "erz_angst",
-  "text": "Auf dem Foto war ich. Schlafend. In meinem eigenen Bett."
+  "text": "Langsam hat er seinen Kopf zu mir gedreht. Und dann hat er mit der Stimme eines Mädchens geflüstert."
  },
  {
-  "datei": "advent-t1/08",
-  "rolle": "erz",
-  "text": "Ich habe sofort meine Schwester angerufen."
- },
- {
-  "datei": "advent-t1/09",
-  "rolle": "mama",
-  "text": "Ganz ruhig. Wer hat denn noch einen Schlüssel zu deiner Wohnung?"
- },
- {
-  "datei": "advent-t1/10",
-  "rolle": "erz_angst",
-  "text": "Niemand. Ich habe das Schloss letzte Woche sogar ausgetauscht."
- },
- {
-  "datei": "advent-t1/11",
-  "rolle": "erz_angst",
-  "text": "Dann habe ich das Foto umgedreht. Hinten stand: Noch vier Türchen. Dann bin ich bei dir."
- },
- {
-  "datei": "advent-t1/12",
-  "rolle": "erz_angst",
-  "text": "Und gerade eben hat es hinter Türchen vierundzwanzig von innen geklopft."
+  "datei": "schnee2/13",
+  "rolle": "kind",
+  "text": "Danke, dass du meinen Schal gefunden hast. Jetzt bist du dran, im Garten zu stehen."
  }
 ]
