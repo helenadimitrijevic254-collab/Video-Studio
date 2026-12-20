@@ -1,62 +1,62 @@
 [
  {
-  "datei": "schnee-t1/01",
+  "datei": "advent-t1/01",
   "rolle": "erz",
-  "text": "Hast du schon mal einen Schneemann gesehen, der jeden Morgen ein Stück näher steht?"
+  "text": "Was würdest du tun, wenn in deinem Adventskalender jeden Tag ein Foto von dir liegt?"
  },
  {
-  "datei": "schnee-t1/02",
+  "datei": "advent-t1/02",
   "rolle": "erz",
-  "text": "Ich wohne seit einem Monat allein in einem kleinen Haus am Waldrand."
+  "text": "Am ersten Dezember hing ein Adventskalender an meiner Wohnungstür. Ohne Absender."
  },
  {
-  "datei": "schnee-t1/03",
+  "datei": "advent-t1/03",
   "rolle": "erz",
-  "text": "Am Montag stand plötzlich ein Schneemann ganz hinten am Zaun."
+  "text": "Hinter dem ersten Türchen war ein Foto. Ich, beim Einkaufen. Von hinten."
  },
  {
-  "datei": "schnee-t1/04",
+  "datei": "advent-t1/04",
   "rolle": "erz_angst",
-  "text": "Keine Fußspuren. Kein Kind weit und breit. Nur Augen aus schwarzer Kohle."
+  "text": "Am zweiten Tag ich an der Bushaltestelle. Am dritten ich im Treppenhaus."
  },
  {
-  "datei": "schnee-t1/05",
+  "datei": "advent-t1/05",
   "rolle": "erz_angst",
-  "text": "Am Dienstag stand er mitten im Garten."
+  "text": "Jeden Tag waren die Fotos ein bisschen näher."
  },
  {
-  "datei": "schnee-t1/06",
+  "datei": "advent-t1/06",
   "rolle": "erz_angst",
-  "text": "Am Mittwoch direkt vor meinem Fenster. Und sein Mund aus Steinen war jetzt ein Grinsen."
+  "text": "Heute habe ich das zwanzigste Türchen aufgemacht."
  },
  {
-  "datei": "schnee-t1/07",
+  "datei": "advent-t1/07",
+  "rolle": "erz_angst",
+  "text": "Auf dem Foto war ich. Schlafend. In meinem eigenen Bett."
+ },
+ {
+  "datei": "advent-t1/08",
   "rolle": "erz",
-  "text": "Ich habe meinen Nachbarn gegenüber angerufen. Er sollte mal rüber gucken."
+  "text": "Ich habe sofort meine Schwester angerufen."
  },
  {
-  "datei": "schnee-t1/08",
-  "rolle": "vater",
-  "text": "Welcher Schneemann? Da steht nichts. Ich sehe nur dich am Fenster."
+  "datei": "advent-t1/09",
+  "rolle": "mama",
+  "text": "Ganz ruhig. Wer hat denn noch einen Schlüssel zu deiner Wohnung?"
  },
  {
-  "datei": "schnee-t1/09",
+  "datei": "advent-t1/10",
   "rolle": "erz_angst",
-  "text": "Ich habe die Vorhänge zugezogen und mich unter der Decke versteckt."
+  "text": "Niemand. Ich habe das Schloss letzte Woche sogar ausgetauscht."
  },
  {
-  "datei": "schnee-t1/10",
+  "datei": "advent-t1/11",
   "rolle": "erz_angst",
-  "text": "Am Donnerstag war der Garten leer. Nur eine Spur aus Schnee führte zu meiner Haustür."
+  "text": "Dann habe ich das Foto umgedreht. Hinten stand: Noch vier Türchen. Dann bin ich bei dir."
  },
  {
-  "datei": "schnee-t1/11",
+  "datei": "advent-t1/12",
   "rolle": "erz_angst",
-  "text": "Die nasse Spur ging durch den ganzen Flur. Bis vor mein Schlafzimmer."
- },
- {
-  "datei": "schnee-t1/12",
-  "rolle": "erz_angst",
-  "text": "Und auf meinem Kopfkissen lagen zwei Stücke Kohle."
+  "text": "Und gerade eben hat es hinter Türchen vierundzwanzig von innen geklopft."
  }
 ]
