@@ -1,4 +1,5 @@
-ok klopf-t3/erz: 3 Zeilen
-ok klopf-t3/erz_angst: 8 Zeilen
-SCHNITT klopf-t3/fremd: Aufnahme zu lang (9.7s für 50 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok schnee-t1/erz: 4 Zeilen
+  503, warte 20s …
+ok schnee-t1/erz_angst: 7 Zeilen
+SCHNITT schnee-t1/vater: Aufnahme zu lang (12.3s für 66 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
