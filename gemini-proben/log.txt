@@ -1,5 +1,4 @@
-ok schnee-t1/erz: 4 Zeilen
-  503, warte 20s …
-ok schnee-t1/erz_angst: 7 Zeilen
-SCHNITT schnee-t1/vater: Aufnahme zu lang (12.3s für 66 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok advent-t1/erz: 4 Zeilen
+ok advent-t1/erz_angst: 7 Zeilen
+ok advent-t1/mama: 1 Zeilen
 fehler: 0
