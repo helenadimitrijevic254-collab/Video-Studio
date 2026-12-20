@@ -1,62 +1,62 @@
 [
  {
-  "datei": "klopf-t3/01",
+  "datei": "schnee-t1/01",
   "rolle": "erz",
-  "text": "Wohin rennst du, wenn es in jedem Stockwerk klopft?"
+  "text": "Hast du schon mal einen Schneemann gesehen, der jeden Morgen ein Stück näher steht?"
  },
  {
-  "datei": "klopf-t3/02",
-  "rolle": "erz_angst",
-  "text": "Frau Berger hat mich nicht festgehalten. Sie hat nur gelächelt."
- },
- {
-  "datei": "klopf-t3/03",
-  "rolle": "erz_angst",
-  "text": "Ich bin raus auf die Straße gerannt und habe zu meinem Fenster hochgeguckt."
- },
- {
-  "datei": "klopf-t3/04",
-  "rolle": "erz_angst",
-  "text": "In jedem Fenster stand jemand. Lange, dünne Gestalten mit nassen Haaren."
- },
- {
-  "datei": "klopf-t3/05",
-  "rolle": "erz_angst",
-  "text": "Und alle haben gleichzeitig gegen die Scheiben geklopft."
- },
- {
-  "datei": "klopf-t3/06",
+  "datei": "schnee-t1/02",
   "rolle": "erz",
-  "text": "Ich habe die Nacht bei meiner Freundin Jana geschlafen. Ganz unten, im Erdgeschoss."
+  "text": "Ich wohne seit einem Monat allein in einem kleinen Haus am Waldrand."
  },
  {
-  "datei": "klopf-t3/07",
-  "rolle": "erz_angst",
-  "text": "Um drei Uhr zwei hat es geklopft. Aber nicht am Fenster. Unter dem Boden."
- },
- {
-  "datei": "klopf-t3/08",
-  "rolle": "erz_angst",
-  "text": "Jana stand in der Tür. Sie hat ganz ruhig zu mir gesagt:"
- },
- {
-  "datei": "klopf-t3/09",
-  "rolle": "fremd",
-  "text": "Mach ruhig auf. Unten ist noch ein Stockwerk frei."
- },
- {
-  "datei": "klopf-t3/10",
-  "rolle": "erz_angst",
-  "text": "Ihre Haare waren tropfnass. Und ihre Finger waren viel zu lang."
- },
- {
-  "datei": "klopf-t3/11",
+  "datei": "schnee-t1/03",
   "rolle": "erz",
-  "text": "Seitdem schlafe ich jede Nacht woanders. Nie zweimal im selben Haus."
+  "text": "Am Montag stand plötzlich ein Schneemann ganz hinten am Zaun."
  },
  {
-  "datei": "klopf-t3/12",
+  "datei": "schnee-t1/04",
   "rolle": "erz_angst",
-  "text": "Und wenn es heute Nacht bei dir klopft: Mach bloß nicht auf."
+  "text": "Keine Fußspuren. Kein Kind weit und breit. Nur Augen aus schwarzer Kohle."
+ },
+ {
+  "datei": "schnee-t1/05",
+  "rolle": "erz_angst",
+  "text": "Am Dienstag stand er mitten im Garten."
+ },
+ {
+  "datei": "schnee-t1/06",
+  "rolle": "erz_angst",
+  "text": "Am Mittwoch direkt vor meinem Fenster. Und sein Mund aus Steinen war jetzt ein Grinsen."
+ },
+ {
+  "datei": "schnee-t1/07",
+  "rolle": "erz",
+  "text": "Ich habe meinen Nachbarn gegenüber angerufen. Er sollte mal rüber gucken."
+ },
+ {
+  "datei": "schnee-t1/08",
+  "rolle": "vater",
+  "text": "Welcher Schneemann? Da steht nichts. Ich sehe nur dich am Fenster."
+ },
+ {
+  "datei": "schnee-t1/09",
+  "rolle": "erz_angst",
+  "text": "Ich habe die Vorhänge zugezogen und mich unter der Decke versteckt."
+ },
+ {
+  "datei": "schnee-t1/10",
+  "rolle": "erz_angst",
+  "text": "Am Donnerstag war der Garten leer. Nur eine Spur aus Schnee führte zu meiner Haustür."
+ },
+ {
+  "datei": "schnee-t1/11",
+  "rolle": "erz_angst",
+  "text": "Die nasse Spur ging durch den ganzen Flur. Bis vor mein Schlafzimmer."
+ },
+ {
+  "datei": "schnee-t1/12",
+  "rolle": "erz_angst",
+  "text": "Und auf meinem Kopfkissen lagen zwei Stücke Kohle."
  }
 ]
