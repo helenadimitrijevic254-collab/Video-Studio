@@ -1,2 +1,2 @@
-gemini-proben/klopf-t3
-23
+gemini-proben/schnee-t1
+24
