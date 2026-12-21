@@ -1,9 +1,4 @@
-ok schnee2/erz: 3 Zeilen
-ok schnee2/erz_angst: 7 Zeilen
-ok schnee2/vater: 2 Zeilen
-  gemini-3.8-flash-tts: HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y
-ok schnee2/kind: 1 Zeilen
+ok advent2/erz: 4 Zeilen
+ok advent2/erz_angst: 7 Zeilen
+ok advent2/mama: 1 Zeilen
 fehler: 0
