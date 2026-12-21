@@ -1,57 +1,7 @@
 [
  {
-  "datei": "advent3/01",
-  "rolle": "erz",
-  "text": "Was würdest du tun, wenn der, der dich seit Wochen fotografiert, direkt hinter dir steht?"
- },
- {
-  "datei": "advent3/02",
-  "rolle": "erz_angst",
-  "text": "Ich habe mich umgedreht. Niemand war da. Aber das Klopfen kam aus dem Kalender an der Wand."
- },
- {
-  "datei": "advent3/03",
-  "rolle": "erz_angst",
-  "text": "Türchen vierundzwanzig ist ganz langsam von innen aufgegangen. Und dahinter war ein Auge."
- },
- {
   "datei": "advent3/04",
   "rolle": "mama",
   "text": "Lauf! Er ist nicht im Kalender. Er ist in den Wänden!"
- },
- {
-  "datei": "advent3/05",
-  "rolle": "erz_angst",
-  "text": "Wir sind zusammen raus, ins Auto, und haben uns bei mir eingeschlossen."
- },
- {
-  "datei": "advent3/06",
-  "rolle": "erz",
-  "text": "Am vierundzwanzigsten Dezember war alles still. Kein Klopfen. Keine Fotos."
- },
- {
-  "datei": "advent3/07",
-  "rolle": "erz_angst",
-  "text": "Bis meine Schwester auf die Wand über dem Sofa gezeigt hat. Da hing der Kalender."
- },
- {
-  "datei": "advent3/08",
-  "rolle": "erz_angst",
-  "text": "In Türchen vierundzwanzig lag ein letztes Foto. Wir zwei. Auf diesem Sofa. Jetzt."
- },
- {
-  "datei": "advent3/09",
-  "rolle": "erz_angst",
-  "text": "Das Foto war von oben gemacht. Ganz langsam habe ich nach oben geschaut."
- },
- {
-  "datei": "advent3/10",
-  "rolle": "erz_angst",
-  "text": "Er hing an der Decke. Dünn wie ein Schatten. Mit einer Kamera um den Hals. Und er hat gegrinst."
- },
- {
-  "datei": "advent3/11",
-  "rolle": "fremd",
-  "text": "Frohe Weihnachten. Und jetzt alle schön lächeln."
  }
 ]
