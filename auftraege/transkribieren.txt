@@ -1,2 +1,2 @@
 gemini-proben/advent3
-29
+30
