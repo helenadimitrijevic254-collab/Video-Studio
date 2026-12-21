@@ -1,2 +1,2 @@
-gemini-proben/schnee2
-26
+gemini-proben/advent2
+27
