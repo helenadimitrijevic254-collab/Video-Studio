@@ -1,9 +1,2 @@
-ok advent3/erz: 2 Zeilen
-ok advent3/erz_angst: 7 Zeilen
-  gemini-3.8-flash-tts: HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y
-FEHLER advent3/mama: Gemini hat keine Stimme geliefert
-SCHNITT advent3/fremd: Aufnahme zu lang (10.0s für 48 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-fehler: 1
+SCHNITT advent3/mama: Aufnahme zu lang (8.7s für 53 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+fehler: 0
