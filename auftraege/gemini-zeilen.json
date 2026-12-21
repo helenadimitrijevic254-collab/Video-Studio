@@ -1,67 +1,57 @@
 [
  {
-  "datei": "schnee3/01",
+  "datei": "advent3/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn dein eigener Körper langsam zu Schnee wird?"
+  "text": "Was würdest du tun, wenn der, der dich seit Wochen fotografiert, direkt hinter dir steht?"
  },
  {
-  "datei": "schnee3/02",
+  "datei": "advent3/02",
   "rolle": "erz_angst",
-  "text": "Ich bin gerannt. Barfuß, raus in die Nacht, quer durch den Garten."
+  "text": "Ich habe mich umgedreht. Niemand war da. Aber das Klopfen kam aus dem Kalender an der Wand."
  },
  {
-  "datei": "schnee3/03",
+  "datei": "advent3/03",
   "rolle": "erz_angst",
-  "text": "Mein Nachbar hat mich reingezogen und alle Türen abgeschlossen."
+  "text": "Türchen vierundzwanzig ist ganz langsam von innen aufgegangen. Und dahinter war ein Auge."
  },
  {
-  "datei": "schnee3/04",
-  "rolle": "vater",
-  "text": "Hör mir zu. Wir verbrennen den Schal. Dann ist es vorbei."
+  "datei": "advent3/04",
+  "rolle": "mama",
+  "text": "Lauf! Er ist nicht im Kalender. Er ist in den Wänden!"
  },
  {
-  "datei": "schnee3/05",
+  "datei": "advent3/05",
+  "rolle": "erz_angst",
+  "text": "Wir sind zusammen raus, ins Auto, und haben uns bei mir eingeschlossen."
+ },
+ {
+  "datei": "advent3/06",
   "rolle": "erz",
-  "text": "Wir haben den Schal in seinen Kamin geworfen. Die Flammen wurden blau."
+  "text": "Am vierundzwanzigsten Dezember war alles still. Kein Klopfen. Keine Fotos."
  },
  {
-  "datei": "schnee3/06",
+  "datei": "advent3/07",
   "rolle": "erz_angst",
-  "text": "Erst da habe ich gemerkt, wie kalt mir war. Meine Haare waren voller Eis."
+  "text": "Bis meine Schwester auf die Wand über dem Sofa gezeigt hat. Da hing der Kalender."
  },
  {
-  "datei": "schnee3/07",
+  "datei": "advent3/08",
   "rolle": "erz_angst",
-  "text": "Dann klopfte es an seinem Fenster. Und eine Mädchenstimme flüsterte."
+  "text": "In Türchen vierundzwanzig lag ein letztes Foto. Wir zwei. Auf diesem Sofa. Jetzt."
  },
  {
-  "datei": "schnee3/08",
-  "rolle": "kind",
-  "text": "Du kannst den Schal verbrennen. Aber du hast ihn schon getragen."
- },
- {
-  "datei": "schnee3/09",
+  "datei": "advent3/09",
   "rolle": "erz_angst",
-  "text": "Mein Nachbar hat mich angestarrt. Und ist ganz langsam von mir weggegangen."
+  "text": "Das Foto war von oben gemacht. Ganz langsam habe ich nach oben geschaut."
  },
  {
-  "datei": "schnee3/10",
-  "rolle": "erz",
-  "text": "Das ist jetzt drei Wochen her."
- },
- {
-  "datei": "schnee3/11",
+  "datei": "advent3/10",
   "rolle": "erz_angst",
-  "text": "Ich stehe in meinem Garten. Ich kann mich nicht bewegen. Nur nachts. Jede Nacht ein kleines Stück."
+  "text": "Er hing an der Decke. Dünn wie ein Schatten. Mit einer Kamera um den Hals. Und er hat gegrinst."
  },
  {
-  "datei": "schnee3/12",
-  "rolle": "erz",
-  "text": "Gestern ist in mein Haus eine neue Mieterin eingezogen."
- },
- {
-  "datei": "schnee3/13",
-  "rolle": "erz_angst",
-  "text": "Heute Morgen hat sie mich durchs Fenster gesehen. Und ich habe zurückgegrinst."
+  "datei": "advent3/11",
+  "rolle": "fremd",
+  "text": "Frohe Weihnachten. Und jetzt alle schön lächeln."
  }
 ]
