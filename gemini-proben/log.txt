@@ -1,2 +1,3 @@
-SCHNITT advent3/mama: Aufnahme zu lang (8.7s für 53 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok wichtel1/erz: 4 Zeilen
+ok wichtel1/erz_angst: 9 Zeilen
 fehler: 0
