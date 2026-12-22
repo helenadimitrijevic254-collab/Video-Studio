@@ -1,2 +1,2 @@
-gemini-proben/wichtel1
-31
+gemini-proben/fenster1
+32
