@@ -1,67 +1,57 @@
 [
  {
-  "datei": "wichtel1/01",
+  "datei": "fenster1/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn in deiner Wohnung plötzlich eine winzige Tür auftaucht?"
+  "text": "Was würdest du tun, wenn die Lichterkette im Fenster gegenüber dir Nachrichten schickt?"
  },
  {
-  "datei": "wichtel1/02",
+  "datei": "fenster1/02",
   "rolle": "erz",
-  "text": "Am ersten Advent war sie einfach da. Unten an der Wand im Flur. Nicht größer als meine Hand."
+  "text": "Gegenüber von mir wohnt eine alte Frau. Jeden Abend sitzt sie am Fenster."
  },
  {
-  "datei": "wichtel1/03",
+  "datei": "fenster1/03",
   "rolle": "erz",
-  "text": "Eine Wichteltür. Rot, mit einem kleinen Kranz und einem winzigen Briefkasten."
+  "text": "Diesen Dezember hat sie eine Lichterkette aufgehängt. Aber die blinkte komisch."
  },
  {
-  "datei": "wichtel1/04",
-  "rolle": "erz_angst",
-  "text": "Nur: Ich habe sie nicht angebracht. Und ich wohne allein."
- },
- {
-  "datei": "wichtel1/05",
+  "datei": "fenster1/04",
   "rolle": "erz",
-  "text": "Aus Spaß habe ich einen Zettel in den Briefkasten gesteckt. Wer bist du?"
+  "text": "Dreimal kurz. Dreimal lang. Dreimal kurz."
  },
  {
-  "datei": "wichtel1/06",
+  "datei": "fenster1/05",
   "rolle": "erz_angst",
-  "text": "Am Morgen lag eine Antwort davor. In winziger, krakeliger Schrift."
+  "text": "Ich habe es nachgeschaut. Das ist Morsecode. Und es bedeutet SOS."
  },
  {
-  "datei": "wichtel1/07",
+  "datei": "fenster1/06",
   "rolle": "erz_angst",
-  "text": "Ich bin dein Wichtel. Ich passe auf dich auf."
+  "text": "Ich habe die Polizei gerufen. Sie haben drüben geklingelt. Niemand hat aufgemacht."
  },
  {
-  "datei": "wichtel1/08",
-  "rolle": "erz_angst",
-  "text": "Jede Nacht kam eine neue Nachricht. Und jede wusste mehr über mich."
+  "datei": "fenster1/07",
+  "rolle": "polizei",
+  "text": "Die Wohnung steht seit drei Jahren leer. Die alte Frau ist gestorben."
  },
  {
-  "datei": "wichtel1/09",
+  "datei": "fenster1/08",
   "rolle": "erz_angst",
-  "text": "Gestern stand da: Du hast vergessen, das Fenster im Bad zuzumachen."
+  "text": "Aber am nächsten Abend saß sie wieder am Fenster. Und die Lichter haben neue Zeichen geblinkt."
  },
  {
-  "datei": "wichtel1/10",
+  "datei": "fenster1/09",
   "rolle": "erz_angst",
-  "text": "Ich habe kein Fenster im Bad."
+  "text": "Ich habe jeden Buchstaben mitgeschrieben. Zusammen waren es zwei Wörter. Hinter dir."
  },
  {
-  "datei": "wichtel1/11",
+  "datei": "fenster1/10",
   "rolle": "erz_angst",
-  "text": "Heute Nacht bin ich aufgewacht, weil es im Flur ganz leise gekratzt hat."
+  "text": "In der Spiegelung meiner Fensterscheibe stand jemand. Direkt hinter mir."
  },
  {
-  "datei": "wichtel1/12",
+  "datei": "fenster1/11",
   "rolle": "erz_angst",
-  "text": "Die kleine Tür stand offen. Dahinter war keine Wand. Da war ein langer, dunkler Gang."
- },
- {
-  "datei": "wichtel1/13",
-  "rolle": "erz_angst",
-  "text": "Und aus dem Gang haben mich zwei winzige, leuchtende Augen angesehen."
+  "text": "Und gegenüber hat die alte Frau ganz langsam angefangen zu lächeln."
  }
 ]
