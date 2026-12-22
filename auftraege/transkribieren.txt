@@ -1,2 +1,2 @@
-gemini-proben/advent3
-30
+gemini-proben/wichtel1
+31
