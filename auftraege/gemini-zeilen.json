@@ -1,7 +1,67 @@
 [
  {
-  "datei": "advent3/04",
-  "rolle": "mama",
-  "text": "Lauf! Er ist nicht im Kalender. Er ist in den Wänden!"
+  "datei": "wichtel1/01",
+  "rolle": "erz",
+  "text": "Was würdest du tun, wenn in deiner Wohnung plötzlich eine winzige Tür auftaucht?"
+ },
+ {
+  "datei": "wichtel1/02",
+  "rolle": "erz",
+  "text": "Am ersten Advent war sie einfach da. Unten an der Wand im Flur. Nicht größer als meine Hand."
+ },
+ {
+  "datei": "wichtel1/03",
+  "rolle": "erz",
+  "text": "Eine Wichteltür. Rot, mit einem kleinen Kranz und einem winzigen Briefkasten."
+ },
+ {
+  "datei": "wichtel1/04",
+  "rolle": "erz_angst",
+  "text": "Nur: Ich habe sie nicht angebracht. Und ich wohne allein."
+ },
+ {
+  "datei": "wichtel1/05",
+  "rolle": "erz",
+  "text": "Aus Spaß habe ich einen Zettel in den Briefkasten gesteckt. Wer bist du?"
+ },
+ {
+  "datei": "wichtel1/06",
+  "rolle": "erz_angst",
+  "text": "Am Morgen lag eine Antwort davor. In winziger, krakeliger Schrift."
+ },
+ {
+  "datei": "wichtel1/07",
+  "rolle": "erz_angst",
+  "text": "Ich bin dein Wichtel. Ich passe auf dich auf."
+ },
+ {
+  "datei": "wichtel1/08",
+  "rolle": "erz_angst",
+  "text": "Jede Nacht kam eine neue Nachricht. Und jede wusste mehr über mich."
+ },
+ {
+  "datei": "wichtel1/09",
+  "rolle": "erz_angst",
+  "text": "Gestern stand da: Du hast vergessen, das Fenster im Bad zuzumachen."
+ },
+ {
+  "datei": "wichtel1/10",
+  "rolle": "erz_angst",
+  "text": "Ich habe kein Fenster im Bad."
+ },
+ {
+  "datei": "wichtel1/11",
+  "rolle": "erz_angst",
+  "text": "Heute Nacht bin ich aufgewacht, weil es im Flur ganz leise gekratzt hat."
+ },
+ {
+  "datei": "wichtel1/12",
+  "rolle": "erz_angst",
+  "text": "Die kleine Tür stand offen. Dahinter war keine Wand. Da war ein langer, dunkler Gang."
+ },
+ {
+  "datei": "wichtel1/13",
+  "rolle": "erz_angst",
+  "text": "Und aus dem Gang haben mich zwei winzige, leuchtende Augen angesehen."
  }
 ]
