@@ -1,57 +1,62 @@
 [
  {
-  "datei": "fenster1/01",
+  "datei": "wichtel2/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn die Lichterkette im Fenster gegenüber dir Nachrichten schickt?"
+  "text": "Was würdest du tun, wenn dein Wichtel wütend wird, weil du seine Tür zuklebst?"
  },
  {
-  "datei": "fenster1/02",
+  "datei": "wichtel2/02",
   "rolle": "erz",
-  "text": "Gegenüber von mir wohnt eine alte Frau. Jeden Abend sitzt sie am Fenster."
+  "text": "Ich habe die kleine Tür mit Klebeband zugeklebt. Fünf Lagen. Und einen Schrank davor geschoben."
  },
  {
-  "datei": "fenster1/03",
+  "datei": "wichtel2/03",
+  "rolle": "erz_angst",
+  "text": "Die ganze Nacht hat es dahinter gekratzt. Ganz leise. Bis zum Morgen."
+ },
+ {
+  "datei": "wichtel2/04",
+  "rolle": "erz_angst",
+  "text": "Als ich aufgewacht bin, lag ein Zettel auf meinem Kopfkissen."
+ },
+ {
+  "datei": "wichtel2/05",
+  "rolle": "erz_angst",
+  "text": "Da stand: Das war nicht nett. Ich habe noch andere Türen."
+ },
+ {
+  "datei": "wichtel2/06",
   "rolle": "erz",
-  "text": "Diesen Dezember hat sie eine Lichterkette aufgehängt. Aber die blinkte komisch."
+  "text": "Ich habe meinen Vermieter geholt. Er hat sich die Wand im Flur lange angesehen."
  },
  {
-  "datei": "fenster1/04",
-  "rolle": "erz",
-  "text": "Dreimal kurz. Dreimal lang. Dreimal kurz."
+  "datei": "wichtel2/07",
+  "rolle": "vater",
+  "text": "Hinter dieser Wand ist nur Beton. Da kann nichts wohnen."
  },
  {
-  "datei": "fenster1/05",
+  "datei": "wichtel2/08",
+  "rolle": "vater",
+  "text": "Aber die Frau, die vor Ihnen hier gewohnt hat, hat auch von einem Wichtel erzählt. Kurz bevor sie verschwunden ist."
+ },
+ {
+  "datei": "wichtel2/09",
   "rolle": "erz_angst",
-  "text": "Ich habe es nachgeschaut. Das ist Morsecode. Und es bedeutet SOS."
+  "text": "Am Abend habe ich die ganze Wohnung abgesucht. Und ich habe sie gefunden."
  },
  {
-  "datei": "fenster1/06",
+  "datei": "wichtel2/10",
   "rolle": "erz_angst",
-  "text": "Ich habe die Polizei gerufen. Sie haben drüben geklingelt. Niemand hat aufgemacht."
+  "text": "Eine kleine rote Tür im Bad. Eine in der Küche. Und eine direkt unter meinem Bett."
  },
  {
-  "datei": "fenster1/07",
-  "rolle": "polizei",
-  "text": "Die Wohnung steht seit drei Jahren leer. Die alte Frau ist gestorben."
- },
- {
-  "datei": "fenster1/08",
+  "datei": "wichtel2/11",
   "rolle": "erz_angst",
-  "text": "Aber am nächsten Abend saß sie wieder am Fenster. Und die Lichter haben neue Zeichen geblinkt."
+  "text": "Die unter dem Bett stand einen Spalt offen."
  },
  {
-  "datei": "fenster1/09",
+  "datei": "wichtel2/12",
   "rolle": "erz_angst",
-  "text": "Ich habe jeden Buchstaben mitgeschrieben. Zusammen waren es zwei Wörter. Hinter dir."
- },
- {
-  "datei": "fenster1/10",
-  "rolle": "erz_angst",
-  "text": "In der Spiegelung meiner Fensterscheibe stand jemand. Direkt hinter mir."
- },
- {
-  "datei": "fenster1/11",
-  "rolle": "erz_angst",
-  "text": "Und gegenüber hat die alte Frau ganz langsam angefangen zu lächeln."
+  "text": "Und davor lag ein winziger Zettel. Jetzt bin ich ganz nah bei dir."
  }
 ]
