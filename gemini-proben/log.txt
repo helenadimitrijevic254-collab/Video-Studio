@@ -1,3 +1,4 @@
-ok wichtel1/erz: 4 Zeilen
-ok wichtel1/erz_angst: 9 Zeilen
+ok fenster1/erz: 4 Zeilen
+ok fenster1/erz_angst: 6 Zeilen
+ok fenster1/polizei: 1 Zeilen
 fehler: 0
