@@ -1,57 +1,57 @@
 [
  {
-  "datei": "wichtel3/01",
+  "datei": "fenster3/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn dein Wichtel dich zu sich nach Hause einlädt?"
+  "text": "Was würdest du tun, wenn du nur noch durch ein Fenster mit der Welt reden kannst?"
  },
  {
-  "datei": "wichtel3/02",
+  "datei": "fenster3/02",
   "rolle": "erz_angst",
-  "text": "Ich habe die Nacht auf dem Sofa verbracht. Mit allen Lichtern an."
+  "text": "Die Tür war verschlossen. Und draußen im Treppenhaus war kein einziger Schritt."
  },
  {
-  "datei": "wichtel3/03",
+  "datei": "fenster3/03",
   "rolle": "erz_angst",
-  "text": "Um drei Uhr gingen alle Lichter gleichzeitig aus."
+  "text": "Dann hat jemand hinter mir gehustet. Ganz leise. Wie eine alte Frau."
  },
  {
-  "datei": "wichtel3/04",
+  "datei": "fenster3/04",
+  "rolle": "alt",
+  "text": "Endlich bist du da. Ich habe so lange auf dich gewartet."
+ },
+ {
+  "datei": "fenster3/05",
   "rolle": "erz_angst",
-  "text": "Und überall in der Wohnung gingen kleine Türen auf. Eine nach der anderen."
+  "text": "Sie hat mir erklärt, was er will. Jemand muss immer an diesem Fenster sitzen."
  },
  {
-  "datei": "wichtel3/05",
+  "datei": "fenster3/06",
+  "rolle": "alt",
+  "text": "Vierzig Jahre war das ich. Jetzt bist du dran."
+ },
+ {
+  "datei": "fenster3/07",
   "rolle": "erz_angst",
-  "text": "Sie kamen heraus. Dutzende. Nicht größer als meine Hand. Mit langen Fingern und weißen Gesichtern."
+  "text": "Dann ist sie einfach verblasst. Und im Glas stand wieder der dünne Mann. Diesmal ganz nah."
  },
  {
-  "datei": "wichtel3/06",
-  "rolle": "fremd",
-  "text": "Du hast unsere Tür zugeklebt. Jetzt wohnst du bei uns."
- },
- {
-  "datei": "wichtel3/07",
+  "datei": "fenster3/08",
   "rolle": "erz_angst",
-  "text": "Ich bin zur Wohnungstür gerannt. Aber da war keine Tür mehr. Nur noch Wand."
+  "text": "Ich habe mit dem Stuhl auf die Scheibe eingeschlagen. Sie hat nicht mal einen Kratzer bekommen."
  },
  {
-  "datei": "wichtel3/08",
-  "rolle": "erz_angst",
-  "text": "Dann wurde der Flur immer länger. Und die Decke immer höher."
- },
- {
-  "datei": "wichtel3/09",
-  "rolle": "erz_angst",
-  "text": "Bis ich es verstanden habe. Nicht der Flur wurde größer. Ich wurde kleiner."
- },
- {
-  "datei": "wichtel3/10",
+  "datei": "fenster3/09",
   "rolle": "erz",
-  "text": "Jetzt wohne ich hinter der kleinen roten Tür. In einem langen, dunklen Gang."
+  "text": "Seitdem sitze ich jede Nacht in diesem Sessel. Ich kann nicht mehr aufstehen."
  },
  {
-  "datei": "wichtel3/11",
+  "datei": "fenster3/10",
   "rolle": "erz_angst",
-  "text": "Heute Morgen hat jemand einen Zettel in meinen Briefkasten gesteckt. Wer bist du? Und ich habe schon geantwortet."
+  "text": "Gestern ist gegenüber jemand eingezogen. In meine alte Wohnung."
+ },
+ {
+  "datei": "fenster3/11",
+  "rolle": "erz_angst",
+  "text": "Heute Nacht hat sie zum ersten Mal rübergeschaut. Ich wollte ihr Lauf weg blinken. Aber meine Hand blinkt nur: Lauf zu mir."
  }
 ]
