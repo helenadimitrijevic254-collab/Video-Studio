@@ -1,4 +1,3 @@
-ok wichtel2/erz: 3 Zeilen
-ok wichtel2/erz_angst: 7 Zeilen
-ok wichtel2/vater: 2 Zeilen
+ok fenster2/erz: 2 Zeilen
+ok fenster2/erz_angst: 9 Zeilen
 fehler: 0
