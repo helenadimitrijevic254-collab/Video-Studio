@@ -1,4 +1,4 @@
-ok wichtel3/erz: 2 Zeilen
-ok wichtel3/erz_angst: 8 Zeilen
-SCHNITT wichtel3/fremd: Aufnahme zu lang (11.4s für 54 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT fenster3/erz: Schnitt unplausibel (19.3s für 81 Zeichen) (Block gespeichert)
+ok fenster3/erz_angst: 7 Zeilen
+SCHNITT fenster3/alt: Schnitt unplausibel (16.8s für 56 Zeichen) (Block gespeichert)
 fehler: 0
