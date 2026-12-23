@@ -1,3 +1,4 @@
-ok fenster2/erz: 2 Zeilen
-ok fenster2/erz_angst: 9 Zeilen
+ok wichtel3/erz: 2 Zeilen
+ok wichtel3/erz_angst: 8 Zeilen
+SCHNITT wichtel3/fremd: Aufnahme zu lang (11.4s für 54 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
