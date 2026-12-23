@@ -1,57 +1,57 @@
 [
  {
-  "datei": "fenster2/01",
+  "datei": "wichtel3/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn hinter dir jemand steht, den nur dein Fenster sieht?"
+  "text": "Was würdest du tun, wenn dein Wichtel dich zu sich nach Hause einlädt?"
  },
  {
-  "datei": "fenster2/02",
+  "datei": "wichtel3/02",
   "rolle": "erz_angst",
-  "text": "Ich habe mich sofort umgedreht. Mein Wohnzimmer war leer."
+  "text": "Ich habe die Nacht auf dem Sofa verbracht. Mit allen Lichtern an."
  },
  {
-  "datei": "fenster2/03",
+  "datei": "wichtel3/03",
   "rolle": "erz_angst",
-  "text": "Aber in der Scheibe stand er immer noch. Groß, dünn, ohne Gesicht."
+  "text": "Um drei Uhr gingen alle Lichter gleichzeitig aus."
  },
  {
-  "datei": "fenster2/04",
+  "datei": "wichtel3/04",
   "rolle": "erz_angst",
-  "text": "Gegenüber hat die Lichterkette wieder angefangen zu blinken."
+  "text": "Und überall in der Wohnung gingen kleine Türen auf. Eine nach der anderen."
  },
  {
-  "datei": "fenster2/05",
+  "datei": "wichtel3/05",
   "rolle": "erz_angst",
-  "text": "Diesmal habe ich sofort mitgeschrieben. Lauf zu mir."
+  "text": "Sie kamen heraus. Dutzende. Nicht größer als meine Hand. Mit langen Fingern und weißen Gesichtern."
  },
  {
-  "datei": "fenster2/06",
+  "datei": "wichtel3/06",
+  "rolle": "fremd",
+  "text": "Du hast unsere Tür zugeklebt. Jetzt wohnst du bei uns."
+ },
+ {
+  "datei": "wichtel3/07",
+  "rolle": "erz_angst",
+  "text": "Ich bin zur Wohnungstür gerannt. Aber da war keine Tür mehr. Nur noch Wand."
+ },
+ {
+  "datei": "wichtel3/08",
+  "rolle": "erz_angst",
+  "text": "Dann wurde der Flur immer länger. Und die Decke immer höher."
+ },
+ {
+  "datei": "wichtel3/09",
+  "rolle": "erz_angst",
+  "text": "Bis ich es verstanden habe. Nicht der Flur wurde größer. Ich wurde kleiner."
+ },
+ {
+  "datei": "wichtel3/10",
   "rolle": "erz",
-  "text": "Am Morgen bin ich rübergegangen. Die Haustür gegenüber war nicht abgeschlossen."
+  "text": "Jetzt wohne ich hinter der kleinen roten Tür. In einem langen, dunklen Gang."
  },
  {
-  "datei": "fenster2/07",
+  "datei": "wichtel3/11",
   "rolle": "erz_angst",
-  "text": "Die Wohnung war voller Staub. Und am Fenster stand ein leerer Sessel."
- },
- {
-  "datei": "fenster2/08",
-  "rolle": "erz_angst",
-  "text": "Auf dem Sessel lag ein altes Fotoalbum. Ich habe es aufgeschlagen."
- },
- {
-  "datei": "fenster2/09",
-  "rolle": "erz_angst",
-  "text": "Auf jedem Foto war die alte Frau. Und hinter ihr, in jeder Fensterscheibe, stand der dünne Mann."
- },
- {
-  "datei": "fenster2/10",
-  "rolle": "erz_angst",
-  "text": "Das letzte Foto war ganz neu. Darauf war ich. Auf diesem Sessel."
- },
- {
-  "datei": "fenster2/11",
-  "rolle": "erz_angst",
-  "text": "Und dann hat jemand hinter mir ganz leise die Wohnungstür zugemacht."
+  "text": "Heute Morgen hat jemand einen Zettel in meinen Briefkasten gesteckt. Wer bist du? Und ich habe schon geantwortet."
  }
 ]
