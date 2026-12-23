@@ -1,62 +1,57 @@
 [
  {
-  "datei": "wichtel2/01",
+  "datei": "fenster2/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn dein Wichtel wütend wird, weil du seine Tür zuklebst?"
+  "text": "Was würdest du tun, wenn hinter dir jemand steht, den nur dein Fenster sieht?"
  },
  {
-  "datei": "wichtel2/02",
+  "datei": "fenster2/02",
+  "rolle": "erz_angst",
+  "text": "Ich habe mich sofort umgedreht. Mein Wohnzimmer war leer."
+ },
+ {
+  "datei": "fenster2/03",
+  "rolle": "erz_angst",
+  "text": "Aber in der Scheibe stand er immer noch. Groß, dünn, ohne Gesicht."
+ },
+ {
+  "datei": "fenster2/04",
+  "rolle": "erz_angst",
+  "text": "Gegenüber hat die Lichterkette wieder angefangen zu blinken."
+ },
+ {
+  "datei": "fenster2/05",
+  "rolle": "erz_angst",
+  "text": "Diesmal habe ich sofort mitgeschrieben. Lauf zu mir."
+ },
+ {
+  "datei": "fenster2/06",
   "rolle": "erz",
-  "text": "Ich habe die kleine Tür mit Klebeband zugeklebt. Fünf Lagen. Und einen Schrank davor geschoben."
+  "text": "Am Morgen bin ich rübergegangen. Die Haustür gegenüber war nicht abgeschlossen."
  },
  {
-  "datei": "wichtel2/03",
+  "datei": "fenster2/07",
   "rolle": "erz_angst",
-  "text": "Die ganze Nacht hat es dahinter gekratzt. Ganz leise. Bis zum Morgen."
+  "text": "Die Wohnung war voller Staub. Und am Fenster stand ein leerer Sessel."
  },
  {
-  "datei": "wichtel2/04",
+  "datei": "fenster2/08",
   "rolle": "erz_angst",
-  "text": "Als ich aufgewacht bin, lag ein Zettel auf meinem Kopfkissen."
+  "text": "Auf dem Sessel lag ein altes Fotoalbum. Ich habe es aufgeschlagen."
  },
  {
-  "datei": "wichtel2/05",
+  "datei": "fenster2/09",
   "rolle": "erz_angst",
-  "text": "Da stand: Das war nicht nett. Ich habe noch andere Türen."
+  "text": "Auf jedem Foto war die alte Frau. Und hinter ihr, in jeder Fensterscheibe, stand der dünne Mann."
  },
  {
-  "datei": "wichtel2/06",
-  "rolle": "erz",
-  "text": "Ich habe meinen Vermieter geholt. Er hat sich die Wand im Flur lange angesehen."
- },
- {
-  "datei": "wichtel2/07",
-  "rolle": "vater",
-  "text": "Hinter dieser Wand ist nur Beton. Da kann nichts wohnen."
- },
- {
-  "datei": "wichtel2/08",
-  "rolle": "vater",
-  "text": "Aber die Frau, die vor Ihnen hier gewohnt hat, hat auch von einem Wichtel erzählt. Kurz bevor sie verschwunden ist."
- },
- {
-  "datei": "wichtel2/09",
+  "datei": "fenster2/10",
   "rolle": "erz_angst",
-  "text": "Am Abend habe ich die ganze Wohnung abgesucht. Und ich habe sie gefunden."
+  "text": "Das letzte Foto war ganz neu. Darauf war ich. Auf diesem Sessel."
  },
  {
-  "datei": "wichtel2/10",
+  "datei": "fenster2/11",
   "rolle": "erz_angst",
-  "text": "Eine kleine rote Tür im Bad. Eine in der Küche. Und eine direkt unter meinem Bett."
- },
- {
-  "datei": "wichtel2/11",
-  "rolle": "erz_angst",
-  "text": "Die unter dem Bett stand einen Spalt offen."
- },
- {
-  "datei": "wichtel2/12",
-  "rolle": "erz_angst",
-  "text": "Und davor lag ein winziger Zettel. Jetzt bin ich ganz nah bei dir."
+  "text": "Und dann hat jemand hinter mir ganz leise die Wohnungstür zugemacht."
  }
 ]
