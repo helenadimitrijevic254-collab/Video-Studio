@@ -1,4 +1,5 @@
-SCHNITT fenster3/erz: Schnitt unplausibel (19.3s für 81 Zeichen) (Block gespeichert)
-ok fenster3/erz_angst: 7 Zeilen
-SCHNITT fenster3/alt: Schnitt unplausibel (16.8s für 56 Zeichen) (Block gespeichert)
+ok besuch1/erz: 3 Zeilen
+ok besuch1/erz_angst: 6 Zeilen
+SCHNITT besuch1/schrank: Aufnahme zu lang (10.8s für 54 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT besuch1/vater: Aufnahme zu lang (14.4s für 75 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
