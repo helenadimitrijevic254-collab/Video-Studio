@@ -1,57 +1,57 @@
 [
  {
-  "datei": "besuch1/01",
+  "datei": "kugel1/01",
   "rolle": "erz",
-  "text": "Würdest du die Tür aufmachen, wenn an Heiligabend der Weihnachtsmann bei dir klingelt?"
+  "text": "Was würdest du tun, wenn in deiner Schneekugel jemand wohnt, der dir jeden Tag näher kommt?"
  },
  {
-  "datei": "besuch1/02",
+  "datei": "kugel1/02",
   "rolle": "erz",
-  "text": "Meine Eltern waren noch bei Oma. Ich war allein und habe den Baum geschmückt."
+  "text": "Am Morgen lag eine Schneekugel vor meiner Tür. Kein Zettel. Kein Absender."
  },
  {
-  "datei": "besuch1/03",
-  "rolle": "erz_angst",
-  "text": "Um elf Uhr nachts hat es geklingelt. Durch den Spion sah ich einen Weihnachtsmann."
- },
- {
-  "datei": "besuch1/04",
-  "rolle": "schrank",
-  "text": "Ho, ho, ho. Mach auf, Kleine. Ich habe etwas für dich."
- },
- {
-  "datei": "besuch1/05",
-  "rolle": "erz_angst",
-  "text": "Dann kam eine Nachricht von Mama. Papa kommt gleich als Weihnachtsmann. Mach ihm auf!"
- },
- {
-  "datei": "besuch1/06",
+  "datei": "kugel1/03",
   "rolle": "erz",
-  "text": "Ich musste lachen. Natürlich. Das war nur Papa."
+  "text": "Drinnen war ein kleines Haus. Mein Haus. Mit meinem Fenster im zweiten Stock."
  },
  {
-  "datei": "besuch1/07",
+  "datei": "kugel1/04",
   "rolle": "erz_angst",
-  "text": "Meine Hand war schon an der Klinke, als mein Handy geklingelt hat. Es war Papa."
+  "text": "Und unten, im Fenster neben der Haustür, stand eine winzige dunkle Figur."
  },
  {
-  "datei": "besuch1/08",
-  "rolle": "vater",
-  "text": "Schatz, wir stecken im Schnee fest. Wir sind frühestens in zwei Stunden da."
- },
- {
-  "datei": "besuch1/09",
+  "datei": "kugel1/05",
   "rolle": "erz_angst",
-  "text": "Ich habe noch mal durch den Spion geschaut. Der Weihnachtsmann war weg."
+  "text": "Ich habe die Kugel geschüttelt. Als der Schnee sich gelegt hat, stand sie ein Fenster höher."
  },
  {
-  "datei": "besuch1/10",
-  "rolle": "erz_angst",
-  "text": "Dann hörte ich es hinter mir. Aus unserem Wohnzimmer. Ho, ho, ho."
+  "datei": "kugel1/06",
+  "rolle": "alt",
+  "text": "Die Kugel? Die lag gestern vor meiner Tür. Ich habe sie zu dir rübergestellt."
  },
  {
-  "datei": "besuch1/11",
+  "datei": "kugel1/07",
   "rolle": "erz_angst",
-  "text": "Er saß unter unserem Tannenbaum. Und in seinem Sack hat sich etwas bewegt, das leise meinen Namen gerufen hat."
+  "text": "Ich habe sie nicht mehr angefasst. Aber jeden Morgen stand die Figur woanders. Immer ein Stück näher."
+ },
+ {
+  "datei": "kugel1/08",
+  "rolle": "erz_angst",
+  "text": "Heute stand sie im Treppenhaus. Direkt vor meiner Wohnungstür."
+ },
+ {
+  "datei": "kugel1/09",
+  "rolle": "erz_angst",
+  "text": "Im kleinen Fenster im zweiten Stock brannte Licht. Und da drin stand ein winziges Mädchen. Ich."
+ },
+ {
+  "datei": "kugel1/10",
+  "rolle": "erz_angst",
+  "text": "Ich habe die Kugel ein letztes Mal geschüttelt."
+ },
+ {
+  "datei": "kugel1/11",
+  "rolle": "erz_angst",
+  "text": "Als der Schnee sich gelegt hat, stand die Figur direkt hinter dem kleinen Mädchen. Und dann habe ich einen kalten Atem in meinem Nacken gespürt."
  }
 ]
