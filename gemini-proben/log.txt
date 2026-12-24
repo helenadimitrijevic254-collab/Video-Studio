@@ -1,5 +1,4 @@
-ok besuch1/erz: 3 Zeilen
-ok besuch1/erz_angst: 6 Zeilen
-SCHNITT besuch1/schrank: Aufnahme zu lang (10.8s für 54 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT besuch1/vater: Aufnahme zu lang (14.4s für 75 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok kugel1/erz: 3 Zeilen
+ok kugel1/erz_angst: 7 Zeilen
+SCHNITT kugel1/alt: Aufnahme zu lang (11.5s für 77 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
