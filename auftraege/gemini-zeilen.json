@@ -1,57 +1,57 @@
 [
  {
-  "datei": "fenster3/01",
+  "datei": "besuch1/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn du nur noch durch ein Fenster mit der Welt reden kannst?"
+  "text": "Würdest du die Tür aufmachen, wenn an Heiligabend der Weihnachtsmann bei dir klingelt?"
  },
  {
-  "datei": "fenster3/02",
-  "rolle": "erz_angst",
-  "text": "Die Tür war verschlossen. Und draußen im Treppenhaus war kein einziger Schritt."
- },
- {
-  "datei": "fenster3/03",
-  "rolle": "erz_angst",
-  "text": "Dann hat jemand hinter mir gehustet. Ganz leise. Wie eine alte Frau."
- },
- {
-  "datei": "fenster3/04",
-  "rolle": "alt",
-  "text": "Endlich bist du da. Ich habe so lange auf dich gewartet."
- },
- {
-  "datei": "fenster3/05",
-  "rolle": "erz_angst",
-  "text": "Sie hat mir erklärt, was er will. Jemand muss immer an diesem Fenster sitzen."
- },
- {
-  "datei": "fenster3/06",
-  "rolle": "alt",
-  "text": "Vierzig Jahre war das ich. Jetzt bist du dran."
- },
- {
-  "datei": "fenster3/07",
-  "rolle": "erz_angst",
-  "text": "Dann ist sie einfach verblasst. Und im Glas stand wieder der dünne Mann. Diesmal ganz nah."
- },
- {
-  "datei": "fenster3/08",
-  "rolle": "erz_angst",
-  "text": "Ich habe mit dem Stuhl auf die Scheibe eingeschlagen. Sie hat nicht mal einen Kratzer bekommen."
- },
- {
-  "datei": "fenster3/09",
+  "datei": "besuch1/02",
   "rolle": "erz",
-  "text": "Seitdem sitze ich jede Nacht in diesem Sessel. Ich kann nicht mehr aufstehen."
+  "text": "Meine Eltern waren noch bei Oma. Ich war allein und habe den Baum geschmückt."
  },
  {
-  "datei": "fenster3/10",
+  "datei": "besuch1/03",
   "rolle": "erz_angst",
-  "text": "Gestern ist gegenüber jemand eingezogen. In meine alte Wohnung."
+  "text": "Um elf Uhr nachts hat es geklingelt. Durch den Spion sah ich einen Weihnachtsmann."
  },
  {
-  "datei": "fenster3/11",
+  "datei": "besuch1/04",
+  "rolle": "schrank",
+  "text": "Ho, ho, ho. Mach auf, Kleine. Ich habe etwas für dich."
+ },
+ {
+  "datei": "besuch1/05",
   "rolle": "erz_angst",
-  "text": "Heute Nacht hat sie zum ersten Mal rübergeschaut. Ich wollte ihr Lauf weg blinken. Aber meine Hand blinkt nur: Lauf zu mir."
+  "text": "Dann kam eine Nachricht von Mama. Papa kommt gleich als Weihnachtsmann. Mach ihm auf!"
+ },
+ {
+  "datei": "besuch1/06",
+  "rolle": "erz",
+  "text": "Ich musste lachen. Natürlich. Das war nur Papa."
+ },
+ {
+  "datei": "besuch1/07",
+  "rolle": "erz_angst",
+  "text": "Meine Hand war schon an der Klinke, als mein Handy geklingelt hat. Es war Papa."
+ },
+ {
+  "datei": "besuch1/08",
+  "rolle": "vater",
+  "text": "Schatz, wir stecken im Schnee fest. Wir sind frühestens in zwei Stunden da."
+ },
+ {
+  "datei": "besuch1/09",
+  "rolle": "erz_angst",
+  "text": "Ich habe noch mal durch den Spion geschaut. Der Weihnachtsmann war weg."
+ },
+ {
+  "datei": "besuch1/10",
+  "rolle": "erz_angst",
+  "text": "Dann hörte ich es hinter mir. Aus unserem Wohnzimmer. Ho, ho, ho."
+ },
+ {
+  "datei": "besuch1/11",
+  "rolle": "erz_angst",
+  "text": "Er saß unter unserem Tannenbaum. Und in seinem Sack hat sich etwas bewegt, das leise meinen Namen gerufen hat."
  }
 ]
