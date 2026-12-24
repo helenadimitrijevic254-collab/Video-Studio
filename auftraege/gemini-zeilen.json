@@ -1,57 +1,57 @@
 [
  {
-  "datei": "kugel1/01",
+  "datei": "besuch2/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn in deiner Schneekugel jemand wohnt, der dir jeden Tag näher kommt?"
+  "text": "Was würdest du tun, wenn der Weihnachtsmann genau weiß, ob du dieses Jahr brav warst?"
  },
  {
-  "datei": "kugel1/02",
-  "rolle": "erz",
-  "text": "Am Morgen lag eine Schneekugel vor meiner Tür. Kein Zettel. Kein Absender."
- },
- {
-  "datei": "kugel1/03",
-  "rolle": "erz",
-  "text": "Drinnen war ein kleines Haus. Mein Haus. Mit meinem Fenster im zweiten Stock."
- },
- {
-  "datei": "kugel1/04",
+  "datei": "besuch2/02",
   "rolle": "erz_angst",
-  "text": "Und unten, im Fenster neben der Haustür, stand eine winzige dunkle Figur."
+  "text": "Er hat mich angelächelt. Und der Sack neben ihm hat leise gewimmert."
  },
  {
-  "datei": "kugel1/05",
+  "datei": "besuch2/03",
+  "rolle": "mama",
+  "text": "Schatz? Mach den Sack auf. Ich kriege keine Luft."
+ },
+ {
+  "datei": "besuch2/04",
   "rolle": "erz_angst",
-  "text": "Ich habe die Kugel geschüttelt. Als der Schnee sich gelegt hat, stand sie ein Fenster höher."
+  "text": "Das war Mamas Stimme. Aber Mama saß doch mit Papa im Auto."
  },
  {
-  "datei": "kugel1/06",
-  "rolle": "alt",
-  "text": "Die Kugel? Die lag gestern vor meiner Tür. Ich habe sie zu dir rübergestellt."
- },
- {
-  "datei": "kugel1/07",
+  "datei": "besuch2/05",
   "rolle": "erz_angst",
-  "text": "Ich habe sie nicht mehr angefasst. Aber jeden Morgen stand die Figur woanders. Immer ein Stück näher."
+  "text": "Ich habe sofort Mama angerufen. Sie ist nach dem ersten Klingeln rangegangen."
  },
  {
-  "datei": "kugel1/08",
-  "rolle": "erz_angst",
-  "text": "Heute stand sie im Treppenhaus. Direkt vor meiner Wohnungstür."
+  "datei": "besuch2/06",
+  "rolle": "mama",
+  "text": "Was ist denn los, Mila? Wir sind noch auf der Autobahn."
  },
  {
-  "datei": "kugel1/09",
-  "rolle": "erz_angst",
-  "text": "Im kleinen Fenster im zweiten Stock brannte Licht. Und da drin stand ein winziges Mädchen. Ich."
+  "datei": "besuch2/07",
+  "rolle": "schrank",
+  "text": "Du warst dieses Jahr nicht brav, Mila. Du hast mir nicht aufgemacht."
  },
  {
-  "datei": "kugel1/10",
+  "datei": "besuch2/08",
   "rolle": "erz_angst",
-  "text": "Ich habe die Kugel ein letztes Mal geschüttelt."
+  "text": "Ich bin ins Bad gerannt und habe die Tür abgeschlossen."
  },
  {
-  "datei": "kugel1/11",
+  "datei": "besuch2/09",
   "rolle": "erz_angst",
-  "text": "Als der Schnee sich gelegt hat, stand die Figur direkt hinter dem kleinen Mädchen. Und dann habe ich einen kalten Atem in meinem Nacken gespürt."
+  "text": "Dann wurde unter der Tür ein Geschenk durchgeschoben. Mit meinem Namen drauf."
+ },
+ {
+  "datei": "besuch2/10",
+  "rolle": "erz_angst",
+  "text": "Darin lag ein Foto. Ich, schlafend in meinem Bett. Und daneben stand er. Das Datum: heute Nacht, zwei Uhr."
+ },
+ {
+  "datei": "besuch2/11",
+  "rolle": "erz_angst",
+  "text": "Dann hat es an der Badtür geklopft. Papa hat gerufen: Schatz, wir sind da. Und im selben Moment hat mein Handy geklingelt. Anrufer: Papa."
  }
 ]
