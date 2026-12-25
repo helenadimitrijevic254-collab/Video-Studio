@@ -1,57 +1,57 @@
 [
  {
-  "datei": "kugel2/01",
+  "datei": "besuch3/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn sich eine Schneekugel einfach nicht zerstören lässt?"
+  "text": "Was würdest du tun, wenn alle Menschen, die du liebst, gleichzeitig vor deiner Tür stehen?"
  },
  {
-  "datei": "kugel2/02",
+  "datei": "besuch3/02",
+  "rolle": "vater",
+  "text": "Mila, wir sind noch eine Stunde weg. Mach auf keinen Fall auf!"
+ },
+ {
+  "datei": "besuch3/03",
   "rolle": "erz_angst",
-  "text": "Ich habe mich umgedreht. Da war niemand. Nur mein Fenster war von innen komplett zugefroren."
+  "text": "Draußen klopfte es weiter. Erst mit Papas Stimme. Dann mit Mamas."
  },
  {
-  "datei": "kugel2/03",
+  "datei": "besuch3/04",
   "rolle": "erz_angst",
-  "text": "Ich habe die Kugel auf den Boden geworfen. Sie ist in tausend Stücke zersprungen."
+  "text": "Und dann mit meiner eigenen."
  },
  {
-  "datei": "kugel2/04",
+  "datei": "besuch3/05",
+  "rolle": "tuer",
+  "text": "Mila, lass mich rein. Ich bin doch du."
+ },
+ {
+  "datei": "besuch3/06",
   "rolle": "erz_angst",
-  "text": "Am nächsten Morgen lag sie auf meinem Kopfkissen. Ganz."
+  "text": "Ich habe mir die Ohren zugehalten, bis es still war. Um zwei Uhr bin ich eingeschlafen."
  },
  {
-  "datei": "kugel2/05",
-  "rolle": "alt",
-  "text": "Die Kugel gehörte früher Familie Brandt aus dem dritten Stock. Ihre Tochter ist vor zwanzig Jahren verschwunden. An Weihnachten."
- },
- {
-  "datei": "kugel2/06",
+  "datei": "besuch3/07",
   "rolle": "erz",
-  "text": "Ich bin hoch in den dritten Stock. Die Wohnung stand leer. Seit zwanzig Jahren."
+  "text": "Um sechs Uhr morgens kamen meine Eltern nach Hause. Ich habe alles gesehen. Aber sie haben mich nicht gesehen."
  },
  {
-  "datei": "kugel2/07",
+  "datei": "besuch3/08",
   "rolle": "erz_angst",
-  "text": "Alle Wände waren mit Eis überzogen. Und in das Eis war etwas gekratzt."
+  "text": "Das Wohnzimmer war leer. Kein Weihnachtsmann. Kein Sack. Nur unter dem Baum lag ein neues Geschenk."
  },
  {
-  "datei": "kugel2/08",
-  "rolle": "kind",
-  "text": "Er holt immer den, der die Kugel zuletzt geschüttelt hat."
- },
- {
-  "datei": "kugel2/09",
+  "datei": "besuch3/09",
   "rolle": "erz_angst",
-  "text": "Ich habe in die Kugel geschaut. Im dritten Stock stand jetzt ein kleines Mädchen. Und sie hat mir gewunken."
+  "text": "Darauf stand: Für Mama und Papa. Von Mila."
  },
  {
-  "datei": "kugel2/10",
+  "datei": "besuch3/10",
   "rolle": "erz_angst",
-  "text": "Dann hat sie einen Zettel an die Scheibe gedrückt. Darauf stand: Du bist die Nächste."
+  "text": "Mama hat es aufgemacht. Darin war eine Schneekugel. Mit unserem Wohnzimmer drin."
  },
  {
-  "datei": "kugel2/11",
+  "datei": "besuch3/11",
   "rolle": "erz_angst",
-  "text": "Und direkt hinter mir hat jemand ganz leise angefangen, ein Weihnachtslied zu summen."
+  "text": "Und jetzt stehe ich hier, hinter dem Glas, und klopfe. Aber sie hören mich nicht. Und neben mir sitzt er. Und lächelt."
  }
 ]
