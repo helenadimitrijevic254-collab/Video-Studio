@@ -1,9 +1,8 @@
-SCHNITT besuch2/erz: Aufnahme zu lang (17.5s für 85 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-ok besuch2/erz_angst: 7 Zeilen
-ok besuch2/mama: 2 Zeilen
-  gemini-3.8-flash-tts: HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y
-ok besuch2/schrank: 1 Zeilen
+ok kugel2/erz: 2 Zeilen
+  503, warte 20s …
+  503, warte 40s …
+  503, warte 80s …
+ok kugel2/erz_angst: 7 Zeilen
+SCHNITT kugel2/alt: Aufnahme zu lang (16.3s für 128 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok kugel2/kind: 1 Zeilen
 fehler: 0
