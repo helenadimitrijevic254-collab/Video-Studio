@@ -1,57 +1,62 @@
 [
  {
-  "datei": "besuch3/01",
+  "datei": "kugel3/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn alle Menschen, die du liebst, gleichzeitig vor deiner Tür stehen?"
+  "text": "Würdest du einen anderen Menschen opfern, nur um selbst zu überleben?"
  },
  {
-  "datei": "besuch3/02",
-  "rolle": "vater",
-  "text": "Mila, wir sind noch eine Stunde weg. Mach auf keinen Fall auf!"
- },
- {
-  "datei": "besuch3/03",
+  "datei": "kugel3/02",
   "rolle": "erz_angst",
-  "text": "Draußen klopfte es weiter. Erst mit Papas Stimme. Dann mit Mamas."
+  "text": "Ich habe mich nicht umgedreht. Mein Atem ist in der Luft gefroren. Und dann lagen zwei eiskalte Hände auf meinen Schultern."
  },
  {
-  "datei": "besuch3/04",
+  "datei": "kugel3/03",
   "rolle": "erz_angst",
-  "text": "Und dann mit meiner eigenen."
+  "text": "Aus der Kugel hat das Mädchen geschrien."
  },
  {
-  "datei": "besuch3/05",
-  "rolle": "tuer",
-  "text": "Mila, lass mich rein. Ich bin doch du."
+  "datei": "kugel3/04",
+  "rolle": "kind",
+  "text": "Gib sie weiter! Schnell, bevor er dich mitnimmt!"
  },
  {
-  "datei": "besuch3/06",
-  "rolle": "erz_angst",
-  "text": "Ich habe mir die Ohren zugehalten, bis es still war. Um zwei Uhr bin ich eingeschlafen."
- },
- {
-  "datei": "besuch3/07",
+  "datei": "kugel3/05",
   "rolle": "erz",
-  "text": "Um sechs Uhr morgens kamen meine Eltern nach Hause. Ich habe alles gesehen. Aber sie haben mich nicht gesehen."
+  "text": "Ich bin mit der Kugel die Treppe runtergerannt und habe bei meiner Nachbarin Sturm geklingelt."
  },
  {
-  "datei": "besuch3/08",
-  "rolle": "erz_angst",
-  "text": "Das Wohnzimmer war leer. Kein Weihnachtsmann. Kein Sack. Nur unter dem Baum lag ein neues Geschenk."
+  "datei": "kugel3/06",
+  "rolle": "alt",
+  "text": "Kind, was ist denn los? Es ist drei Uhr nachts."
  },
  {
-  "datei": "besuch3/09",
+  "datei": "kugel3/07",
   "rolle": "erz_angst",
-  "text": "Darauf stand: Für Mama und Papa. Von Mila."
+  "text": "Ich habe ihr die Kugel in die Hände gedrückt. Und sie hat sie geschüttelt. Einfach so. Aus Neugier."
  },
  {
-  "datei": "besuch3/10",
+  "datei": "kugel3/08",
   "rolle": "erz_angst",
-  "text": "Mama hat es aufgemacht. Darin war eine Schneekugel. Mit unserem Wohnzimmer drin."
+  "text": "Am Morgen stand ihre Tür offen. Die ganze Wohnung war voller Eis. Von ihr keine Spur."
  },
  {
-  "datei": "besuch3/11",
+  "datei": "kugel3/09",
   "rolle": "erz_angst",
-  "text": "Und jetzt stehe ich hier, hinter dem Glas, und klopfe. Aber sie hören mich nicht. Und neben mir sitzt er. Und lächelt."
+  "text": "Und die Kugel stand wieder vor meiner Tür. Im Erdgeschoss brannte Licht."
+ },
+ {
+  "datei": "kugel3/10",
+  "rolle": "erz_angst",
+  "text": "Darin saß meine Nachbarin. Neben dem Mädchen im grünen Kleid. Und beide haben mich angestarrt."
+ },
+ {
+  "datei": "kugel3/11",
+  "rolle": "erz_angst",
+  "text": "Dann hielt die Nachbarin einen Zettel an die Scheibe. Darauf stand: Wir haben noch einen Platz frei."
+ },
+ {
+  "datei": "kugel3/12",
+  "rolle": "erz_angst",
+  "text": "In der Kugel ging in meinem Fenster das Licht an. Und direkt hinter mir stand er."
  }
 ]
