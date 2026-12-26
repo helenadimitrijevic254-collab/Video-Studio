@@ -1,62 +1,57 @@
 [
  {
-  "datei": "kugel3/01",
+  "datei": "tisch1/01",
   "rolle": "erz",
-  "text": "Würdest du einen anderen Menschen opfern, nur um selbst zu überleben?"
+  "text": "Würdest du dich an einen Tisch setzen, an dem für jemanden gedeckt ist, den keiner kennt?"
  },
  {
-  "datei": "kugel3/02",
-  "rolle": "erz_angst",
-  "text": "Ich habe mich nicht umgedreht. Mein Atem ist in der Luft gefroren. Und dann lagen zwei eiskalte Hände auf meinen Schultern."
- },
- {
-  "datei": "kugel3/03",
-  "rolle": "erz_angst",
-  "text": "Aus der Kugel hat das Mädchen geschrien."
- },
- {
-  "datei": "kugel3/04",
-  "rolle": "kind",
-  "text": "Gib sie weiter! Schnell, bevor er dich mitnimmt!"
- },
- {
-  "datei": "kugel3/05",
+  "datei": "tisch1/02",
   "rolle": "erz",
-  "text": "Ich bin mit der Kugel die Treppe runtergerannt und habe bei meiner Nachbarin Sturm geklingelt."
+  "text": "Jedes Jahr am zweiten Weihnachtstag deckt meine Oma einen Teller zu viel. Für den, der noch kommt."
  },
  {
-  "datei": "kugel3/06",
+  "datei": "tisch1/03",
+  "rolle": "erz",
+  "text": "Ich habe nie gefragt, wer das sein soll. Dieses Jahr schon."
+ },
+ {
+  "datei": "tisch1/04",
   "rolle": "alt",
-  "text": "Kind, was ist denn los? Es ist drei Uhr nachts."
+  "text": "Für den, der jedes Jahr kommt, Jule. Man darf ihn nicht hungrig wegschicken."
  },
  {
-  "datei": "kugel3/07",
+  "datei": "tisch1/05",
   "rolle": "erz_angst",
-  "text": "Ich habe ihr die Kugel in die Hände gedrückt. Und sie hat sie geschüttelt. Einfach so. Aus Neugier."
+  "text": "Alle haben gelacht. Bis um Mitternacht alle Kerzen auf dem Tisch gleichzeitig ausgingen."
  },
  {
-  "datei": "kugel3/08",
+  "datei": "tisch1/06",
   "rolle": "erz_angst",
-  "text": "Am Morgen stand ihre Tür offen. Die ganze Wohnung war voller Eis. Von ihr keine Spur."
+  "text": "Als das Licht wieder anging, war der leere Teller leer gegessen."
  },
  {
-  "datei": "kugel3/09",
+  "datei": "tisch1/07",
   "rolle": "erz_angst",
-  "text": "Und die Kugel stand wieder vor meiner Tür. Im Erdgeschoss brannte Licht."
+  "text": "Oma ist kreidebleich geworden und hat geflüstert."
  },
  {
-  "datei": "kugel3/10",
-  "rolle": "erz_angst",
-  "text": "Darin saß meine Nachbarin. Neben dem Mädchen im grünen Kleid. Und beide haben mich angestarrt."
+  "datei": "tisch1/08",
+  "rolle": "alt",
+  "text": "Er hat noch nie etwas gegessen. Noch nie. Das heißt, dieses Jahr bleibt er."
  },
  {
-  "datei": "kugel3/11",
+  "datei": "tisch1/09",
   "rolle": "erz_angst",
-  "text": "Dann hielt die Nachbarin einen Zettel an die Scheibe. Darauf stand: Wir haben noch einen Platz frei."
+  "text": "In der Nacht habe ich im Gästezimmer geschlafen. Um drei Uhr hat es an meiner Tür gekratzt."
  },
  {
-  "datei": "kugel3/12",
+  "datei": "tisch1/10",
   "rolle": "erz_angst",
-  "text": "In der Kugel ging in meinem Fenster das Licht an. Und direkt hinter mir stand er."
+  "text": "Unter der Tür lag eine Serviette. Darauf stand: Morgen sitze ich neben dir."
+ },
+ {
+  "datei": "tisch1/11",
+  "rolle": "erz_angst",
+  "text": "Als ich morgens runterkam, war der Tisch schon gedeckt. Und auf meinem Platz saß jemand."
  }
 ]
