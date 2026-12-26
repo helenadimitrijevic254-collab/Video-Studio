@@ -1,57 +1,57 @@
 [
  {
-  "datei": "tisch1/01",
+  "datei": "keller1/01",
   "rolle": "erz",
-  "text": "Würdest du dich an einen Tisch setzen, an dem für jemanden gedeckt ist, den keiner kennt?"
+  "text": "Würdest du in den Keller gehen, wenn von dort jede Nacht ein Kinderlied kommt?"
  },
  {
-  "datei": "tisch1/02",
+  "datei": "keller1/02",
   "rolle": "erz",
-  "text": "Jedes Jahr am zweiten Weihnachtstag deckt meine Oma einen Teller zu viel. Für den, der noch kommt."
+  "text": "Kurz vor Weihnachten sind Mama und ich in ein altes Haus gezogen. Der Keller ist seit Jahren zugemauert."
  },
  {
-  "datei": "tisch1/03",
-  "rolle": "erz",
-  "text": "Ich habe nie gefragt, wer das sein soll. Dieses Jahr schon."
- },
- {
-  "datei": "tisch1/04",
-  "rolle": "alt",
-  "text": "Für den, der jedes Jahr kommt, Jule. Man darf ihn nicht hungrig wegschicken."
- },
- {
-  "datei": "tisch1/05",
+  "datei": "keller1/03",
   "rolle": "erz_angst",
-  "text": "Alle haben gelacht. Bis um Mitternacht alle Kerzen auf dem Tisch gleichzeitig ausgingen."
+  "text": "Aber jede Nacht um drei Uhr spielt da unten eine Spieluhr."
  },
  {
-  "datei": "tisch1/06",
+  "datei": "keller1/04",
+  "rolle": "mama",
+  "text": "Nora, da unten ist nichts. Nur eine Wand. Schlaf jetzt."
+ },
+ {
+  "datei": "keller1/05",
   "rolle": "erz_angst",
-  "text": "Als das Licht wieder anging, war der leere Teller leer gegessen."
+  "text": "In der dritten Nacht habe ich mich auf den Boden gelegt und gelauscht. Da hat das Lied aufgehört."
  },
  {
-  "datei": "tisch1/07",
+  "datei": "keller1/06",
   "rolle": "erz_angst",
-  "text": "Oma ist kreidebleich geworden und hat geflüstert."
+  "text": "Und direkt unter mir hat eine Kinderstimme geflüstert."
  },
  {
-  "datei": "tisch1/08",
-  "rolle": "alt",
-  "text": "Er hat noch nie etwas gegessen. Noch nie. Das heißt, dieses Jahr bleibt er."
+  "datei": "keller1/07",
+  "rolle": "kind",
+  "text": "Du hast ja zugehört. Willst du runterkommen und mitsingen?"
  },
  {
-  "datei": "tisch1/09",
+  "datei": "keller1/08",
   "rolle": "erz_angst",
-  "text": "In der Nacht habe ich im Gästezimmer geschlafen. Um drei Uhr hat es an meiner Tür gekratzt."
+  "text": "Am Morgen stand die Spieluhr auf meinem Nachttisch. Voller Kellerstaub."
  },
  {
-  "datei": "tisch1/10",
+  "datei": "keller1/09",
   "rolle": "erz_angst",
-  "text": "Unter der Tür lag eine Serviette. Darauf stand: Morgen sitze ich neben dir."
+  "text": "Und unten im Flur war plötzlich eine kleine Tür in der Wand. Einen Spalt weit offen."
  },
  {
-  "datei": "tisch1/11",
+  "datei": "keller1/10",
   "rolle": "erz_angst",
-  "text": "Als ich morgens runterkam, war der Tisch schon gedeckt. Und auf meinem Platz saß jemand."
+  "text": "Die Spieluhr in meiner Hand fing an zu spielen. Ganz von allein."
+ },
+ {
+  "datei": "keller1/11",
+  "rolle": "erz_angst",
+  "text": "Dann hat sich eine kleine graue Hand durch den Spalt geschoben. Und mir gewunken."
  }
 ]
