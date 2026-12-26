@@ -1,9 +1,4 @@
-ok kugel3/erz: 2 Zeilen
-ok kugel3/erz_angst: 8 Zeilen
-  gemini-3.8-flash-tts: HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y
-ok kugel3/kind: 1 Zeilen
-SCHNITT kugel3/alt: Aufnahme zu lang (10.3s für 47 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok tisch1/erz: 3 Zeilen
+SCHNITT tisch1/alt: Schnitt unplausibel (17.8s für 76 Zeichen) (Block gespeichert)
+ok tisch1/erz_angst: 6 Zeilen
 fehler: 0
