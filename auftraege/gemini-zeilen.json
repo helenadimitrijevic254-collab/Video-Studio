@@ -1,57 +1,57 @@
 [
  {
-  "datei": "keller1/01",
+  "datei": "tisch2/01",
   "rolle": "erz",
-  "text": "Würdest du in den Keller gehen, wenn von dort jede Nacht ein Kinderlied kommt?"
+  "text": "Was machst du, wenn ein Fremder auf deinem Platz sitzt und ihn außer dir niemand sieht?"
  },
  {
-  "datei": "keller1/02",
-  "rolle": "erz",
-  "text": "Kurz vor Weihnachten sind Mama und ich in ein altes Haus gezogen. Der Keller ist seit Jahren zugemauert."
- },
- {
-  "datei": "keller1/03",
+  "datei": "tisch2/02",
   "rolle": "erz_angst",
-  "text": "Aber jede Nacht um drei Uhr spielt da unten eine Spieluhr."
+  "text": "Er hat mich angegrinst und auf den leeren Stuhl neben sich gezeigt."
  },
  {
-  "datei": "keller1/04",
+  "datei": "tisch2/03",
+  "rolle": "erz",
+  "text": "Dann kam Mama mit dem Kaffee und setzte sich direkt neben ihn. Als wäre er gar nicht da."
+ },
+ {
+  "datei": "tisch2/04",
   "rolle": "mama",
-  "text": "Nora, da unten ist nichts. Nur eine Wand. Schlaf jetzt."
+  "text": "Jule, setz dich doch. Dein Platz ist frei."
  },
  {
-  "datei": "keller1/05",
+  "datei": "tisch2/05",
   "rolle": "erz_angst",
-  "text": "In der dritten Nacht habe ich mich auf den Boden gelegt und gelauscht. Da hat das Lied aufgehört."
+  "text": "Nur Oma hat ihn gesehen. Sie hat mich in die Küche gezogen und die Tür abgeschlossen."
  },
  {
-  "datei": "keller1/06",
+  "datei": "tisch2/06",
+  "rolle": "alt",
+  "text": "Vor fünfzig Jahren hat mein Bruder ihm den Platz verweigert. Am nächsten Morgen war sein Bett leer. Für immer."
+ },
+ {
+  "datei": "tisch2/07",
   "rolle": "erz_angst",
-  "text": "Und direkt unter mir hat eine Kinderstimme geflüstert."
+  "text": "Dann klopfte es an der Küchentür. Dreimal. Ganz höflich."
  },
  {
-  "datei": "keller1/07",
-  "rolle": "kind",
-  "text": "Du hast ja zugehört. Willst du runterkommen und mitsingen?"
+  "datei": "tisch2/08",
+  "rolle": "fremd",
+  "text": "Jule. Das Essen wird kalt."
  },
  {
-  "datei": "keller1/08",
+  "datei": "tisch2/09",
   "rolle": "erz_angst",
-  "text": "Am Morgen stand die Spieluhr auf meinem Nachttisch. Voller Kellerstaub."
+  "text": "Oma hat mir einen alten Brief in die Hand gedrückt. Darauf stand mein Name. In der Schrift ihres Bruders."
  },
  {
-  "datei": "keller1/09",
+  "datei": "tisch2/10",
   "rolle": "erz_angst",
-  "text": "Und unten im Flur war plötzlich eine kleine Tür in der Wand. Einen Spalt weit offen."
+  "text": "Im Brief stand nur ein Satz: Setz dich nie neben ihn. Sonst stehst du nie wieder auf."
  },
  {
-  "datei": "keller1/10",
+  "datei": "tisch2/11",
   "rolle": "erz_angst",
-  "text": "Die Spieluhr in meiner Hand fing an zu spielen. Ganz von allein."
- },
- {
-  "datei": "keller1/11",
-  "rolle": "erz_angst",
-  "text": "Dann hat sich eine kleine graue Hand durch den Spalt geschoben. Und mir gewunken."
+  "text": "Und dann hörte ich direkt hinter mir, wie ein Stuhl über den Boden gezogen wurde."
  }
 ]
