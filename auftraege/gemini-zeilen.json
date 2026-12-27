@@ -1,57 +1,62 @@
 [
  {
-  "datei": "tisch2/01",
+  "datei": "keller2/01",
   "rolle": "erz",
-  "text": "Was machst du, wenn ein Fremder auf deinem Platz sitzt und ihn außer dir niemand sieht?"
+  "text": "Was würdest du tun, wenn ein Kind aus der Wand deinen Namen kennt?"
  },
  {
-  "datei": "tisch2/02",
+  "datei": "keller2/02",
   "rolle": "erz_angst",
-  "text": "Er hat mich angegrinst und auf den leeren Stuhl neben sich gezeigt."
+  "text": "Ich habe die kleine Tür zugeschlagen und meinen Schrank davor geschoben."
  },
  {
-  "datei": "tisch2/03",
-  "rolle": "erz",
-  "text": "Dann kam Mama mit dem Kaffee und setzte sich direkt neben ihn. Als wäre er gar nicht da."
- },
- {
-  "datei": "tisch2/04",
+  "datei": "keller2/03",
   "rolle": "mama",
-  "text": "Jule, setz dich doch. Dein Platz ist frei."
+  "text": "Nora, was soll das? Da ist doch gar keine Tür."
  },
  {
-  "datei": "tisch2/05",
+  "datei": "keller2/04",
   "rolle": "erz_angst",
-  "text": "Nur Oma hat ihn gesehen. Sie hat mich in die Küche gezogen und die Tür abgeschlossen."
+  "text": "Sie hatte recht. Die Tür war weg. Da war nur ein Stück frische Tapete."
  },
  {
-  "datei": "tisch2/06",
-  "rolle": "alt",
-  "text": "Vor fünfzig Jahren hat mein Bruder ihm den Platz verweigert. Am nächsten Morgen war sein Bett leer. Für immer."
+  "datei": "keller2/05",
+  "rolle": "erz",
+  "text": "Ich habe den Vermieter angerufen und nach dem Keller gefragt."
  },
  {
-  "datei": "tisch2/07",
+  "datei": "keller2/06",
+  "rolle": "vater",
+  "text": "Der Keller wurde zugemauert. Nachdem dort unten ein kleines Mädchen verschwunden ist. Sie hat immer mit ihrer Spieluhr gespielt."
+ },
+ {
+  "datei": "keller2/07",
   "rolle": "erz_angst",
-  "text": "Dann klopfte es an der Küchentür. Dreimal. Ganz höflich."
+  "text": "In der Nacht spielte die Spieluhr wieder. Aber nicht im Keller. In meinem Kleiderschrank."
  },
  {
-  "datei": "tisch2/08",
-  "rolle": "fremd",
-  "text": "Jule. Das Essen wird kalt."
- },
- {
-  "datei": "tisch2/09",
+  "datei": "keller2/08",
   "rolle": "erz_angst",
-  "text": "Oma hat mir einen alten Brief in die Hand gedrückt. Darauf stand mein Name. In der Schrift ihres Bruders."
+  "text": "Ich habe ihn aufgemacht. Hinten in der Wand war wieder die kleine Tür."
  },
  {
-  "datei": "tisch2/10",
-  "rolle": "erz_angst",
-  "text": "Im Brief stand nur ein Satz: Setz dich nie neben ihn. Sonst stehst du nie wieder auf."
+  "datei": "keller2/09",
+  "rolle": "kind",
+  "text": "Meine Mama hört mich nicht mehr. Aber du hörst mich. Bleibst du bei mir?"
  },
  {
-  "datei": "tisch2/11",
+  "datei": "keller2/10",
   "rolle": "erz_angst",
-  "text": "Und dann hörte ich direkt hinter mir, wie ein Stuhl über den Boden gezogen wurde."
+  "text": "Ich bin zu Mama ins Zimmer gerannt. Ihr Bett war leer."
+ },
+ {
+  "datei": "keller2/11",
+  "rolle": "erz_angst",
+  "text": "Und tief unten aus dem zugemauerten Keller hat Mama nach mir gerufen."
+ },
+ {
+  "datei": "keller2/12",
+  "rolle": "mama",
+  "text": "Nora, komm runter. Hier unten ist es so schön."
  }
 ]
