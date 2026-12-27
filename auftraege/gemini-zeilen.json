@@ -1,57 +1,57 @@
 [
  {
-  "datei": "tisch3/01",
+  "datei": "keller3/01",
   "rolle": "erz",
-  "text": "Würdest du dich neben ein Monster setzen, um deine ganze Familie zu retten?"
+  "text": "Würdest du in einen zugemauerten Keller steigen, um deine Mama zu retten?"
  },
  {
-  "datei": "tisch3/02",
+  "datei": "keller3/02",
   "rolle": "erz_angst",
-  "text": "Ich habe mich nicht umgedreht. Ich bin durchs Küchenfenster gesprungen. Barfuß in den Schnee."
+  "text": "Ich habe die Taschenlampe genommen und die kleine Tür im Kleiderschrank geöffnet."
  },
  {
-  "datei": "tisch3/03",
+  "datei": "keller3/03",
   "rolle": "erz_angst",
-  "text": "Als ich zurück ins Haus kam, saß die ganze Familie am Tisch. Mit pechschwarzen Augen."
+  "text": "Dahinter führte eine schmale Treppe nach unten. Es roch nach Staub und Kerzenwachs."
  },
  {
-  "datei": "tisch3/04",
+  "datei": "keller3/04",
+  "rolle": "erz_angst",
+  "text": "Unten saß Mama auf einem Kinderstuhl. Sie hat gelächelt. Aber ihre Augen waren ganz grau."
+ },
+ {
+  "datei": "keller3/05",
   "rolle": "mama",
-  "text": "Setz dich, Jule. Wir warten nur noch auf dich."
+  "text": "Nora, schau mal, wer hier wohnt. Sie war so lange allein."
  },
  {
-  "datei": "tisch3/05",
+  "datei": "keller3/06",
   "rolle": "erz_angst",
-  "text": "Nur Oma hatte noch ihre eigenen Augen. Sie hat mir etwas zugeflüstert."
+  "text": "Hinter ihr standen dutzende Spieluhren. Und in jeder tanzte eine kleine graue Figur."
  },
  {
-  "datei": "tisch3/06",
-  "rolle": "alt",
-  "text": "Er geht nur, wenn sich jemand freiwillig zu ihm setzt. Nicht du, mein Schatz. Ich."
- },
- {
-  "datei": "tisch3/07",
+  "datei": "keller3/07",
   "rolle": "erz_angst",
-  "text": "Bevor ich sie aufhalten konnte, hat sich Oma auf den Stuhl neben ihn gesetzt."
+  "text": "Die älteste sah aus wie das Mädchen. Und die neueste sah aus wie Mama."
  },
  {
-  "datei": "tisch3/08",
+  "datei": "keller3/08",
+  "rolle": "kind",
+  "text": "Wenn du Mamas Spieluhr zumachst, darf sie gehen. Aber dann bleibst du hier."
+ },
+ {
+  "datei": "keller3/09",
   "rolle": "erz_angst",
-  "text": "Die Kerzen gingen aus. Als das Licht wiederkam, waren beide Stühle leer."
+  "text": "Ich habe die Spieluhr zugeklappt. Mama ist die Treppe hochgelaufen, ohne sich umzudrehen."
  },
  {
-  "datei": "tisch3/09",
-  "rolle": "erz",
-  "text": "Meine Familie ist aufgewacht und konnte sich an nichts erinnern. Nicht mal mehr an Oma."
- },
- {
-  "datei": "tisch3/10",
-  "rolle": "erz",
-  "text": "Ein Jahr später, am zweiten Weihnachtstag, habe ich wie Oma einen Teller zu viel gedeckt."
- },
- {
-  "datei": "tisch3/11",
+  "datei": "keller3/10",
   "rolle": "erz_angst",
-  "text": "Um Mitternacht hat es an der Tür geklopft. Draußen stand Oma. Mit seinem Grinsen."
+  "text": "Oben ist die Tür zugefallen. Und hinter mir hat jemand ganz langsam die Kurbel gedreht."
+ },
+ {
+  "datei": "keller3/11",
+  "rolle": "erz_angst",
+  "text": "Jetzt tanze ich jede Nacht um drei. Und die neuen Mieter hören mein Lied aus dem Keller."
  }
 ]
