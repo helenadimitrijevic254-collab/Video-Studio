@@ -1,6 +1,5 @@
-SCHNITT keller2/erz: Schnitt unplausibel (15.5s für 61 Zeichen) (Block gespeichert)
-ok keller2/erz_angst: 6 Zeilen
-SCHNITT keller2/mama: Schnitt unplausibel (12.1s für 46 Zeichen) (Block gespeichert)
-SCHNITT keller2/vater: Aufnahme zu lang (17.4s für 128 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT keller2/kind: Aufnahme zu lang (10.9s für 72 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok tisch3/erz: 3 Zeilen
+ok tisch3/erz_angst: 6 Zeilen
+SCHNITT tisch3/mama: Aufnahme zu lang (7.1s für 46 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT tisch3/alt: Aufnahme zu lang (13.1s für 82 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
