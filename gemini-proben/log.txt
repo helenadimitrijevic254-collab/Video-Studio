@@ -1,5 +1,5 @@
-ok tisch3/erz: 3 Zeilen
-ok tisch3/erz_angst: 6 Zeilen
-SCHNITT tisch3/mama: Aufnahme zu lang (7.1s für 46 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT tisch3/alt: Aufnahme zu lang (13.1s für 82 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT keller3/erz: Aufnahme zu lang (18.2s für 73 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok keller3/erz_angst: 8 Zeilen
+ok keller3/mama: 1 Zeilen
+SCHNITT keller3/kind: Aufnahme zu lang (10.9s für 75 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
