@@ -1,62 +1,62 @@
 [
  {
-  "datei": "nacht1/01",
+  "datei": "eis1/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn der Countdown an Silvester nicht bei null aufhört?"
+  "text": "Was würdest du tun, wenn unter dem Eis jemand klopft?"
  },
  {
-  "datei": "nacht1/02",
+  "datei": "eis1/02",
   "rolle": "erz",
-  "text": "Ich war an Silvester allein zu Hause. Im Fernsehen haben alle bis Mitternacht runtergezählt."
+  "text": "In den Winterferien war ich bei meinem Opa. Hinter seiner Hütte liegt ein zugefrorener See."
  },
  {
-  "datei": "nacht1/03",
+  "datei": "eis1/03",
+  "rolle": "erz",
+  "text": "Opa hatte nur eine einzige Regel."
+ },
+ {
+  "datei": "eis1/04",
+  "rolle": "hausm",
+  "text": "Geh niemals auf das Eis, Mara. Auch nicht, wenn dich jemand ruft."
+ },
+ {
+  "datei": "eis1/05",
   "rolle": "erz_angst",
-  "text": "Aber bei null hat keiner gejubelt. Der Moderator hat nur in die Kamera gestarrt."
+  "text": "In der zweiten Nacht hat mich ein dumpfes Klopfen geweckt. Es kam vom See."
  },
  {
-  "datei": "nacht1/04",
-  "rolle": "polizei",
-  "text": "Wir zählen weiter, meine Damen und Herren. Einer von Ihnen fehlt uns noch."
- },
- {
-  "datei": "nacht1/05",
+  "datei": "eis1/06",
   "rolle": "erz_angst",
-  "text": "Ich bin zum Fenster gelaufen. Das Feuerwerk stand am Himmel still."
+  "text": "Mitten auf dem Eis lag ein roter Handschuh. Ich dachte, da braucht jemand Hilfe."
  },
  {
-  "datei": "nacht1/06",
+  "datei": "eis1/07",
   "rolle": "erz_angst",
-  "text": "Unten auf der Straße waren alle Menschen mitten in der Bewegung eingefroren."
+  "text": "Also bin ich raus. Schritt für Schritt, bis das Eis unter mir ganz schwarz wurde."
  },
  {
-  "datei": "nacht1/07",
+  "datei": "eis1/08",
   "rolle": "erz_angst",
-  "text": "Nur einer hat sich bewegt. Ein riesiger Mann, der jedem ins Gesicht geschaut hat."
+  "text": "Unter dem Eis war ein Gesicht. Es hat mich direkt angeschaut."
  },
  {
-  "datei": "nacht1/08",
+  "datei": "eis1/09",
   "rolle": "erz_angst",
-  "text": "Dann hat er langsam den Kopf gehoben. Genau zu mir."
+  "text": "Es hatte meine Haare. Meine Jacke. Und meine Augen."
  },
  {
-  "datei": "nacht1/09",
+  "datei": "eis1/10",
+  "rolle": "tuer",
+  "text": "Endlich bist du da, Mara. Jetzt können wir tauschen."
+ },
+ {
+  "datei": "eis1/11",
   "rolle": "erz_angst",
-  "text": "Ich habe sofort das Licht ausgemacht. Da kam eine Nachricht auf mein Handy."
+  "text": "Ich bin schreiend zurück zur Hütte gerannt. Aber neben Opa am Fenster stand schon jemand."
  },
  {
-  "datei": "nacht1/10",
+  "datei": "eis1/12",
   "rolle": "erz_angst",
-  "text": "Das alte Jahr nimmt immer jemanden mit."
- },
- {
-  "datei": "nacht1/11",
-  "rolle": "erz_angst",
-  "text": "Alle Uhren in meiner Wohnung sind stehen geblieben. Und dann hat es an der Tür geklopft."
- },
- {
-  "datei": "nacht1/12",
-  "rolle": "schrank",
-  "text": "Mach auf, Lea. Du bist die Letzte, die sich noch bewegt."
+  "text": "Und dieser Jemand war ich."
  }
 ]
