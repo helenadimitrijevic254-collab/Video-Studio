@@ -1,0 +1,5 @@
+ok nacht1/erz: 2 Zeilen
+ok nacht1/erz_angst: 8 Zeilen
+ok nacht1/polizei: 1 Zeilen
+SCHNITT nacht1/schrank: Aufnahme zu lang (8.8s für 56 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+fehler: 0
