@@ -1,5 +1,5 @@
-ok nacht1/erz: 2 Zeilen
-ok nacht1/erz_angst: 8 Zeilen
-ok nacht1/polizei: 1 Zeilen
-SCHNITT nacht1/schrank: Aufnahme zu lang (8.8s für 56 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok eis1/erz: 3 Zeilen
+SCHNITT eis1/hausm: Aufnahme zu lang (12.4s für 65 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok eis1/erz_angst: 7 Zeilen
+SCHNITT eis1/tuer: Aufnahme zu lang (11.2s für 52 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
