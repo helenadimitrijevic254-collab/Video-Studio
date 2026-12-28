@@ -1,62 +1,57 @@
 [
  {
-  "datei": "eis1/01",
+  "datei": "nacht2/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn unter dem Eis jemand klopft?"
+  "text": "Könntest du stillstehen, wenn das Böse direkt vor deinem Gesicht steht?"
  },
  {
-  "datei": "eis1/02",
-  "rolle": "erz",
-  "text": "In den Winterferien war ich bei meinem Opa. Hinter seiner Hütte liegt ein zugefrorener See."
+  "datei": "nacht2/02",
+  "rolle": "erz_angst",
+  "text": "Ich habe ihm nicht aufgemacht. Da hat sich der Schlüssel im Schloss ganz von allein gedreht."
  },
  {
-  "datei": "eis1/03",
-  "rolle": "erz",
-  "text": "Opa hatte nur eine einzige Regel."
+  "datei": "nacht2/03",
+  "rolle": "erz_angst",
+  "text": "Ich habe mich im Kleiderschrank versteckt. Auf meinem Handy war eine Sprachnachricht von meinem Nachbarn."
  },
  {
-  "datei": "eis1/04",
+  "datei": "nacht2/04",
   "rolle": "hausm",
-  "text": "Geh niemals auf das Eis, Mara. Auch nicht, wenn dich jemand ruft."
+  "text": "Lea, letztes Jahr hat er meine Frau geholt. Er sieht dich nur, wenn du dich bewegst!"
  },
  {
-  "datei": "eis1/05",
+  "datei": "nacht2/05",
   "rolle": "erz_angst",
-  "text": "In der zweiten Nacht hat mich ein dumpfes Klopfen geweckt. Es kam vom See."
+  "text": "Dann kamen die Schritte näher. Und mit ihnen ein lautes Ticken."
  },
  {
-  "datei": "eis1/06",
+  "datei": "nacht2/06",
   "rolle": "erz_angst",
-  "text": "Mitten auf dem Eis lag ein roter Handschuh. Ich dachte, da braucht jemand Hilfe."
+  "text": "An seinem Mantel hingen Taschenuhren. In jeder steckte ein Gesicht."
  },
  {
-  "datei": "eis1/07",
+  "datei": "nacht2/07",
   "rolle": "erz_angst",
-  "text": "Also bin ich raus. Schritt für Schritt, bis das Eis unter mir ganz schwarz wurde."
+  "text": "Nur eine Uhr war noch leer. Darauf stand mein Name."
  },
  {
-  "datei": "eis1/08",
+  "datei": "nacht2/08",
   "rolle": "erz_angst",
-  "text": "Unter dem Eis war ein Gesicht. Es hat mich direkt angeschaut."
+  "text": "Er hat die Schranktür aufgerissen und sich zu mir runtergebeugt. Ich habe nicht mal geatmet."
  },
  {
-  "datei": "eis1/09",
+  "datei": "nacht2/09",
+  "rolle": "schrank",
+  "text": "Ich kann warten, Lea. Ich habe das ganze Jahr Zeit."
+ },
+ {
+  "datei": "nacht2/10",
   "rolle": "erz_angst",
-  "text": "Es hatte meine Haare. Meine Jacke. Und meine Augen."
+  "text": "Es hat sich angefühlt wie Stunden. Dann hat er sich umgedreht und ist gegangen."
  },
  {
-  "datei": "eis1/10",
-  "rolle": "tuer",
-  "text": "Endlich bist du da, Mara. Jetzt können wir tauschen."
- },
- {
-  "datei": "eis1/11",
+  "datei": "nacht2/11",
   "rolle": "erz_angst",
-  "text": "Ich bin schreiend zurück zur Hütte gerannt. Aber neben Opa am Fenster stand schon jemand."
- },
- {
-  "datei": "eis1/12",
-  "rolle": "erz_angst",
-  "text": "Und dieser Jemand war ich."
+  "text": "Ich wollte gerade aufatmen. Da hat hinter mir im Schrank jemand meine Hand genommen."
  }
 ]
