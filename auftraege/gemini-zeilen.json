@@ -1,57 +1,52 @@
 [
  {
-  "datei": "nacht3/01",
+  "datei": "eis3/01",
   "rolle": "erz",
-  "text": "Wen würdest du opfern, um das neue Jahr noch zu erleben?"
+  "text": "Was, wenn deine eigene Familie dich opfern will?"
  },
  {
-  "datei": "nacht3/02",
+  "datei": "eis3/02",
   "rolle": "erz_angst",
-  "text": "Die kalte Hand im Schrank gehörte einer grauen Frau. Es war die Frau von meinem Nachbarn."
+  "text": "Das Eis unter mir ist gebrochen. Eiskalte Hände haben mich in die Tiefe gezogen."
  },
  {
-  "datei": "nacht3/03",
-  "rolle": "fremd",
-  "text": "Seine letzte Uhr darf nicht leer bleiben. Gib ihm einen anderen Namen, dann lässt er dich gehen."
- },
- {
-  "datei": "nacht3/04",
+  "datei": "eis3/03",
   "rolle": "erz_angst",
-  "text": "Sie hat mir die Uhr mit meinem Namen gegeben. Und einen rostigen Nagel."
+  "text": "Da unten waren Dutzende Menschen. Keiner von ihnen hatte noch ein Gesicht."
  },
  {
-  "datei": "nacht3/05",
+  "datei": "eis3/04",
   "rolle": "erz_angst",
-  "text": "Plötzlich stand Herr Kraft in meiner Wohnung. Er wollte mich retten."
+  "text": "Nur einer schon. Es war der kleine Junge von dem alten Foto."
  },
  {
-  "datei": "nacht3/06",
-  "rolle": "hausm",
-  "text": "Schnell, Lea! Komm mit mir raus, solange er weg ist!"
+  "datei": "eis3/05",
+  "rolle": "kind",
+  "text": "Ich bin dein echter Opa. Der da oben hat damals mit mir getauscht."
  },
  {
-  "datei": "nacht3/07",
+  "datei": "eis3/06",
   "rolle": "erz_angst",
-  "text": "Aber er hat sich bewegt. Und direkt hinter ihm stand das alte Jahr."
+  "text": "Da habe ich gemerkt, dass ich unter Wasser atmen kann. Ich war nie ein richtiger Mensch."
  },
  {
-  "datei": "nacht3/08",
+  "datei": "eis3/07",
   "rolle": "erz_angst",
-  "text": "Ich hätte ihn warnen können. Stattdessen habe ich seinen Namen in die Uhr geritzt."
+  "text": "Ich habe von unten gegen das Eis geklopft. Genau wie Klara in der ersten Nacht."
  },
  {
-  "datei": "nacht3/09",
+  "datei": "eis3/08",
   "rolle": "erz_angst",
-  "text": "Auf einmal ging das Feuerwerk weiter. Alle haben gejubelt, und Herr Kraft war weg."
+  "text": "Opa und Klara haben sich langsam über das Loch gebeugt."
  },
  {
-  "datei": "nacht3/10",
+  "datei": "eis3/09",
+  "rolle": "tuer",
+  "text": "Kommt rein. Das Wasser ist gar nicht kalt."
+ },
+ {
+  "datei": "eis3/10",
   "rolle": "erz_angst",
-  "text": "Nur das Ticken hat nicht aufgehört. Es kam aus mir."
- },
- {
-  "datei": "nacht3/11",
-  "rolle": "schrank",
-  "text": "Frohes neues Jahr, Lea. Ab heute holst du sie für mich."
+  "text": "Heute wohne ich allein in der Hütte. Und wenn es nachts klopft, lasse ich sie alle rein."
  }
 ]
