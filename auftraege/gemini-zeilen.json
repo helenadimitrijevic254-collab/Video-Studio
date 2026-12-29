@@ -1,57 +1,57 @@
 [
  {
-  "datei": "eis2/01",
+  "datei": "nacht3/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn jemand dein Leben stiehlt und keiner es merkt?"
+  "text": "Wen würdest du opfern, um das neue Jahr noch zu erleben?"
  },
  {
-  "datei": "eis2/02",
+  "datei": "nacht3/02",
   "rolle": "erz_angst",
-  "text": "Ich habe an die Scheibe gehämmert. Aber Opa hat einfach weggeschaut."
+  "text": "Die kalte Hand im Schrank gehörte einer grauen Frau. Es war die Frau von meinem Nachbarn."
  },
  {
-  "datei": "eis2/03",
+  "datei": "nacht3/03",
+  "rolle": "fremd",
+  "text": "Seine letzte Uhr darf nicht leer bleiben. Gib ihm einen anderen Namen, dann lässt er dich gehen."
+ },
+ {
+  "datei": "nacht3/04",
   "rolle": "erz_angst",
-  "text": "Das Mädchen aus dem Eis hat mir lächelnd zugewunken. Dann hat sie mit meiner Stimme gesprochen."
+  "text": "Sie hat mir die Uhr mit meinem Namen gegeben. Und einen rostigen Nagel."
  },
  {
-  "datei": "eis2/04",
-  "rolle": "tuer",
-  "text": "Da draußen ist niemand, Opa. Das ist nur der Wind."
- },
- {
-  "datei": "eis2/05",
+  "datei": "nacht3/05",
   "rolle": "erz_angst",
-  "text": "Ich habe auf meine Hände geschaut. Sie wurden langsam zu Eis."
+  "text": "Plötzlich stand Herr Kraft in meiner Wohnung. Er wollte mich retten."
  },
  {
-  "datei": "eis2/06",
-  "rolle": "erz_angst",
-  "text": "Im Schuppen habe ich ein altes Foto gefunden. Opa als kleiner Junge, neben ihm genau dieses Mädchen."
- },
- {
-  "datei": "eis2/07",
-  "rolle": "erz_angst",
-  "text": "Auf der Rückseite stand: Meine Schwester Klara. Der See hat sie behalten."
- },
- {
-  "datei": "eis2/08",
-  "rolle": "erz_angst",
-  "text": "Hinter mir hat die Tür geknarrt. Opa stand da und hat geweint."
- },
- {
-  "datei": "eis2/09",
+  "datei": "nacht3/06",
   "rolle": "hausm",
-  "text": "Es tut mir so leid, Mara. Ich habe Klara versprochen, dass sie eines Tages nach Hause darf."
+  "text": "Schnell, Lea! Komm mit mir raus, solange er weg ist!"
  },
  {
-  "datei": "eis2/10",
+  "datei": "nacht3/07",
   "rolle": "erz_angst",
-  "text": "Er hat mich am Arm gepackt und hinaus auf den See gezogen."
+  "text": "Aber er hat sich bewegt. Und direkt hinter ihm stand das alte Jahr."
  },
  {
-  "datei": "eis2/11",
+  "datei": "nacht3/08",
   "rolle": "erz_angst",
-  "text": "Und unter dem schwarzen Eis haben schon ganz viele Hände auf mich gewartet."
+  "text": "Ich hätte ihn warnen können. Stattdessen habe ich seinen Namen in die Uhr geritzt."
+ },
+ {
+  "datei": "nacht3/09",
+  "rolle": "erz_angst",
+  "text": "Auf einmal ging das Feuerwerk weiter. Alle haben gejubelt, und Herr Kraft war weg."
+ },
+ {
+  "datei": "nacht3/10",
+  "rolle": "erz_angst",
+  "text": "Nur das Ticken hat nicht aufgehört. Es kam aus mir."
+ },
+ {
+  "datei": "nacht3/11",
+  "rolle": "schrank",
+  "text": "Frohes neues Jahr, Lea. Ab heute holst du sie für mich."
  }
 ]
