@@ -1,57 +1,57 @@
 [
  {
-  "datei": "nacht2/01",
+  "datei": "eis2/01",
   "rolle": "erz",
-  "text": "Könntest du stillstehen, wenn das Böse direkt vor deinem Gesicht steht?"
+  "text": "Was würdest du tun, wenn jemand dein Leben stiehlt und keiner es merkt?"
  },
  {
-  "datei": "nacht2/02",
+  "datei": "eis2/02",
   "rolle": "erz_angst",
-  "text": "Ich habe ihm nicht aufgemacht. Da hat sich der Schlüssel im Schloss ganz von allein gedreht."
+  "text": "Ich habe an die Scheibe gehämmert. Aber Opa hat einfach weggeschaut."
  },
  {
-  "datei": "nacht2/03",
+  "datei": "eis2/03",
   "rolle": "erz_angst",
-  "text": "Ich habe mich im Kleiderschrank versteckt. Auf meinem Handy war eine Sprachnachricht von meinem Nachbarn."
+  "text": "Das Mädchen aus dem Eis hat mir lächelnd zugewunken. Dann hat sie mit meiner Stimme gesprochen."
  },
  {
-  "datei": "nacht2/04",
+  "datei": "eis2/04",
+  "rolle": "tuer",
+  "text": "Da draußen ist niemand, Opa. Das ist nur der Wind."
+ },
+ {
+  "datei": "eis2/05",
+  "rolle": "erz_angst",
+  "text": "Ich habe auf meine Hände geschaut. Sie wurden langsam zu Eis."
+ },
+ {
+  "datei": "eis2/06",
+  "rolle": "erz_angst",
+  "text": "Im Schuppen habe ich ein altes Foto gefunden. Opa als kleiner Junge, neben ihm genau dieses Mädchen."
+ },
+ {
+  "datei": "eis2/07",
+  "rolle": "erz_angst",
+  "text": "Auf der Rückseite stand: Meine Schwester Klara. Der See hat sie behalten."
+ },
+ {
+  "datei": "eis2/08",
+  "rolle": "erz_angst",
+  "text": "Hinter mir hat die Tür geknarrt. Opa stand da und hat geweint."
+ },
+ {
+  "datei": "eis2/09",
   "rolle": "hausm",
-  "text": "Lea, letztes Jahr hat er meine Frau geholt. Er sieht dich nur, wenn du dich bewegst!"
+  "text": "Es tut mir so leid, Mara. Ich habe Klara versprochen, dass sie eines Tages nach Hause darf."
  },
  {
-  "datei": "nacht2/05",
+  "datei": "eis2/10",
   "rolle": "erz_angst",
-  "text": "Dann kamen die Schritte näher. Und mit ihnen ein lautes Ticken."
+  "text": "Er hat mich am Arm gepackt und hinaus auf den See gezogen."
  },
  {
-  "datei": "nacht2/06",
+  "datei": "eis2/11",
   "rolle": "erz_angst",
-  "text": "An seinem Mantel hingen Taschenuhren. In jeder steckte ein Gesicht."
- },
- {
-  "datei": "nacht2/07",
-  "rolle": "erz_angst",
-  "text": "Nur eine Uhr war noch leer. Darauf stand mein Name."
- },
- {
-  "datei": "nacht2/08",
-  "rolle": "erz_angst",
-  "text": "Er hat die Schranktür aufgerissen und sich zu mir runtergebeugt. Ich habe nicht mal geatmet."
- },
- {
-  "datei": "nacht2/09",
-  "rolle": "schrank",
-  "text": "Ich kann warten, Lea. Ich habe das ganze Jahr Zeit."
- },
- {
-  "datei": "nacht2/10",
-  "rolle": "erz_angst",
-  "text": "Es hat sich angefühlt wie Stunden. Dann hat er sich umgedreht und ist gegangen."
- },
- {
-  "datei": "nacht2/11",
-  "rolle": "erz_angst",
-  "text": "Ich wollte gerade aufatmen. Da hat hinter mir im Schrank jemand meine Hand genommen."
+  "text": "Und unter dem schwarzen Eis haben schon ganz viele Hände auf mich gewartet."
  }
 ]
