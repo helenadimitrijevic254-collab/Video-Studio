@@ -1,5 +1,5 @@
-SCHNITT nacht2/erz: Aufnahme zu lang (17.0s für 71 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-ok nacht2/erz_angst: 8 Zeilen
-SCHNITT nacht2/hausm: Aufnahme zu lang (15.3s für 84 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT nacht2/schrank: Aufnahme zu lang (11.5s für 51 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT eis2/erz: Aufnahme zu lang (16.0s für 71 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok eis2/erz_angst: 8 Zeilen
+SCHNITT eis2/tuer: Aufnahme zu lang (9.9s für 50 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT eis2/hausm: Aufnahme zu lang (14.2s für 91 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
