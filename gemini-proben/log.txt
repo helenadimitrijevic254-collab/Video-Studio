@@ -1,7 +1,9 @@
-SCHNITT nacht3/erz: Aufnahme zu lang (14.2s für 56 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-ok nacht3/erz_angst: 7 Zeilen
-SCHNITT nacht3/fremd: Aufnahme zu lang (12.7s für 96 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT nacht3/hausm: Aufnahme zu lang (11.2s für 52 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-  429, warte 31s …
-SCHNITT nacht3/schrank: Aufnahme zu lang (10.7s für 55 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT eis3/erz: Aufnahme zu lang (14.8s für 48 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok eis3/erz_angst: 7 Zeilen
+SCHNITT eis3/kind: Aufnahme zu lang (11.2s für 66 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+  gemini-3.8-flash-tts: HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y
+ok eis3/tuer: 1 Zeilen
 fehler: 0
