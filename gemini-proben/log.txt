@@ -1,9 +1,5 @@
-SCHNITT eis3/erz: Aufnahme zu lang (14.8s für 48 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-ok eis3/erz_angst: 7 Zeilen
-SCHNITT eis3/kind: Aufnahme zu lang (11.2s für 66 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-  gemini-3.8-flash-tts: HTTP 429 (kein/aufgebrauchtes Gratis-Kontingent): {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor y
-ok eis3/tuer: 1 Zeilen
+ok zug1/erz: 2 Zeilen
+ok zug1/erz_angst: 6 Zeilen
+SCHNITT zug1/polizei: Aufnahme zu lang (8.5s für 53 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT zug1/schrank: Aufnahme zu lang (10.3s für 52 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
