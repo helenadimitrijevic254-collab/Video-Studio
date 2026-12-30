@@ -1,52 +1,52 @@
 [
  {
-  "datei": "zug1/01",
+  "datei": "navi1/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn im letzten Zug plötzlich alle schlafen?"
+  "text": "Würdest du deinem Navi glauben, wenn es deinen Namen kennt?"
  },
  {
-  "datei": "zug1/02",
+  "datei": "navi1/02",
   "rolle": "erz",
-  "text": "Kurz nach Mitternacht bin ich in den letzten Zug nach Hause gestiegen."
+  "text": "Ich bin nachts allein nach Hause gefahren. Plötzlich hat mein Navi eine neue Route berechnet."
  },
  {
-  "datei": "zug1/03",
+  "datei": "navi1/03",
+  "rolle": "fremd",
+  "text": "Bitte jetzt rechts abbiegen. In den Wald."
+ },
+ {
+  "datei": "navi1/04",
   "rolle": "erz_angst",
-  "text": "Im ganzen Wagen war es still. Jeder Fahrgast hat geschlafen, sogar die Kinder."
+  "text": "Aber da war überhaupt keine Straße. Also bin ich einfach weitergefahren."
  },
  {
-  "datei": "zug1/04",
-  "rolle": "polizei",
-  "text": "Nächster Halt: Endstation. Bitte schlafen Sie weiter."
+  "datei": "navi1/05",
+  "rolle": "fremd",
+  "text": "Falsche Entscheidung, Sina. Auf der Straße liegt jemand."
  },
  {
-  "datei": "zug1/05",
+  "datei": "navi1/06",
   "rolle": "erz_angst",
-  "text": "Aber auf dem Fahrplan gab es keine Endstation. Da war nur ein schwarzer Punkt ohne Namen."
+  "text": "Ich habe voll gebremst. Vor meinem Auto lag ein Mann, mitten auf der Straße."
  },
  {
-  "datei": "zug1/06",
+  "datei": "navi1/07",
   "rolle": "erz_angst",
-  "text": "Ich wollte die Frau neben mir wecken. Ihre Augen waren zugenäht."
+  "text": "Ich wollte aussteigen und ihm helfen."
  },
  {
-  "datei": "zug1/07",
+  "datei": "navi1/08",
+  "rolle": "fremd",
+  "text": "Sofort die Türen verriegeln. Er ist nicht verletzt."
+ },
+ {
+  "datei": "navi1/09",
   "rolle": "erz_angst",
-  "text": "Am Ende vom Wagen stand der Schaffner. In der Hand hatte er Nadel und Faden."
+  "text": "Da ist er aufgestanden. Und er war viel zu groß."
  },
  {
-  "datei": "zug1/08",
-  "rolle": "erz_angst",
-  "text": "Ich habe schnell die Augen zugemacht und so getan, als ob ich schlafe."
- },
- {
-  "datei": "zug1/09",
-  "rolle": "erz_angst",
-  "text": "Seine Schritte sind direkt vor mir stehengeblieben."
- },
- {
-  "datei": "zug1/10",
-  "rolle": "schrank",
-  "text": "Ihre Fahrkarte, bitte. Ich weiß, dass Sie wach sind."
+  "datei": "navi1/10",
+  "rolle": "fremd",
+  "text": "Fahren Sie los, Sina. Der Zweite sitzt schon hinter Ihnen."
  }
 ]
