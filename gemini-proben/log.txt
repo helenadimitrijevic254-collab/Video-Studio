@@ -1,5 +1,4 @@
-ok zug1/erz: 2 Zeilen
-ok zug1/erz_angst: 6 Zeilen
-SCHNITT zug1/polizei: Aufnahme zu lang (8.5s für 53 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT zug1/schrank: Aufnahme zu lang (10.3s für 52 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok navi1/erz: 2 Zeilen
+ok navi1/fremd: 4 Zeilen
+ok navi1/erz_angst: 4 Zeilen
 fehler: 0
