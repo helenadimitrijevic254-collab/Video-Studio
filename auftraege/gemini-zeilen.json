@@ -1,52 +1,52 @@
 [
  {
-  "datei": "eis3/01",
+  "datei": "zug1/01",
   "rolle": "erz",
-  "text": "Was, wenn deine eigene Familie dich opfern will?"
+  "text": "Was würdest du tun, wenn im letzten Zug plötzlich alle schlafen?"
  },
  {
-  "datei": "eis3/02",
+  "datei": "zug1/02",
+  "rolle": "erz",
+  "text": "Kurz nach Mitternacht bin ich in den letzten Zug nach Hause gestiegen."
+ },
+ {
+  "datei": "zug1/03",
   "rolle": "erz_angst",
-  "text": "Das Eis unter mir ist gebrochen. Eiskalte Hände haben mich in die Tiefe gezogen."
+  "text": "Im ganzen Wagen war es still. Jeder Fahrgast hat geschlafen, sogar die Kinder."
  },
  {
-  "datei": "eis3/03",
+  "datei": "zug1/04",
+  "rolle": "polizei",
+  "text": "Nächster Halt: Endstation. Bitte schlafen Sie weiter."
+ },
+ {
+  "datei": "zug1/05",
   "rolle": "erz_angst",
-  "text": "Da unten waren Dutzende Menschen. Keiner von ihnen hatte noch ein Gesicht."
+  "text": "Aber auf dem Fahrplan gab es keine Endstation. Da war nur ein schwarzer Punkt ohne Namen."
  },
  {
-  "datei": "eis3/04",
+  "datei": "zug1/06",
   "rolle": "erz_angst",
-  "text": "Nur einer schon. Es war der kleine Junge von dem alten Foto."
+  "text": "Ich wollte die Frau neben mir wecken. Ihre Augen waren zugenäht."
  },
  {
-  "datei": "eis3/05",
-  "rolle": "kind",
-  "text": "Ich bin dein echter Opa. Der da oben hat damals mit mir getauscht."
- },
- {
-  "datei": "eis3/06",
+  "datei": "zug1/07",
   "rolle": "erz_angst",
-  "text": "Da habe ich gemerkt, dass ich unter Wasser atmen kann. Ich war nie ein richtiger Mensch."
+  "text": "Am Ende vom Wagen stand der Schaffner. In der Hand hatte er Nadel und Faden."
  },
  {
-  "datei": "eis3/07",
+  "datei": "zug1/08",
   "rolle": "erz_angst",
-  "text": "Ich habe von unten gegen das Eis geklopft. Genau wie Klara in der ersten Nacht."
+  "text": "Ich habe schnell die Augen zugemacht und so getan, als ob ich schlafe."
  },
  {
-  "datei": "eis3/08",
+  "datei": "zug1/09",
   "rolle": "erz_angst",
-  "text": "Opa und Klara haben sich langsam über das Loch gebeugt."
+  "text": "Seine Schritte sind direkt vor mir stehengeblieben."
  },
  {
-  "datei": "eis3/09",
-  "rolle": "tuer",
-  "text": "Kommt rein. Das Wasser ist gar nicht kalt."
- },
- {
-  "datei": "eis3/10",
-  "rolle": "erz_angst",
-  "text": "Heute wohne ich allein in der Hütte. Und wenn es nachts klopft, lasse ich sie alle rein."
+  "datei": "zug1/10",
+  "rolle": "schrank",
+  "text": "Ihre Fahrkarte, bitte. Ich weiß, dass Sie wach sind."
  }
 ]
