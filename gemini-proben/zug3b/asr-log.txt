@@ -1,0 +1,2 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+gemini-proben/zug3b/block-erz_angst.wav Sprich, eine junge Frau erzählt mit hörbarer Angst in der Stimme. Bleise, etwas zitternd und atemlos, aber flüssig und natürlich. Normales Tempo. Mama hat es nicht gemerkt, aber bei ihr zu Hause wohnt jetzt etwas anderes.
