@@ -1,5 +1,4 @@
-SCHNITT zug2/erz: Aufnahme zu lang (13.2s für 67 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-ok zug2/erz_angst: 7 Zeilen
-SCHNITT zug2/hausm: Aufnahme zu lang (13.1s für 76 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT zug2/polizei: Aufnahme zu lang (7.2s für 34 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT navi2/erz: Aufnahme zu lang (14.0s für 64 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok navi2/erz_angst: 5 Zeilen
+SCHNITT navi2/fremd: Schnitt unplausibel (11.3s für 42 Zeichen) (Block gespeichert)
 fehler: 0
