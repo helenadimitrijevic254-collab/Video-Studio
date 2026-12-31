@@ -1,2 +1,4 @@
-SCHNITT zug3b/erz_angst: Aufnahme zu lang (14.3s für 75 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT navi3/erz: Schnitt unplausibel (14.5s für 55 Zeichen) (Block gespeichert)
+ok navi3/erz_angst: 5 Zeilen
+ok navi3/fremd: 3 Zeilen
 fehler: 0
