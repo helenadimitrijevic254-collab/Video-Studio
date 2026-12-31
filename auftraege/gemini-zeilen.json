@@ -1,52 +1,52 @@
 [
  {
-  "datei": "navi2/01",
+  "datei": "zug3/01",
   "rolle": "erz",
-  "text": "Was machst du, wenn das Monster schon auf deiner Rückbank sitzt?"
+  "text": "Was würdest du tun, wenn dein eigener Körper vor dir sitzt?"
  },
  {
-  "datei": "navi2/02",
+  "datei": "zug3/02",
   "rolle": "erz_angst",
-  "text": "Ich habe Vollgas gegeben. Und im Spiegel hat es mich angegrinst."
+  "text": "Ich wollte mein Gesicht berühren. Aber meine Hand ging einfach hindurch."
  },
  {
-  "datei": "navi2/03",
-  "rolle": "fremd",
-  "text": "Nicht umdrehen, Sina. Er greift nur zu, wenn Sie ihn ansehen."
+  "datei": "zug3/03",
+  "rolle": "schrank",
+  "text": "Sie sind nur noch die Seele. Ihr Körper gehört jetzt dem Zug."
  },
  {
-  "datei": "navi2/04",
+  "datei": "zug3/04",
   "rolle": "erz_angst",
-  "text": "Da hat sich eine eiskalte Hand auf meine Schulter gelegt."
+  "text": "Dann gingen die Türen auf. Und jeder Schatten hat sich einen Körper ausgesucht."
  },
  {
-  "datei": "navi2/05",
-  "rolle": "fremd",
-  "text": "Jetzt scharf rechts abbiegen. In den Wald!"
- },
- {
-  "datei": "navi2/06",
+  "datei": "zug3/05",
   "rolle": "erz_angst",
-  "text": "Ich habe das Lenkrad herumgerissen. Die hintere Tür flog auf, und er war weg."
+  "text": "Ich habe dem Schaffner die Nadel entrissen und meinen roten Faden durchgeschnitten."
  },
  {
-  "datei": "navi2/07",
+  "datei": "zug3/06",
   "rolle": "erz_angst",
-  "text": "Ich habe das Navi angestarrt und gefragt, wer sie ist."
+  "text": "Mein Körper hat die Augen geöffnet. Aber sie waren ganz schwarz."
  },
  {
-  "datei": "navi2/08",
-  "rolle": "fremd",
-  "text": "Ich heiße Vera. Vor drei Jahren bin ich denselben Weg gefahren."
- },
- {
-  "datei": "navi2/09",
+  "datei": "zug3/07",
   "rolle": "erz_angst",
-  "text": "Vor mir stand ein altes Auto zwischen den Bäumen. Am Steuer saß noch jemand."
+  "text": "Er ist aufgestanden, hat mich angelächelt und ist ausgestiegen. Ohne mich."
  },
  {
-  "datei": "navi2/10",
-  "rolle": "fremd",
-  "text": "Sie haben Ihr Ziel erreicht."
+  "datei": "zug3/08",
+  "rolle": "mama",
+  "text": "Nele, da bist du ja! Warum hast du so kalte Hände?"
+ },
+ {
+  "datei": "zug3/09",
+  "rolle": "erz_angst",
+  "text": "Mama weiß es nicht. Aber die Nele bei ihr zu Hause bin nicht ich."
+ },
+ {
+  "datei": "zug3/10",
+  "rolle": "erz_angst",
+  "text": "Ich sitze noch immer in Wagen dreizehn. Und neben mir ist ein Platz frei."
  }
 ]
