@@ -1,5 +1,2 @@
-SCHNITT zug3/erz: Aufnahme zu lang (14.0s für 59 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-ok zug3/erz_angst: 7 Zeilen
-SCHNITT zug3/schrank: Aufnahme zu lang (10.8s für 61 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT zug3/mama: Aufnahme zu lang (8.8s für 50 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT zug3b/erz_angst: Aufnahme zu lang (14.3s für 75 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
