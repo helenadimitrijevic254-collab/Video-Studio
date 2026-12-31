@@ -1,52 +1,52 @@
 [
  {
-  "datei": "zug2/01",
+  "datei": "navi2/01",
   "rolle": "erz",
-  "text": "Würdest du die Augen öffnen, wenn ein Monster direkt vor dir steht?"
+  "text": "Was machst du, wenn das Monster schon auf deiner Rückbank sitzt?"
  },
  {
-  "datei": "zug2/02",
+  "datei": "navi2/02",
   "rolle": "erz_angst",
-  "text": "Ich habe die Augen aufgerissen und bin losgerannt."
+  "text": "Ich habe Vollgas gegeben. Und im Spiegel hat es mich angegrinst."
  },
  {
-  "datei": "zug2/03",
+  "datei": "navi2/03",
+  "rolle": "fremd",
+  "text": "Nicht umdrehen, Sina. Er greift nur zu, wenn Sie ihn ansehen."
+ },
+ {
+  "datei": "navi2/04",
   "rolle": "erz_angst",
-  "text": "Aber der nächste Wagen sah genauso aus. Es war wieder Wagen dreizehn."
+  "text": "Da hat sich eine eiskalte Hand auf meine Schulter gelegt."
  },
  {
-  "datei": "zug2/04",
+  "datei": "navi2/05",
+  "rolle": "fremd",
+  "text": "Jetzt scharf rechts abbiegen. In den Wald!"
+ },
+ {
+  "datei": "navi2/06",
   "rolle": "erz_angst",
-  "text": "Ganz hinten saß ein alter Mann. Seine Augen waren noch offen."
+  "text": "Ich habe das Lenkrad herumgerissen. Die hintere Tür flog auf, und er war weg."
  },
  {
-  "datei": "zug2/05",
-  "rolle": "hausm",
-  "text": "Du musst hier raus, Mädchen! An der Endstation holen sie sich unsere Körper!"
- },
- {
-  "datei": "zug2/06",
+  "datei": "navi2/07",
   "rolle": "erz_angst",
-  "text": "Ich habe sofort die Notbremse gezogen."
+  "text": "Ich habe das Navi angestarrt und gefragt, wer sie ist."
  },
  {
-  "datei": "zug2/07",
+  "datei": "navi2/08",
+  "rolle": "fremd",
+  "text": "Ich heiße Vera. Vor drei Jahren bin ich denselben Weg gefahren."
+ },
+ {
+  "datei": "navi2/09",
   "rolle": "erz_angst",
-  "text": "Der Zug ist stehengeblieben. Und draußen in der Dunkelheit standen Hunderte Schatten."
+  "text": "Vor mir stand ein altes Auto zwischen den Bäumen. Am Steuer saß noch jemand."
  },
  {
-  "datei": "zug2/08",
-  "rolle": "polizei",
-  "text": "Endstation. Bitte alle einsteigen."
- },
- {
-  "datei": "zug2/09",
-  "rolle": "erz_angst",
-  "text": "Da haben alle Fahrgäste gleichzeitig ihre Köpfe zu mir gedreht."
- },
- {
-  "datei": "zug2/10",
-  "rolle": "erz_angst",
-  "text": "Und in der ersten Reihe saß ich selbst. Mit zugenähten Augen."
+  "datei": "navi2/10",
+  "rolle": "fremd",
+  "text": "Sie haben Ihr Ziel erreicht."
  }
 ]
