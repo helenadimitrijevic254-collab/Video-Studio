@@ -1,7 +1,52 @@
 [
  {
-  "datei": "zug3b/09",
+  "datei": "navi3/01",
+  "rolle": "erz",
+  "text": "Würdest du einer Toten vertrauen, um zu überleben?"
+ },
+ {
+  "datei": "navi3/02",
   "rolle": "erz_angst",
-  "text": "Mama hat es nicht gemerkt. Aber bei ihr zu Hause wohnt jetzt etwas anderes."
+  "text": "Vera saß tot in ihrem Auto. Aber ihre Stimme kam noch immer aus meinem Navi."
+ },
+ {
+  "datei": "navi3/03",
+  "rolle": "fremd",
+  "text": "Es tut mir leid, Sina. Ich bin erst frei, wenn du meinen Platz nimmst."
+ },
+ {
+  "datei": "navi3/04",
+  "rolle": "erz_angst",
+  "text": "Es war eine Falle. Überall zwischen den Bäumen gingen gelbe Augen auf."
+ },
+ {
+  "datei": "navi3/05",
+  "rolle": "erz_angst",
+  "text": "Ich habe das Navi aus der Halterung gerissen und in Veras Auto geworfen."
+ },
+ {
+  "datei": "navi3/06",
+  "rolle": "fremd",
+  "text": "Nein! Lass mich nicht wieder mit ihnen allein!"
+ },
+ {
+  "datei": "navi3/07",
+  "rolle": "erz_angst",
+  "text": "Die Monster haben sich auf ihr Auto gestürzt. Und ich habe Vollgas gegeben."
+ },
+ {
+  "datei": "navi3/08",
+  "rolle": "erz",
+  "text": "Endlich zu Hause habe ich sofort die Polizei angerufen."
+ },
+ {
+  "datei": "navi3/09",
+  "rolle": "fremd",
+  "text": "Bitte wenden, Sina. Du hast mich vergessen."
+ },
+ {
+  "datei": "navi3/10",
+  "rolle": "erz_angst",
+  "text": "Draußen ging das Licht an meinem Auto an. Und Vera saß am Steuer."
  }
 ]
