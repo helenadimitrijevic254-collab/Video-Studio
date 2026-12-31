@@ -1,2 +1,2 @@
-gemini-proben/zug2
-58
+gemini-proben/navi2
+59
