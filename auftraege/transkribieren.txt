@@ -1,2 +1,2 @@
-gemini-proben/navi3
-62
+gemini-proben/hotel1
+63
