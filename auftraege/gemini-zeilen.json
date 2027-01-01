@@ -1,52 +1,52 @@
 [
  {
-  "datei": "hotel1/01",
+  "datei": "turm1/01",
   "rolle": "erz",
-  "text": "Würdest du in einem Hotel schlafen, aus dem noch nie jemand ausgecheckt hat?"
+  "text": "Was würdest du tun, wenn ein toter Leuchtturm plötzlich wieder leuchtet?"
  },
  {
-  "datei": "hotel1/02",
+  "datei": "turm1/02",
   "rolle": "erz",
-  "text": "Wegen eines Sturms habe ich mir ein Zimmer in einem alten Hotel genommen."
+  "text": "Ich wohne allein an der Küste. Der alte Leuchtturm ist seit vierzig Jahren aus."
  },
  {
-  "datei": "hotel1/03",
-  "rolle": "schrank",
-  "text": "Zimmer dreizehn. Öffnen Sie nachts bitte niemandem die Tür."
- },
- {
-  "datei": "hotel1/04",
+  "datei": "turm1/03",
   "rolle": "erz_angst",
-  "text": "Im Gästebuch stand schon mein Name. Aber das Datum war hundert Jahre alt."
+  "text": "Aber gestern Nacht hat sein Licht genau in mein Zimmer geschienen."
  },
  {
-  "datei": "hotel1/05",
+  "datei": "turm1/04",
+  "rolle": "hausm",
+  "text": "Schau niemals direkt hinein, Fenja. Das Licht ruft dich."
+ },
+ {
+  "datei": "turm1/05",
   "rolle": "erz_angst",
-  "text": "Mitten in der Nacht wollte ich nur noch weg. Aber der Flur hatte kein Ende mehr."
+  "text": "In derselben Nacht bin ich im Schlaf gelaufen. Ich bin mitten im Meer aufgewacht."
  },
  {
-  "datei": "hotel1/06",
+  "datei": "turm1/06",
   "rolle": "erz_angst",
-  "text": "Und auf jeder einzelnen Tür stand dieselbe Nummer. Dreizehn."
+  "text": "Neben mir stand das halbe Dorf. Alle haben in das Licht gestarrt."
  },
  {
-  "datei": "hotel1/07",
+  "datei": "turm1/07",
   "rolle": "erz_angst",
-  "text": "Hinter einer Tür hat eine Frau ganz leise geweint."
+  "text": "Und einer nach dem anderen ist im Wasser verschwunden."
  },
  {
-  "datei": "hotel1/08",
+  "datei": "turm1/08",
+  "rolle": "erz_angst",
+  "text": "Ich habe eine Frau festgehalten. Ihre Augen haben geleuchtet."
+ },
+ {
+  "datei": "turm1/09",
   "rolle": "fremd",
-  "text": "Dreh dich nicht um. Er trägt heute mein Gesicht."
+  "text": "Siehst du es nicht? Der Turm ist längst eingestürzt."
  },
  {
-  "datei": "hotel1/09",
+  "datei": "turm1/10",
   "rolle": "erz_angst",
-  "text": "Dann ging hinter mir der alte Aufzug auf."
- },
- {
-  "datei": "hotel1/10",
-  "rolle": "schrank",
-  "text": "Sie haben vergessen, Ihr Gesicht abzugeben."
+  "text": "Da habe ich gesehen, woran dieses Licht wirklich hängt."
  }
 ]
