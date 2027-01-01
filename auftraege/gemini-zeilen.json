@@ -1,52 +1,52 @@
 [
  {
-  "datei": "navi3/01",
+  "datei": "hotel1/01",
   "rolle": "erz",
-  "text": "Würdest du einer Toten vertrauen, um zu überleben?"
+  "text": "Würdest du in einem Hotel schlafen, aus dem noch nie jemand ausgecheckt hat?"
  },
  {
-  "datei": "navi3/02",
-  "rolle": "erz_angst",
-  "text": "Vera saß tot in ihrem Auto. Aber ihre Stimme kam noch immer aus meinem Navi."
- },
- {
-  "datei": "navi3/03",
-  "rolle": "fremd",
-  "text": "Es tut mir leid, Sina. Ich bin erst frei, wenn du meinen Platz nimmst."
- },
- {
-  "datei": "navi3/04",
-  "rolle": "erz_angst",
-  "text": "Es war eine Falle. Überall zwischen den Bäumen gingen gelbe Augen auf."
- },
- {
-  "datei": "navi3/05",
-  "rolle": "erz_angst",
-  "text": "Ich habe das Navi aus der Halterung gerissen und in Veras Auto geworfen."
- },
- {
-  "datei": "navi3/06",
-  "rolle": "fremd",
-  "text": "Nein! Lass mich nicht wieder mit ihnen allein!"
- },
- {
-  "datei": "navi3/07",
-  "rolle": "erz_angst",
-  "text": "Die Monster haben sich auf ihr Auto gestürzt. Und ich habe Vollgas gegeben."
- },
- {
-  "datei": "navi3/08",
+  "datei": "hotel1/02",
   "rolle": "erz",
-  "text": "Endlich zu Hause habe ich sofort die Polizei angerufen."
+  "text": "Wegen eines Sturms habe ich mir ein Zimmer in einem alten Hotel genommen."
  },
  {
-  "datei": "navi3/09",
-  "rolle": "fremd",
-  "text": "Bitte wenden, Sina. Du hast mich vergessen."
+  "datei": "hotel1/03",
+  "rolle": "schrank",
+  "text": "Zimmer dreizehn. Öffnen Sie nachts bitte niemandem die Tür."
  },
  {
-  "datei": "navi3/10",
+  "datei": "hotel1/04",
   "rolle": "erz_angst",
-  "text": "Draußen ging das Licht an meinem Auto an. Und Vera saß am Steuer."
+  "text": "Im Gästebuch stand schon mein Name. Aber das Datum war hundert Jahre alt."
+ },
+ {
+  "datei": "hotel1/05",
+  "rolle": "erz_angst",
+  "text": "Mitten in der Nacht wollte ich nur noch weg. Aber der Flur hatte kein Ende mehr."
+ },
+ {
+  "datei": "hotel1/06",
+  "rolle": "erz_angst",
+  "text": "Und auf jeder einzelnen Tür stand dieselbe Nummer. Dreizehn."
+ },
+ {
+  "datei": "hotel1/07",
+  "rolle": "erz_angst",
+  "text": "Hinter einer Tür hat eine Frau ganz leise geweint."
+ },
+ {
+  "datei": "hotel1/08",
+  "rolle": "fremd",
+  "text": "Dreh dich nicht um. Er trägt heute mein Gesicht."
+ },
+ {
+  "datei": "hotel1/09",
+  "rolle": "erz_angst",
+  "text": "Dann ging hinter mir der alte Aufzug auf."
+ },
+ {
+  "datei": "hotel1/10",
+  "rolle": "schrank",
+  "text": "Sie haben vergessen, Ihr Gesicht abzugeben."
  }
 ]
