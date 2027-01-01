@@ -1,5 +1,5 @@
-ok turm1/erz: 2 Zeilen
-ok turm1/erz_angst: 6 Zeilen
-SCHNITT turm1/hausm: Aufnahme zu lang (11.5s für 56 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
-SCHNITT turm1/fremd: Aufnahme zu lang (10.5s für 52 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT hotel2/erz: Aufnahme zu lang (16.0s für 58 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+ok hotel2/erz_angst: 7 Zeilen
+SCHNITT hotel2/fremd: Aufnahme zu lang (10.2s für 63 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
+SCHNITT hotel2/schrank: Aufnahme zu lang (9.3s für 50 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
