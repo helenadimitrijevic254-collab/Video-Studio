@@ -1,4 +1,5 @@
-SCHNITT navi3/erz: Schnitt unplausibel (14.5s für 55 Zeichen) (Block gespeichert)
-ok navi3/erz_angst: 5 Zeilen
-ok navi3/fremd: 3 Zeilen
+ok hotel1/erz: 2 Zeilen
+ok hotel1/schrank: 2 Zeilen
+ok hotel1/erz_angst: 5 Zeilen
+SCHNITT hotel1/fremd: Aufnahme zu lang (10.0s für 48 Zeichen), vermutlich Anweisung mitgelesen (Block gespeichert)
 fehler: 0
