@@ -1,52 +1,52 @@
 [
  {
-  "datei": "turm1/01",
+  "datei": "hotel2/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn ein toter Leuchtturm plötzlich wieder leuchtet?"
+  "text": "Was würdest du tun, wenn jemand dein Gesicht stehlen will?"
  },
  {
-  "datei": "turm1/02",
-  "rolle": "erz",
-  "text": "Ich wohne allein an der Küste. Der alte Leuchtturm ist seit vierzig Jahren aus."
- },
- {
-  "datei": "turm1/03",
+  "datei": "hotel2/02",
   "rolle": "erz_angst",
-  "text": "Aber gestern Nacht hat sein Licht genau in mein Zimmer geschienen."
+  "text": "Die weinende Frau hat mich im letzten Moment in ihr Zimmer gezogen."
  },
  {
-  "datei": "turm1/04",
-  "rolle": "hausm",
-  "text": "Schau niemals direkt hinein, Fenja. Das Licht ruft dich."
- },
- {
-  "datei": "turm1/05",
+  "datei": "hotel2/03",
   "rolle": "erz_angst",
-  "text": "In derselben Nacht bin ich im Schlaf gelaufen. Ich bin mitten im Meer aufgewacht."
+  "text": "Dann hat sie sich umgedreht. Sie hatte nur noch ein einziges Auge."
  },
  {
-  "datei": "turm1/06",
-  "rolle": "erz_angst",
-  "text": "Neben mir stand das halbe Dorf. Alle haben in das Licht gestarrt."
- },
- {
-  "datei": "turm1/07",
-  "rolle": "erz_angst",
-  "text": "Und einer nach dem anderen ist im Wasser verschwunden."
- },
- {
-  "datei": "turm1/08",
-  "rolle": "erz_angst",
-  "text": "Ich habe eine Frau festgehalten. Ihre Augen haben geleuchtet."
- },
- {
-  "datei": "turm1/09",
+  "datei": "hotel2/04",
   "rolle": "fremd",
-  "text": "Siehst du es nicht? Der Turm ist längst eingestürzt."
+  "text": "Er sammelt Gesichter. Und deines fehlt ihm seit hundert Jahren."
  },
  {
-  "datei": "turm1/10",
+  "datei": "hotel2/05",
   "rolle": "erz_angst",
-  "text": "Da habe ich gesehen, woran dieses Licht wirklich hängt."
+  "text": "An der Wand hingen Dutzende Gesichter. Und alle haben mich angesehen."
+ },
+ {
+  "datei": "hotel2/06",
+  "rolle": "erz_angst",
+  "text": "In der Mitte hing ein leerer Rahmen. Darunter stand mein Name."
+ },
+ {
+  "datei": "hotel2/07",
+  "rolle": "erz_angst",
+  "text": "Da hat es dreimal an der Tür geklopft."
+ },
+ {
+  "datei": "hotel2/08",
+  "rolle": "schrank",
+  "text": "Zimmerservice. Ich bringe Ihnen Ihr neues Gesicht."
+ },
+ {
+  "datei": "hotel2/09",
+  "rolle": "erz_angst",
+  "text": "Ich bin ins Bad gerannt und habe in den Spiegel gesehen."
+ },
+ {
+  "datei": "hotel2/10",
+  "rolle": "erz_angst",
+  "text": "Mein Spiegelbild hatte kein Gesicht mehr. Denn er hat es schon getragen."
  }
 ]
