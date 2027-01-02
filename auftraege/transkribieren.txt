@@ -1,2 +1,2 @@
-gemini-proben/hotel2
-65
+gemini-proben/turm2
+66
