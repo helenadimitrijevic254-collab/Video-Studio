@@ -1,52 +1,52 @@
 [
  {
-  "datei": "hotel2/01",
+  "datei": "turm2/01",
   "rolle": "erz",
-  "text": "Was würdest du tun, wenn jemand dein Gesicht stehlen will?"
+  "text": "Was würdest du tun, wenn dich ein Monster nur durch deine Augen findet?"
  },
  {
-  "datei": "hotel2/02",
+  "datei": "turm2/02",
   "rolle": "erz_angst",
-  "text": "Die weinende Frau hat mich im letzten Moment in ihr Zimmer gezogen."
+  "text": "Ich habe die Augen fest zugemacht. Und das Ding ist direkt an mir vorbeigeschwommen."
  },
  {
-  "datei": "hotel2/03",
+  "datei": "turm2/03",
   "rolle": "erz_angst",
-  "text": "Dann hat sie sich umgedreht. Sie hatte nur noch ein einziges Auge."
+  "text": "Der alte Fischer hat mich in sein Boot gezogen."
  },
  {
-  "datei": "hotel2/04",
+  "datei": "turm2/04",
+  "rolle": "hausm",
+  "text": "Ein Auge hat es mir schon genommen. Das zweite bekommt es nicht."
+ },
+ {
+  "datei": "turm2/05",
+  "rolle": "erz_angst",
+  "text": "Am Morgen waren alle wieder da. Als wäre nie etwas passiert."
+ },
+ {
+  "datei": "turm2/06",
+  "rolle": "erz_angst",
+  "text": "Aber keiner von ihnen hat geblinzelt. Und aus ihren Ärmeln lief Meerwasser."
+ },
+ {
+  "datei": "turm2/07",
+  "rolle": "erz_angst",
+  "text": "In der Nacht standen sie alle vor meinem Haus."
+ },
+ {
+  "datei": "turm2/08",
   "rolle": "fremd",
-  "text": "Er sammelt Gesichter. Und deines fehlt ihm seit hundert Jahren."
+  "text": "Komm mit uns, Fenja. Es hat noch Hunger."
  },
  {
-  "datei": "hotel2/05",
+  "datei": "turm2/09",
   "rolle": "erz_angst",
-  "text": "An der Wand hingen Dutzende Gesichter. Und alle haben mich angesehen."
+  "text": "Ich bin zum Fischer gerannt. Da hat er seine Augenklappe abgenommen."
  },
  {
-  "datei": "hotel2/06",
+  "datei": "turm2/10",
   "rolle": "erz_angst",
-  "text": "In der Mitte hing ein leerer Rahmen. Darunter stand mein Name."
- },
- {
-  "datei": "hotel2/07",
-  "rolle": "erz_angst",
-  "text": "Da hat es dreimal an der Tür geklopft."
- },
- {
-  "datei": "hotel2/08",
-  "rolle": "schrank",
-  "text": "Zimmerservice. Ich bringe Ihnen Ihr neues Gesicht."
- },
- {
-  "datei": "hotel2/09",
-  "rolle": "erz_angst",
-  "text": "Ich bin ins Bad gerannt und habe in den Spiegel gesehen."
- },
- {
-  "datei": "hotel2/10",
-  "rolle": "erz_angst",
-  "text": "Mein Spiegelbild hatte kein Gesicht mehr. Denn er hat es schon getragen."
+  "text": "Darunter war kein leeres Auge. Darunter war das Licht."
  }
 ]
